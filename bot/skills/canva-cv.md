@@ -4,57 +4,39 @@ description: Use when the master CV must be imported from Canva, or to create a 
 
 # Canva CV
 
-The master CV is the Canva design `DAHaQ8hNl3g`
-(https://www.canva.com/design/DAHaQ8hNl3g/p70uakjYQxTQirjsG8gfCA/edit). Canva tools come from
+The master CV is the Canva design `DAHcT4n9dGU`
+(https://www.canva.com/design/DAHcT4n9dGU/TWYVzqQKXQ44lBt2cbedkg/edit), a one-column layout
+that runs onto a second page. Canva tools come from
 the Cursor account connector and are advertised by name (they usually contain `design`,
 `editing` or `export`). If no Canva tools are available, say so and fall back to the Markdown CV.
 
 ## Import the master CV
 
 1. Fetch this design by its URL. This is the only master. Do not open another CV design.
-2. Rebuild it as Markdown: `# Name`, headline line, contact line, then `##` sections
-   (Professional Summary, Experience, Skills, Education, Certifications, Languages) with
-   `-` bullets. Keep every fact and number exactly as written.
-3. Call `save_base_cv` with `source: "canva"`.
-
-## Groups
-
-The right column is three separate groups, stacked top to bottom. A section heading belongs
-to the group below it, never to the text above it.
-
-1. **Summary group.** The `PROFESSIONAL SUMMARY` label and the summary paragraph only.
-   The paragraph does not contain the word `EXPERIENCE`.
-2. **Experience group.** The `EXPERIENCE` label, then every role. Its top edge sits below
-   the summary group with a clear gap, about the same space as between Soft Skills and
-   Languages in the sidebar. Do not tuck this group up against the summary, and do not
-   let the summary box cover the `EXPERIENCE` label.
-3. **Education group.** The `EDUCATION` label, then every entry. Its top edge sits below
-   the last experience role, including that role's last bullet and its dates, with the
-   same gap. The `EDUCATION` label is not in the same text element as a job bullet or a
-   date, and it does not cover them.
-
-Do not move the Experience or Education group upward. If replaced text would make a group
-touch the next one, shorten the text. Never close the gap by sliding the lower group up.
+2. Rebuild it as Markdown in the design's order: `# Name`, headline line, contact line with
+   the Telegram, GitHub and LinkedIn links, then `##` sections (Professional Summary,
+   Products I Managed, Experience, Education, Technical Skills, Soft Skills, Languages) with
+   `-` bullets. Keep every fact, number and link exactly as written. `cv/base-cv.md` is the
+   reference shape.
+3. Call `save_base_cv` with `source: "canva"` and `canvaDesignId: "DAHcT4n9dGU"`.
 
 ## Tailored copy for one pack
 
 Never edit the master design in place.
 
-1. Create a copy of design `DAHaQ8hNl3g` named `CV - <Company> - <Job title>`. The page
-   structure, groups, and spacing come from that copy. If the connector cannot copy designs,
-   skip Canva tailoring for this run and leave `canvaUrl` empty.
-2. In the copy, replace only two text elements. Keep the master frame: same fonts, positions,
-   sizes, groups, and every other element. The result must stay on one page with nothing overlapping.
-   - Headline (the line under the name): exactly `Technical Product Manager` or
-     `Technical Product Owner`. Use Owner when the posting is a Product Owner role, otherwise
-     Manager. Do not add themes, companies, or extra words.
-   - Professional summary: the same length as the master summary (350 characters, two
-     sentences). Reword toward the role using only master-CV facts, and keep it general:
-     no percentages, feature names, or a specific result. If the new text would
-     grow the box or cover the experience section, shorten it until it fits, or cancel.
-   Commit the edit transaction only when the preview still matches the frame: the summary
-   group ends above `EXPERIENCE`, and the education group starts below the last role.
-   Cancel it if any step fails, a group moves, or those two gaps close.
+1. Create a copy of design `DAHcT4n9dGU` named `CV - <Company> - <Job title>`. If the
+   connector cannot copy designs, skip Canva tailoring for this run and leave `canvaUrl` empty.
+2. In the copy, replace only two text elements: the headline (the line under the name) and
+   the professional summary paragraph. Do not change the layout, sections, icons, links,
+   skill chips, fonts, positions, page count, or any other text.
+   - Headline: exactly `Technical Product Manager` or `Technical Product Owner` for technical
+     roles, or `Product Manager` or `Product Owner` for non-technical roles. Pick Manager or
+     Owner to match the posting title. No other words.
+   - Professional summary: no longer than the master summary (at most 373 characters and
+     45 words). Reword toward the role using only master-CV facts. If the new text would
+     grow the box or push the `PRODUCTS I MANAGED` section, shorten it or cancel.
+   Commit the edit transaction only when the preview matches the master apart from those two
+   texts. Cancel it if any step fails or anything else moves.
 3. Export the copy as PDF when the connector supports it.
 4. Re-save the pack with `save_application` (same job and content) adding `canvaUrl` set to the
    copy's edit or export URL.

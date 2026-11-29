@@ -24,9 +24,9 @@ export const ALL_SOURCES: JobSource[] = [
 export const CANDIDATE = {
   name: 'Samvel Demirtshyan',
   email: 'sam.demirtshyan@gmail.com',
-  canvaDesignId: 'DAHaQ8hNl3g',
+  canvaDesignId: 'DAHcT4n9dGU',
   canvaDesignUrl:
-    'https://www.canva.com/design/DAHaQ8hNl3g/p70uakjYQxTQirjsG8gfCA/edit',
+    'https://www.canva.com/design/DAHcT4n9dGU/TWYVzqQKXQ44lBt2cbedkg/edit',
   timeZone: 'Asia/Yerevan',
 };
 

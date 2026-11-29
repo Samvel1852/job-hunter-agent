@@ -29,7 +29,10 @@ live in `bot/lib/config.ts`.
 
 ## How a daily run works
 
-1. `get_base_cv` loads the master CV from the current Canva design, and re-reads it when that design changes.
+1. `get_base_cv` loads the master CV from the Canva design
+   [`DAHcT4n9dGU`](https://www.canva.com/design/DAHcT4n9dGU/TWYVzqQKXQ44lBt2cbedkg/edit)
+   (`CANDIDATE.canvaDesignId` in `bot/lib/config.ts`; `cv/base-cv.md` is its Markdown copy).
+   A cached copy from any other design is discarded, and the master is re-read every day.
 2. `search_jobs` queries every source, keeps only product titles, removes duplicates across
    boards and everything delivered before.
 3. The agent shortlists ~30 jobs, reads each with `get_job_details` and scores fit.
@@ -37,7 +40,9 @@ live in `bot/lib/config.ts`.
    summary, the CV and a short cover letter; `save_application` stores
    each pack and enforces the 15-per-day and never-repeat rules.
 5. If Canva is connected, the `canva-cv` skill creates a tailored copy of the CV design
-   (headline and summary replaced; the master design is never edited).
+   (headline and summary replaced; the master design is never edited). The headline is one of
+   Technical Product Manager, Technical Product Owner, Product Manager or Product Owner, and the
+   summary is never longer than the master summary; `save_application` enforces both.
 6. `publish_digest` builds the review page.
 
 ## Setup

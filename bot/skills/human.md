@@ -9,7 +9,7 @@ summary and the cover letter both go through this pass. Facts stay inside the ma
 
 ## Summary
 
-- Two sentences, exactly 350 characters, so the one-page Canva frame still fits.
+- No longer than the master summary: at most 373 characters and 45 words. `save_application` rejects longer text.
 - No "I". It is a CV summary, written the way a person describes work they actually did.
 - Keep it general. Do not put percentages, feature names, or a specific result in the summary. Those stay in the experience bullets.
 - Sentence one: software engineering background, then the skills that match this posting, such as customer research, product analytics, backlog prioritization, requirements, and cross-functional delivery.

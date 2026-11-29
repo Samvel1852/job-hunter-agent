@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { DAILY_LIMIT } from '../lib/config.js';
 import { isShortCoverLetter } from '../lib/letter.js';
 import { fingerprint } from '../lib/sources/index.js';
+import { ALLOWED_HEADLINES, MAX_SUMMARY_CHARS, MAX_SUMMARY_WORDS, summaryWithinCap } from '../lib/tailoring.js';
 import { dayJobIds, keys, rememberDelivered, today, wasDelivered, type ApplicationPack } from '../lib/store.js';
 
 export default defineTool({
@@ -23,8 +24,14 @@ export default defineTool({
     fitScore: z.number().min(0).max(100),
     fitReasons: z.array(z.string()).min(1).max(6),
     gaps: z.array(z.string()).max(5),
-    headline: z.string().min(10).max(220),
-    summary: z.string().min(150).max(1200),
+    headline: z.enum(ALLOWED_HEADLINES),
+    summary: z
+      .string()
+      .min(150)
+      .refine(
+        summaryWithinCap,
+        `Summary must be at most ${MAX_SUMMARY_CHARS} characters and ${MAX_SUMMARY_WORDS} words (the master summary length).`,
+      ),
     cvMarkdown: z.string().min(400),
     coverLetter: z
       .string()
