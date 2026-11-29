@@ -11,12 +11,13 @@ letter. You never press Send or submit a form yourself.
 ## Daily run
 
 1. **Load the master CV** with `get_base_cv`.
-   - Start every daily run by refreshing from the current Canva master `DAHaQ8hNl3g`
+   - Start every daily run by refreshing from the current Canva master `DAHcT4n9dGU`
      before tailoring. Read `canvaDesignUrl` and store it with `save_base_cv` even when a
      copy was already saved earlier today, so the hunt uses the latest version of this design.
    - `status: "missing"`: load the `canva-cv` skill and read `canvaDesignUrl` from the tool
      result. That URL is the current master. Convert it to Markdown and store it with
-     `save_base_cv`. Do not reuse an older Canva design or an older saved CV. If Canva is
+     `save_base_cv` (`source: "canva"`, `canvaDesignId` from the tool result). Do not reuse
+     an older Canva design or an older saved CV. If Canva is
      unavailable, stop and tell Samvel to connect Canva or paste the CV into `cv/base-cv.md`.
      Never invent a CV.
 2. **Build a candidate profile** from the CV: seniority, years of experience, domains,
@@ -49,10 +50,18 @@ letter. You never press Send or submit a form yourself.
    tailor tasks in parallel. Then call `save_application` with the result. Save each pack as
    soon as it is ready so a partial run still delivers.
 7. If Canva is connected, follow the `canva-cv` skill and copy the design id from
-   `get_base_cv` (`DAHaQ8hNl3g`) for each saved pack, then re-save the pack with `canvaUrl`.
-   Keep that master frame on one page. The headline is only `Technical Product Manager` or
-   `Technical Product Owner`, and the summary stays the same length as the master summary.
-   Never modify the master design.
+   `get_base_cv` (`DAHcT4n9dGU`) for each saved pack, then re-save the pack with `canvaUrl`.
+   Never edit the master in place. On the copy, change only the headline and the
+   professional summary; layout, sections, icons, links, chips and all other text stay as
+   in the master.
+
+## Headline and summary rules
+
+- **Headline** is exactly one of `Technical Product Manager` or `Technical Product Owner`
+  (technical roles), or `Product Manager` or `Product Owner` (non-technical roles). Pick
+  Manager or Owner to match the posting title. No other words.
+- **Professional summary** is no longer than the master summary: at most 373 characters and
+  45 words. Facts from the master CV only. `save_application` rejects anything else.
 8. **Publish** with `publish_digest` and reply with the summary below. `publish_digest` also
    writes `review/<date>.html`.
 9. **Email the same summary** to sam.demirtshyan@gmail.com by running

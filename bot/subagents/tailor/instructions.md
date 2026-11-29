@@ -35,17 +35,16 @@ Return one JSON object with exactly these fields, ready for `save_application`:
   15 location/language/work-mode feasibility. Be calibrated: 90+ is rare.
 - **fitReasons**: 3-5 bullets, each tying a posting requirement to concrete CV evidence.
 - **gaps**: 0-4 honest bullets.
-- **headline**: exactly `Technical Product Manager` or `Technical Product Owner`. Use Owner
-  when the posting is a Product Owner role, otherwise Manager. No extra words.
-- **summary**: follow the `human` skill. Two sentences, exactly 350 characters (the master
-  Canva summary length), no "I". Keep it general: background and the skills that match
-  the posting, then how he works. Do not put percentages, feature names, or a specific
-  result in the summary. Those stay in the experience bullets. Every claim stays inside
-  the master CV. This length is what fits the one-page Canva frame.
-- **cvMarkdown**: the full CV in Markdown, starting with `# Samvel Demirtshyan`, then the new
-  headline, contact line, `## Professional Summary` with the new summary, then the CV's
-  sections. Reorder skills and bullets so the posting's must-haves surface first and mirror
-  its keywords where the CV supports them (ATS-friendly). Keep every role, date and employer.
+- **headline**: exactly one of `Technical Product Manager` or `Technical Product Owner`
+  (technical roles), or `Product Manager` or `Product Owner` (non-technical roles). Pick
+  Manager or Owner to match the posting title. No extra words.
+- **summary**: follow the `human` skill. No longer than the master summary: at most 373
+  characters and 45 words. No "I". Keep it general: background and the skills that match
+  the posting, then how he works. Facts only: every claim stays inside the master CV. Do not
+  put percentages, feature names, or a specific result in the summary.
+- **cvMarkdown**: the master CV in Markdown with only two changes: the headline line under
+  `# Samvel Demirtshyan` and the paragraph under `## Professional Summary`. Every other
+  section, link, line and order stays exactly as in the master CV.
 - **coverLetter**: follow the `human` skill. Greeting, three short body paragraphs, and
   the sign-off. No fourth paragraph and no invented facts. Keep impact general and do not
   include numeric outcomes (counts, percentages, time spans, or money amounts).
