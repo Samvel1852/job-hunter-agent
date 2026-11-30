@@ -41,6 +41,8 @@ export type BaseCv = {
   source: string;
   updatedAt: string;
   canvaDesignId?: string;
+  /** SHA-256 of the imported markdown. Absent on caches written before this field existed. */
+  contentRevision?: string;
 };
 
 export const keys = {

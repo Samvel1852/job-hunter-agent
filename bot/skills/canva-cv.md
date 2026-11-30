@@ -15,8 +15,9 @@ the Cursor account connector and are advertised by name (they usually contain `d
 1. Fetch this design by its URL. This is the only master. Do not open another CV design.
 2. Rebuild it as Markdown in the design's order: `# Name`, headline line, contact line with
    the Telegram, GitHub and LinkedIn links, then `##` sections (Professional Summary,
-   Products I Managed, Experience, Education, Technical Skills, Soft Skills, Languages) with
-   `-` bullets. Keep every fact, number and link exactly as written. `cv/base-cv.md` is the
+   Products I Managed, Experience, Education, Technical Skills, Languages) with
+   `-` bullets. Keep every fact, number and link exactly as written. Do not add a Soft
+   Skills section or a skill chip that is not on the design. `cv/base-cv.md` is the
    reference shape.
 3. Call `save_base_cv` with `source: "canva"` and `canvaDesignId: "DAHcT4n9dGU"`.
 

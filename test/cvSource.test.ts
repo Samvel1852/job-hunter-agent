@@ -1,7 +1,14 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import { CANDIDATE } from '../bot/lib/config.js';
-import { baseCvRecord, isFromOtherDesign, resolveBaseCv } from '../bot/lib/cvSource.js';
+import {
+  baseCvRecord,
+  contentRevision,
+  isFromOtherDesign,
+  isStaleContent,
+  readImportedBaseCv,
+  resolveBaseCv,
+} from '../bot/lib/cvSource.js';
 
 describe('master CV source', () => {
   const now = new Date();
@@ -44,14 +51,67 @@ describe('master CV source', () => {
   });
 
   it('reuses the CV only after it was imported from the current master today', () => {
-    const result = resolveBaseCv({
-      markdown: '# Samvel Demirtshyan\n\nCurrent layout.',
+    const markdown = '# Samvel Demirtshyan\n\nCurrent layout.';
+    const result = resolveBaseCv(
+      {
+        markdown,
+        source: 'canva',
+        updatedAt: now.toISOString(),
+        canvaDesignId: CANDIDATE.canvaDesignId,
+      },
+      now,
+      markdown,
+    );
+    assert.equal(result.status, 'ok');
+    if (result.status === 'ok') {
+      assert.match(result.markdown, /Current layout/);
+      assert.equal(result.contentRevision, contentRevision(markdown));
+    }
+  });
+
+  it('discards a same-design cache when its content revision is not the imported file', () => {
+    const imported = '# Samvel Demirtshyan\n\nLive master with Wind Forecast.';
+    const stored = {
+      markdown: '# Samvel Demirtshyan\n\nCached copy from before the in-place edit.',
       source: 'canva',
       updatedAt: now.toISOString(),
       canvaDesignId: CANDIDATE.canvaDesignId,
-    });
+    };
+    assert.equal(isStaleContent(stored, imported), true);
+    const result = resolveBaseCv(stored, now, imported);
     assert.equal(result.status, 'ok');
-    if (result.status === 'ok') assert.match(result.markdown, /Current layout/);
+    if (result.status === 'ok') {
+      assert.equal(result.markdown, imported);
+      assert.equal(result.contentRevision, contentRevision(imported));
+      assert.equal(result.canvaDesignId, 'DAHcT4n9dGU');
+    }
+  });
+
+  it('rejects a different design id instead of serving the imported file', () => {
+    const imported = '# Samvel Demirtshyan\n\nLive master with Wind Forecast.';
+    const stored = {
+      markdown: imported,
+      source: 'canva',
+      updatedAt: now.toISOString(),
+      canvaDesignId: 'DAHaQ8hNl3g',
+    };
+    assert.equal(isFromOtherDesign(stored), true);
+    assert.equal(isStaleContent(stored, imported), false);
+    const result = resolveBaseCv(stored, now, imported);
+    assert.equal(result.status, 'missing');
+    assert.equal('markdown' in result, false);
+    assert.equal(result.canvaDesignId, 'DAHcT4n9dGU');
+  });
+
+  it('imports the live master, including both apps and without the removed sections', async () => {
+    const markdown = await readImportedBaseCv();
+    assert.ok(markdown);
+    assert.match(markdown, /Aviation Weather/);
+    assert.match(markdown, /Wind Forecast/);
+    assert.match(markdown, /Node\.js\/NestJS/);
+    assert.doesNotMatch(markdown, /## Soft Skills/);
+    assert.doesNotMatch(markdown, /· NestJS ·/);
+    assert.doesNotMatch(markdown, /· Requirements ·/);
   });
 
   it('stores a Canva import only when it names the master design', () => {
@@ -63,6 +123,7 @@ describe('master CV source', () => {
       source: 'canva',
       updatedAt: now.toISOString(),
       canvaDesignId: 'DAHcT4n9dGU',
+      contentRevision: contentRevision(markdown),
     });
   });
 });

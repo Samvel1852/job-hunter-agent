@@ -20,6 +20,7 @@ export default defineTool({
       source: record.source,
       updatedAt: record.updatedAt,
       canvaDesignId: record.canvaDesignId,
+      contentRevision: record.contentRevision,
       characters: record.markdown.length,
     };
   },

@@ -43,5 +43,6 @@ describe('tailoring rules', () => {
     assert.ok(cv.includes(MASTER_SUMMARY));
     assert.match(cv, /Wind Forecast/);
     assert.match(cv, /Aviation Weather/);
+    assert.doesNotMatch(cv, /## Soft Skills/);
   });
 });
