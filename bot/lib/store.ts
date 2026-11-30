@@ -31,7 +31,7 @@ export type ApplicationPack = {
   canvaUrl?: string;
 };
 
-export type SeenRecord = { date: string; jobId: string; fingerprint?: string };
+export type SeenRecord = { date: string; jobId: string; fingerprint?: string; skipEmail?: boolean };
 
 export const deliveredFile = join(projectRoot, 'state/delivered.json');
 export const reviewDir = join(projectRoot, 'review');

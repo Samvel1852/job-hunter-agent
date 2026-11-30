@@ -13,6 +13,8 @@ export type DeliveredJob = {
   date?: string;
   jobId?: string;
   fingerprint?: string;
+  /** Delivered without a digest email, by choice. Never emailed later, on any date. */
+  skipEmail?: boolean;
 };
 
 export type PriorDigest = {
@@ -115,11 +117,16 @@ function fingerprintRole(fingerprint: string): string {
   return roleKey(company, title);
 }
 
+function sameRecord(job: DigestJob, role: string, record: DeliveredJob): boolean {
+  if (job.id !== undefined && job.id !== '' && record.jobId === job.id) return true;
+  return record.fingerprint !== undefined && record.fingerprint !== '' && fingerprintRole(record.fingerprint) === role;
+}
+
 function blockedByEarlierDelivery(job: DigestJob, role: string, delivered: DeliveredJob[], date: string): boolean {
   return delivered.some((record) => {
+    if (record.skipEmail === true) return sameRecord(job, role, record);
     if (record.date !== undefined && record.date >= date) return false;
-    if (job.id !== undefined && job.id !== '' && record.jobId === job.id) return true;
-    return record.fingerprint !== undefined && record.fingerprint !== '' && fingerprintRole(record.fingerprint) === role;
+    return sameRecord(job, role, record);
   });
 }
 
@@ -131,7 +138,8 @@ export function digestIssueDate(title: string): string | undefined {
 /**
  * Roles on this page that are not already listed in a digest issue and were
  * not saved in the delivered ledger before this date. Today's ledger entries
- * stay eligible: those packs are saved before the first send.
+ * stay eligible: those packs are saved before the first send. A ledger entry
+ * marked skipEmail is never eligible.
  */
 export function selectJobsToEmail(input: {
   jobs: DigestJob[];

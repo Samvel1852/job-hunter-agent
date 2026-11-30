@@ -20,7 +20,7 @@ export default defineTool({
     const missing = packsMissingCanva(packs);
     if (missing.length > 0 && !allowMissingCanva) {
       throw new Error(
-        `No tailored Canva CV for ${missing.map((item) => `${item.jobId} (${item.title} · ${item.company})`).join('; ')}. Create each copy with the canva-cv skill and re-save the pack with canvaUrl, then publish again.`,
+        `No tailored Canva CV for ${missing.map((item) => `${item.jobId} (${item.title} · ${item.company})`).join('; ')}. Create each copy with the canva-cv skill and re-save the pack with canvaUrl, then publish again. If this session has no Canva tools, publish again with allowMissingCanva: true.`,
       );
     }
     const html = renderDigest(day, packs);
