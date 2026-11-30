@@ -20,10 +20,10 @@ Technical Product Manager with a software engineering background and experience 
 - Delivered 15+ production features with end-to-end ownership.
 - Contributed to micro-frontend architecture across 4 independent frontend modules.
 
-### NextStack LLC — Technical Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026
+### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026
 
-- Increased monthly subscriptions by 12% by identifying NOTAMs as a paid feature.
-- Increased conversions by 7% by introducing parsed ATIS information.
+- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.
+- Increased conversions by 4% by introducing parsed ATIS information.
 - Prioritized premium features based on research, analytics, and monetization potential.
 - Managed product development across Mobile, Backend, and Design teams.
 - Led user research and feature flows with Design.
