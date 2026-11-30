@@ -57,9 +57,33 @@ Technical Product Manager with a software engineering background and experience 
 - **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016
 - **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014
 
-## Technical Skills
+## Product & Technical Skills
 
-Discovery · Roadmapping · PRDs · Prioritization · Interviews · Surveys · Competitor Research · Product Analytics · A/B Testing · KPIs · Node.js · SQL · Databases · React · Redux Saga · HTTP/HTTPS · Debugging · System Architecture · Agile/Scrum · Jira · Notion · Git
+- Product Strategy
+- Product Discovery
+- Roadmapping
+- User Research
+- Market Research
+- Competitor Analysis
+- Prioritization
+- Backlog Management
+- PRDs
+- User Story Writing
+- Requirements Gathering
+- Acceptance Criteria Definition
+- Stakeholder Management
+- Agile/Scrum
+- Product Analytics
+- KPI Definition
+- A/B Testing
+- Data-Driven Decision Making
+- Hypothesis Validation
+- SQL
+- REST APIs
+- Node.js
+- React
+- System Architecture
+- Miro
 
 ## Languages
 
