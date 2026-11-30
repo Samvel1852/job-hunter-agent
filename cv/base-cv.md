@@ -59,11 +59,7 @@ Technical Product Manager with a software engineering background and experience 
 
 ## Technical Skills
 
-Discovery · Roadmapping · PRDs · Prioritization · Interviews · Surveys · Competitor Research · Product Analytics · A/B Testing · KPIs · Node.js · NestJS · SQL · Databases · React · Redux Saga · HTTP/HTTPS · Debugging · System Architecture · Requirements · Agile/Scrum · Jira · Notion · Git
-
-## Soft Skills
-
-Team Management & Leadership · Data-Driven Decision Making · Cross-functional Collaboration · Strong Communication · Analytical & Critical Thinking · Problem Solving · Research · Results-Oriented · Ownership & Accountability
+Discovery · Roadmapping · PRDs · Prioritization · Interviews · Surveys · Competitor Research · Product Analytics · A/B Testing · KPIs · Node.js · SQL · Databases · React · Redux Saga · HTTP/HTTPS · Debugging · System Architecture · Agile/Scrum · Jira · Notion · Git
 
 ## Languages
 

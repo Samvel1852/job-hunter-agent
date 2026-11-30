@@ -32,7 +32,9 @@ live in `bot/lib/config.ts`.
 1. `get_base_cv` loads the master CV from the Canva design
    [`DAHcT4n9dGU`](https://www.canva.com/design/DAHcT4n9dGU/TWYVzqQKXQ44lBt2cbedkg/edit)
    (`CANDIDATE.canvaDesignId` in `bot/lib/config.ts`; `cv/base-cv.md` is its Markdown copy).
-   A cached copy from any other design is discarded, and the master is re-read every day.
+   A cached copy from any other design is discarded. A same-design cache is discarded when
+   its content revision does not match `cv/base-cv.md`, and that imported file is used instead.
+   The master is re-read every day.
 2. `search_jobs` queries every source, keeps only product titles, removes duplicates across
    boards and everything delivered before.
 3. The agent shortlists ~30 jobs, reads each with `get_job_details` and scores fit.
