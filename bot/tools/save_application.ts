@@ -1,5 +1,6 @@
 import { defineTool } from '@cursor/bdk/tools';
 import { z } from 'zod';
+import { canvaEditUrl } from '../lib/apply.js';
 import { DAILY_LIMIT } from '../lib/config.js';
 import { isShortCoverLetter } from '../lib/letter.js';
 import { fingerprint } from '../lib/sources/index.js';
@@ -36,7 +37,15 @@ export default defineTool({
     coverLetter: z
       .string()
       .refine(isShortCoverLetter, 'Cover letter must be the short note: Dear Hiring Team, three paragraphs, Best regards, Samvel Demirtshyan.'),
-    canvaUrl: z.string().url().optional(),
+    canvaUrl: z
+      .string()
+      .url()
+      .refine(
+        (url) => canvaEditUrl(url) !== undefined,
+        'canvaUrl must be the tailored copy, https://www.canva.com/design/<id>/edit, not the master design.',
+      )
+      .transform((url) => canvaEditUrl(url) as string)
+      .optional(),
   }),
   effect: 'write',
   dryRunResult: ({ job }) => ({ saved: false, jobId: job.id, dryRun: true }),
@@ -47,7 +56,14 @@ export default defineTool({
     const ids = await dayJobIds(kv, date);
 
     if (ids.includes(input.job.id)) {
-      await kv.put(keys.pack(input.job.id), { ...input, date, savedAt: new Date().toISOString() });
+      const existing = (await kv.get(keys.pack(input.job.id))) as ApplicationPack | undefined;
+      const canvaUrl = input.canvaUrl ?? existing?.canvaUrl;
+      await kv.put(keys.pack(input.job.id), {
+        ...input,
+        ...(canvaUrl ? { canvaUrl } : {}),
+        date,
+        savedAt: new Date().toISOString(),
+      });
       await rememberDelivered({ date, jobId: input.job.id, fingerprint: fp });
       return { saved: true, updated: true, jobId: input.job.id, todayCount: ids.length };
     }

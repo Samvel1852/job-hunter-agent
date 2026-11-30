@@ -82,6 +82,8 @@ export type ApplyRoute = {
   employerEmail?: string;
   gmailUrl?: string;
   canvaUrl?: string;
+  /** Where the Apply button goes: the Gmail draft, the company form, or the posting. Never the CV. */
+  applyHref: string;
   buttonLabel: string;
   route: string;
 };
@@ -96,6 +98,18 @@ function httpsUrl(value?: string): string | undefined {
   }
 }
 
+const CANVA_DESIGN = /^https:\/\/(?:www\.)?canva\.com\/design\/([A-Za-z0-9_-]{6,})(?:\/|$|\?)/;
+
+/**
+ * The tailored copy's edit link, `https://www.canva.com/design/<id>/edit`.
+ * Anything that is not a Canva design, or is the master design itself, is not a tailored CV.
+ */
+export function canvaEditUrl(value?: string): string | undefined {
+  const id = value ? CANVA_DESIGN.exec(value.trim())?.[1] : undefined;
+  if (!id || id === CANDIDATE.canvaDesignId) return undefined;
+  return `https://www.canva.com/design/${id}/edit`;
+}
+
 /** Prefer an employer email. Otherwise use the company's own form. A board listing is not an application. */
 export function resolveApplication(input: {
   title: string;
@@ -106,21 +120,23 @@ export function resolveApplication(input: {
   canvaUrl?: string;
 }): ApplyRoute {
   const listingUrl = httpsUrl(input.listingUrl) ?? input.listingUrl;
-  const canvaUrl = httpsUrl(input.canvaUrl);
+  const canvaUrl = canvaEditUrl(input.canvaUrl);
   const employerEmail = input.employerEmail
     ? extractEmployerEmail(input.employerEmail)
     : undefined;
   if (employerEmail) {
+    const gmailUrl = gmailComposeUrl(
+      employerEmail,
+      applicationSubject(input.title),
+      applicationMessage(input.coverLetter, canvaUrl),
+    );
     return {
       channel: 'email',
       listingUrl,
       employerEmail,
       canvaUrl,
-      gmailUrl: gmailComposeUrl(
-        employerEmail,
-        applicationSubject(input.title),
-        applicationMessage(input.coverLetter, canvaUrl),
-      ),
+      gmailUrl,
+      applyHref: gmailUrl,
       buttonLabel: 'Apply by email',
       route: `Opens Gmail from ${CANDIDATE.email} to ${employerEmail}. Subject is the job title. The cover letter and Canva CV are in the message. Press Send.`,
     };
@@ -132,16 +148,18 @@ export function resolveApplication(input: {
       listingUrl,
       applyUrl,
       canvaUrl,
+      applyHref: applyUrl,
       buttonLabel: 'Apply on company site',
-      route: 'Opens the company application form and the Canva CV, and copies the cover letter so you can paste it in.',
+      route: 'Opens the company application form and copies the cover letter so you can paste it in. Attach the CV from Open Canva CV.',
     };
   }
   return {
     channel: 'board',
     listingUrl,
     canvaUrl,
+    applyHref: listingUrl,
     buttonLabel: 'Apply on listing',
     route:
-      'This posting has no employer email and no separate company form. Apply opens the listing and the Canva CV, and copies the cover letter, so you can submit it there.',
+      'This posting has no employer email and no separate company form. Apply opens the posting and copies the cover letter, so you can submit it there. Attach the CV from Open Canva CV.',
   };
 }

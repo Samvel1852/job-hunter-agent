@@ -1,4 +1,4 @@
-import { resolveApplication } from './apply.js';
+import { canvaEditUrl, resolveApplication } from './apply.js';
 import { CANDIDATE } from './config.js';
 import type { ApplicationPack } from './store.js';
 
@@ -81,6 +81,7 @@ const STYLES = `
   button, .button { font: inherit; border: 0; border-radius: 10px; padding: 10px 16px; cursor: pointer; text-decoration: none; background: rgba(127,127,127,.18); color: inherit; }
   .primary { background: var(--accent); color: #fff; font-weight: 600; }
   .route { color: var(--muted); font-size: .85rem; margin-top: 8px; }
+  .missing { color: #b91c1c; font-weight: 600; align-self: center; }
   .toast { position: fixed; bottom: 20px; right: 20px; background: #111827; color: #fff; padding: 10px 14px; border-radius: 10px; opacity: 0; transition: opacity .2s; max-width: 420px; }
   .toast.show { opacity: 1; }
 `;
@@ -100,7 +101,6 @@ export const CLIENT_SCRIPT = `
     return true;
   };
   const copy = async (text) => { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } };
-  const openTab = (url) => { if (!url) return true; return Boolean(window.open(url, '_blank', 'noopener')); };
   document.querySelectorAll('[data-action]').forEach((button) => {
     button.addEventListener('click', async () => {
       const pack = packs[button.dataset.index];
@@ -108,29 +108,10 @@ export const CLIENT_SCRIPT = `
       if (button.dataset.action === 'letter') toast((await copy(pack.coverLetter)) ? 'Cover letter copied' : 'Copy failed');
       if (button.dataset.action === 'apply') {
         const copied = await copy(pack.coverLetter);
-        if (pack.channel === 'email') {
-          const opened = openTab(pack.gmailUrl);
-          markApplied(pack.id);
-          toast(opened
-            ? 'Gmail is open from sam.demirtshyan@gmail.com. Press Send to deliver the application.'
-            : 'Allow pop-ups, then click Apply by email again.');
-        } else if (pack.channel === 'site') {
-          const opened = openTab(pack.applyUrl);
-          if (pack.canvaUrl) openTab(pack.canvaUrl);
-          else printCv(pack);
-          markApplied(pack.id);
-          toast(opened
-            ? (copied ? 'Company form and Canva CV are open. Paste the copied cover letter and submit the form.' : 'Company form and Canva CV are open. Submit the form there.')
-            : 'Allow pop-ups, then click Apply on company site again.');
-        } else {
-          const opened = openTab(pack.listingUrl);
-          if (pack.canvaUrl) openTab(pack.canvaUrl);
-          else printCv(pack);
-          markApplied(pack.id);
-          toast(opened
-            ? (copied ? 'Listing and Canva CV are open, and the cover letter is copied. Submit it on that site.' : 'Listing and Canva CV are open. Submit the application on that site.')
-            : 'Allow pop-ups, then click Apply on listing again.');
-        }
+        markApplied(pack.id);
+        toast(pack.channel === 'email'
+          ? 'Gmail is open from sam.demirtshyan@gmail.com. Press Send to deliver the application.'
+          : (copied ? 'The posting is open and the cover letter is copied. Attach the Canva CV and submit it there.' : 'The posting is open. Attach the Canva CV and submit it there.'));
       }
     });
   });
@@ -173,12 +154,19 @@ function renderPack(pack: ApplicationPack, index: number): string {
     <details><summary>Preview tailored CV</summary><div class="doc">${renderMarkdown(pack.cvMarkdown)}</div></details>
     <details><summary>Preview cover letter</summary><div class="doc letter">${escapeHtml(pack.coverLetter)}</div></details>
     <div class="actions">
-      <button class="primary" data-action="apply" data-index="${index}">${escapeHtml(route.buttonLabel)}</button>
+      <a class="button primary" data-action="apply" data-index="${index}" href="${safeHref(route.applyHref)}" target="_blank" rel="noopener">${escapeHtml(route.buttonLabel)}</a>
+      ${route.canvaUrl ? `<a class="button" data-canva href="${safeHref(route.canvaUrl)}" target="_blank" rel="noopener">Open Canva CV</a>` : '<span class="missing">Canva CV missing</span>'}
       <button data-action="cv" data-index="${index}">Download CV (PDF)</button>
       <button data-action="letter" data-index="${index}">Copy cover letter</button>
-      ${pack.canvaUrl ? `<a class="button" href="${safeHref(pack.canvaUrl)}" target="_blank" rel="noopener">Open Canva CV</a>` : ''}
     </div>
   </article>`;
+}
+
+/** Packs whose tailored Canva copy is missing or is not a Canva design edit link. */
+export function packsMissingCanva(packs: ApplicationPack[]): { jobId: string; title: string; company: string }[] {
+  return packs
+    .filter((pack) => canvaEditUrl(pack.canvaUrl) === undefined)
+    .map((pack) => ({ jobId: pack.job.id, title: pack.job.title, company: pack.job.company }));
 }
 
 export function renderDigest(date: string, packs: ApplicationPack[]): string {
@@ -196,8 +184,7 @@ export function renderDigest(date: string, packs: ApplicationPack[]): string {
       id: pack.job.id,
       channel: route.channel,
       listingUrl: route.listingUrl,
-      ...(route.applyUrl ? { applyUrl: route.applyUrl } : {}),
-      ...(route.gmailUrl ? { gmailUrl: route.gmailUrl } : {}),
+      applyUrl: route.applyUrl ?? route.listingUrl,
       ...(route.canvaUrl ? { canvaUrl: route.canvaUrl } : {}),
       ...(route.employerEmail ? { employerEmail: route.employerEmail } : {}),
       coverLetter: pack.coverLetter,
@@ -217,7 +204,7 @@ export function renderDigest(date: string, packs: ApplicationPack[]): string {
 <body>
 <header>
   <h1>${sorted.length} best-fit Product roles · ${escapeHtml(date)}</h1>
-  <p><strong>View posting</strong> opens the job listing. <strong>Apply by email</strong> opens Gmail from ${escapeHtml(CANDIDATE.email)} with the cover letter and Canva CV filled in; press Send to deliver it. <strong>Apply on company site</strong> opens the employer form and the Canva CV, and copies the cover letter.</p>
+  <p><strong>Apply</strong> opens the job's own application form or posting and copies the cover letter. <strong>Apply by email</strong> opens Gmail from ${escapeHtml(CANDIDATE.email)} with the cover letter and Canva CV filled in; press Send to deliver it. <strong>Open Canva CV</strong> opens the tailored CV for that role.</p>
 </header>
 ${sorted.map(renderPack).join('\n') || '<p>No matches were saved for this day yet.</p>'}
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
