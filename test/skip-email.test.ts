@@ -59,12 +59,15 @@ describe('roles delivered without an email', () => {
     );
   });
 
-  it('leave nothing to email from the committed 2026-12-01 page', () => {
+  it('still emails new roles on the merged 2026-12-01 page but never Flight Centre or Spotify', () => {
     const page = parseReviewPage(readFileSync('review/2026-12-01.html', 'utf8'));
     const ledger = JSON.parse(readFileSync('state/delivered.json', 'utf8')) as { jobs: DeliveredJob[] };
-    assert.deepEqual(
-      planDailyEmail({ jobs: page.jobs, date, delivered: ledger.jobs, priorIssues: [] }),
-      { action: 'skip', reason: 'already-sent', additions: [] },
-    );
+    const plan = planDailyEmail({ jobs: page.jobs, date, delivered: ledger.jobs, priorIssues: [] });
+    assert.equal(plan.action, 'send');
+    if (plan.action !== 'send') return;
+    const ids = new Set(plan.jobs.map((job) => job.id));
+    assert.equal(ids.has('linkedin:4496392538'), false);
+    assert.equal(ids.has('linkedin:4463378788'), false);
+    assert.equal(plan.jobs.length, 13);
   });
 });

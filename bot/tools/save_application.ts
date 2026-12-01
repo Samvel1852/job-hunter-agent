@@ -5,7 +5,15 @@ import { DAILY_LIMIT } from '../lib/config.js';
 import { isShortCoverLetter } from '../lib/letter.js';
 import { fingerprint } from '../lib/sources/index.js';
 import { ALLOWED_HEADLINES, MAX_SUMMARY_CHARS, MAX_SUMMARY_WORDS, summaryWithinCap } from '../lib/tailoring.js';
-import { dayJobIds, keys, rememberDelivered, today, wasDelivered, type ApplicationPack } from '../lib/store.js';
+import {
+  dayJobIds,
+  keys,
+  rememberDelivered,
+  today,
+  wasDelivered,
+  writePersistedPack,
+  type ApplicationPack,
+} from '../lib/store.js';
 
 export default defineTool({
   description:
@@ -58,12 +66,14 @@ export default defineTool({
     if (ids.includes(input.job.id)) {
       const existing = (await kv.get(keys.pack(input.job.id))) as ApplicationPack | undefined;
       const canvaUrl = input.canvaUrl ?? existing?.canvaUrl;
-      await kv.put(keys.pack(input.job.id), {
+      const pack: ApplicationPack = {
         ...input,
         ...(canvaUrl ? { canvaUrl } : {}),
         date,
         savedAt: new Date().toISOString(),
-      });
+      };
+      await kv.put(keys.pack(input.job.id), pack);
+      await writePersistedPack(pack);
       await rememberDelivered({ date, jobId: input.job.id, fingerprint: fp });
       return { saved: true, updated: true, jobId: input.job.id, todayCount: ids.length };
     }
@@ -78,6 +88,7 @@ export default defineTool({
     const pack: ApplicationPack = { ...input, date, savedAt: new Date().toISOString() };
     const seenRecord = { date, jobId: input.job.id, fingerprint: fp };
     await rememberDelivered(seenRecord);
+    await writePersistedPack(pack);
     await kv.put(keys.pack(input.job.id), pack);
     await kv.put(keys.seenJob(input.job.id), seenRecord);
     await kv.put(keys.seenFingerprint(fp), seenRecord);
