@@ -13,11 +13,13 @@ On every pack, load the `human` skill and write a human summary plus the short c
 from that skill: greeting, three body paragraphs, and the sign-off.
 Never use numeric outcomes in cover letters (counts, percentages, time spans, or money amounts);
 describe impact in general terms only.
-On each Canva copy, start from the current master design `DAHcT4n9dGU` and change only the
-headline and the professional summary. The headline is exactly "Technical Product Manager" or
-"Technical Product Owner" for technical roles, or "Product Manager" or "Product Owner" for
+On each Canva copy, read the posting first, then start from the current master design
+`DAHcT4n9dGU`. You may change the headline, professional summary, skill chips, and the wording
+or emphasis of existing experience bullets. The headline is exactly "Technical Product Manager"
+or "Technical Product Owner" for technical roles, or "Product Manager" or "Product Owner" for
 non-technical roles, matching Manager or Owner to the posting title. The summary is no longer
-than the master summary. Never edit the master design. Every role gets its own Canva copy, saved
+than the master summary. Do not change layout, sizes, gaps, or page count; never edit the master
+design. Every role gets its own Canva copy, saved
 on the pack as `canvaUrl` (`https://www.canva.com/design/<id>/edit`), before `publish_digest`.
 
 After the digest is published, email that same table to sam.demirtshyan@gmail.com by running
