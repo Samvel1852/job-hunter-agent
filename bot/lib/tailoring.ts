@@ -27,3 +27,27 @@ export function summaryWithinCap(text: string): boolean {
   const trimmed = text.trim();
   return trimmed.length > 0 && trimmed.length <= MAX_SUMMARY_CHARS && wordCount(trimmed) <= MAX_SUMMARY_WORDS;
 }
+
+export type TailoredPackFields = {
+  headline: string;
+  summary: string;
+  cvMarkdown: string;
+  canvaUrl?: string;
+};
+
+/** Validates fields that save_application enforces for headline and summary. */
+export function validateTailoredPack(fields: TailoredPackFields): { ok: true } | { ok: false; reason: string } {
+  if (!isAllowedHeadline(fields.headline)) {
+    return { ok: false, reason: `Headline must be one of: ${ALLOWED_HEADLINES.join(', ')}` };
+  }
+  if (!summaryWithinCap(fields.summary)) {
+    return {
+      ok: false,
+      reason: `Summary must be at most ${MAX_SUMMARY_CHARS} characters and ${MAX_SUMMARY_WORDS} words`,
+    };
+  }
+  if (fields.cvMarkdown.trim().length < 400) {
+    return { ok: false, reason: 'cvMarkdown is too short' };
+  }
+  return { ok: true };
+}

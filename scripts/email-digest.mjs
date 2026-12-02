@@ -85,6 +85,8 @@ async function readDelivered() {
   }
 }
 
+const resend = process.argv.includes('--resend');
+
 const { date, jobs: pageJobs } = await latestReview();
 if (pageJobs.length === 0) {
   console.error(`Review page for ${date} has no roles, so nothing was emailed.`);
@@ -94,7 +96,7 @@ if (pageJobs.length === 0) {
 const delivered = await readDelivered();
 const errors = await sourceErrors(date);
 if (process.argv.includes('--dry-run')) {
-  const preview = planDailyEmail({ jobs: pageJobs, date, delivered, priorIssues: [] });
+  const preview = planDailyEmail({ jobs: pageJobs, date, delivered, priorIssues: [], resend });
   const count = preview.action === 'send' ? preview.jobs.length : 0;
   console.log(`${count} new matches for ${date}\n${count} roles\n${errors.join('; ')}`);
   process.exit(0);
@@ -149,10 +151,15 @@ async function listDigestIssues() {
   return { ok: true, issues };
 }
 
-function sameDayIssue(issues) {
+function sameDayIssues(issues) {
   return issues
     .filter((issue) => /^\d+ new matches for \d{4}-\d{2}-\d{2}$/.test(issue.title) && issue.title.endsWith(date))
-    .sort((left, right) => left.number - right.number)[0];
+    .sort((left, right) => left.number - right.number);
+}
+
+function sameDayIssue(issues) {
+  const matches = sameDayIssues(issues);
+  return matches[matches.length - 1];
 }
 
 async function finishAlreadySent(issues, additions) {
@@ -198,14 +205,64 @@ async function listedPlan() {
   return {
     ok: true,
     issues: listed.issues,
-    plan: planDailyEmail({ jobs: pageJobs, date, delivered, priorIssues: listed.issues }),
+    plan: planDailyEmail({ jobs: pageJobs, date, delivered, priorIssues: listed.issues, resend }),
   };
+}
+
+async function deliverResend(issues, jobs) {
+  const existing = sameDayIssue(issues);
+  const title = `${jobs.length} new matches for ${date}`;
+  const body = renderDigestIssueBody({ date, reviewUrl, jobs, errors, mention: MENTION });
+  if (existing?.number) {
+    const patched = await github(token, 'PATCH', `/repos/${OWNER}/${REPO}/issues/${existing.number}`, { title, body });
+    if (!patched.ok) {
+      console.error(`Could not update digest issue #${existing.number} (${patched.status}).`);
+      process.exit(1);
+    }
+    const comment = await github(token, 'POST', `/repos/${OWNER}/${REPO}/issues/${existing.number}/comments`, {
+      body: `**Corrected digest for ${date}** (updated Canva CV links on the review page).\n\n${MENTION}`,
+    });
+    if (!comment.ok) {
+      console.error(`Could not comment on digest issue #${existing.number} (${comment.status}).`);
+      process.exit(1);
+    }
+    console.log(
+      JSON.stringify({
+        delivered: true,
+        resent: true,
+        url: existing.html_url,
+        number: existing.number,
+        commentId: comment.body.id,
+      }),
+    );
+    process.exit(0);
+  }
+  const created = await github(token, 'POST', `/repos/${OWNER}/${REPO}/issues`, { title, body });
+  if (!created.ok) {
+    console.error(
+      `Could not open the digest issue (${created.status}): ${redact(JSON.stringify(created.body)).slice(0, 400)}`,
+    );
+    process.exit(1);
+  }
+  console.log(
+    JSON.stringify({
+      delivered: true,
+      resent: true,
+      url: created.body.html_url,
+      author: created.body.user?.login ?? null,
+      number: created.body.number,
+    }),
+  );
+  process.exit(0);
 }
 
 const firstPass = await listedPlan();
 if (!firstPass.ok) {
   console.error(`Could not check previously emailed digests (${firstPass.status}), so nothing was emailed.`);
   process.exit(1);
+}
+if (resend && firstPass.plan.action === 'send') {
+  await deliverResend(firstPass.issues, firstPass.plan.jobs);
 }
 if (firstPass.plan.action === 'skip') await finishAlreadySent(firstPass.issues, firstPass.plan.additions);
 

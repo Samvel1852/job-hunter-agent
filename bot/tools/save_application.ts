@@ -17,7 +17,7 @@ import {
 
 export default defineTool({
   description:
-    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV and cover letter) into today's shortlist. Enforces the daily limit and never accepts a job delivered before.",
+    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV markdown and cover letter) into today's shortlist. cvMarkdown may reorder skills and reword experience bullets for emphasis using only master-CV facts. Enforces headline whitelist, summary cap, daily limit, and never accepts a job delivered before.",
   inputSchema: z.object({
     job: z.object({
       id: z.string(),

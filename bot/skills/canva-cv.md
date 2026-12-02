@@ -27,17 +27,24 @@ Never edit the master design in place.
 
 1. Create a copy of design `DAHcT4n9dGU` named `CV - <Company> - <Job title>`. If the
    connector cannot copy designs, skip Canva tailoring for this run and leave `canvaUrl` empty.
-2. In the copy, replace only two text elements: the headline (the line under the name) and
-   the professional summary paragraph. Do not change the layout, sections, icons, links,
-   skill chips, fonts, positions, page count, or any other text.
+2. Read the full job posting first. In the copy you may change text only in these places:
+   the headline (line under the name), the professional summary paragraph, the skill chips,
+   and the wording or emphasis of existing experience bullets (same employers, titles, dates,
+   and metrics as the master — reword only). Do not change layout, section order, icons, links,
+   fonts, sizes, alignments, the 0.6 cm gaps, page count, or add a page. Never edit employers,
+   dates, job titles, degrees, certifications, or invent metrics.
    - Headline: exactly `Technical Product Manager` or `Technical Product Owner` for technical
      roles, or `Product Manager` or `Product Owner` for non-technical roles. Pick Manager or
      Owner to match the posting title. No other words.
    - Professional summary: no longer than the master summary (at most 373 characters and
      45 words). Reword toward the role using only master-CV facts. If the new text would
      grow the box or push the `PRODUCTS I MANAGED` section, shorten it or cancel.
-   Commit the edit transaction only when the preview matches the master apart from those two
-   texts. Cancel it if any step fails or anything else moves.
+   - Skill chips: reorder or rephrase chip labels using skills already on the master CV; do
+     not add chips that are not on the master.
+   - Experience bullets: emphasize responsibilities that match the posting; keep every fact
+     truthful and do not add new bullets.
+   Commit the edit transaction only when the preview matches the master layout apart from
+   those tailored texts. Cancel if any step fails, anything moves, or a second page appears.
 3. Export the copy as PDF when the connector supports it.
 4. Re-save the pack with `save_application` (same job and content) adding `canvaUrl` set to the
    copy's edit URL, `https://www.canva.com/design/<copy id>/edit`. Never the master id, and never

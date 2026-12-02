@@ -130,4 +130,32 @@ describe('digest email dedupe', () => {
     );
     assert.equal(parsed[2]?.title, 'Technical Product Manager | Platform');
   });
+
+  it('resends every eligible role when resend is true even if a digest issue exists', () => {
+    const priorIssues = sent(roles, date);
+    const normal = planDailyEmail({ jobs: roles, date, delivered: [], priorIssues });
+    assert.equal(normal.action, 'skip');
+    const again = planDailyEmail({ jobs: roles, date, delivered: [], priorIssues, resend: true });
+    assert.equal(again.action, 'send');
+    assert.deepEqual(
+      again.jobs.map((item) => item.id),
+      roles.map((item) => item.id),
+    );
+  });
+
+  it('still respects skipEmail on resend when delivered marks skipEmail', () => {
+    const flight = job('linkedin:4496392538', 'Flight Centre Travel Group', 'Senior Product Manager');
+    const delivered: DeliveredJob[] = [
+      { date: '2026-12-01', jobId: flight.id, fingerprint: roleKey(flight.company, flight.title), skipEmail: true },
+    ];
+    const plan = planDailyEmail({
+      jobs: [flight, job('linkedin:9', 'Acme', 'Product Owner')],
+      date,
+      delivered,
+      priorIssues: [],
+      resend: true,
+    });
+    assert.equal(plan.action, 'send');
+    assert.deepEqual(plan.jobs.map((item) => item.id), ['linkedin:9']);
+  });
 });
