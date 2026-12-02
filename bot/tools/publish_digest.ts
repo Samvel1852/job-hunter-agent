@@ -5,7 +5,7 @@ import { loadPacks, today, writeReviewPage } from '../lib/store.js';
 
 export default defineTool({
   description:
-    "Build the review page for a day's saved application packs (default: today). The page previews every tailored CV and cover letter, links each role's tailored Canva CV, and has an Apply link to the job's own posting or form. Call it after every pack is re-saved with its canvaUrl. It refuses while any pack has no tailored Canva copy unless allowMissingCanva is set, which is only for runs where the Canva connector is unavailable.",
+    "Build the review page for a day's saved application packs (default: today), merging every pack already persisted for that date with packs from this session instead of replacing earlier runs. The page previews every tailored CV and cover letter, links each role's tailored Canva CV, and has an Apply link to the job's own posting or form. Call it after every pack is re-saved with its canvaUrl. It refuses while any pack has no tailored Canva copy unless allowMissingCanva is set, which is only for runs where the Canva connector is unavailable.",
   inputSchema: z.object({
     date: z
       .string()
