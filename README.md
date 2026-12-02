@@ -81,13 +81,17 @@ The final reply links the review page (`/v1/artifacts/<id>/content`); locally it
 the project state directory under `files/deployment/digests/<date>.html`. Open it in a browser:
 
 - **View posting** opens the job listing.
+- **Open Canva CV** opens that role's tailored Canva copy (`https://www.canva.com/design/<id>/edit`).
+  `publish_digest` refuses to publish while any role has none.
 - **Apply by email** opens Gmail as sam.demirtshyan@gmail.com, addressed to the employer, with
   the cover letter and the Canva CV link already in the message. Press Send to deliver it.
-- **Apply on company site** opens the employer's own form, opens the Canva CV, and copies the
-  cover letter so it can be pasted in.
+- **Apply on company site** opens the employer's own form and copies the cover letter so it can
+  be pasted in.
 - **Apply on listing** is used when the posting has no employer email and no separate form
-  (for example LinkedIn Easy Apply). It opens that listing and the Canva CV, and copies the
-  cover letter. The final submit on that site stays with you.
+  (for example LinkedIn Easy Apply). It opens that posting and copies the cover letter. The
+  final submit on that site stays with you.
+
+Apply never opens the CV. The digest issue lists the same Canva CV and Apply links per role.
 - **Download CV (PDF)** opens the tailored CV and the print dialog (save as PDF).
 
 ## Develop

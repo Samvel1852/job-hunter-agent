@@ -40,4 +40,5 @@ Never edit the master design in place.
    texts. Cancel it if any step fails or anything else moves.
 3. Export the copy as PDF when the connector supports it.
 4. Re-save the pack with `save_application` (same job and content) adding `canvaUrl` set to the
-   copy's edit or export URL.
+   copy's edit URL, `https://www.canva.com/design/<copy id>/edit`. Never the master id, and never
+   an export or download URL.

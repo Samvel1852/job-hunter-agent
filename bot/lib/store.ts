@@ -1,7 +1,8 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { HostKvApi } from '@cursor/bdk';
+import { defaultCvMarkdown, parseReviewPageToApplicationPacks } from './packImport.js';
 import { CANDIDATE } from './config.js';
 import { sameOpening } from './sources/index.js';
 
@@ -31,10 +32,15 @@ export type ApplicationPack = {
   canvaUrl?: string;
 };
 
-export type SeenRecord = { date: string; jobId: string; fingerprint?: string };
+export type SeenRecord = { date: string; jobId: string; fingerprint?: string; skipEmail?: boolean };
 
 export const deliveredFile = join(projectRoot, 'state/delivered.json');
 export const reviewDir = join(projectRoot, 'review');
+export const packsDir = join(projectRoot, 'state/packs');
+
+export function packFileName(jobId: string): string {
+  return `${jobId.replace(/:/g, '__')}.json`;
+}
 
 export type BaseCv = {
   markdown: string;
@@ -75,10 +81,73 @@ export async function readDelivered(file = deliveredFile): Promise<SeenRecord[]>
 
 export async function rememberDelivered(record: SeenRecord, file = deliveredFile): Promise<void> {
   const jobs = await readDelivered(file);
-  if (jobs.some((job) => job.jobId === record.jobId)) return;
-  jobs.push(record);
+  const index = jobs.findIndex((job) => job.jobId === record.jobId);
+  if (index === -1) {
+    jobs.push(record);
+  } else {
+    jobs[index] = { ...jobs[index], ...record };
+  }
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, `${JSON.stringify({ jobs }, null, 2)}\n`);
+}
+
+export async function writePersistedPack(pack: ApplicationPack): Promise<void> {
+  await mkdir(packsDir, { recursive: true });
+  await writeFile(join(packsDir, packFileName(pack.job.id)), `${JSON.stringify(pack, null, 2)}\n`);
+}
+
+export async function readPersistedPack(jobId: string): Promise<ApplicationPack | undefined> {
+  try {
+    return JSON.parse(await readFile(join(packsDir, packFileName(jobId)), 'utf8')) as ApplicationPack;
+  } catch {
+    return undefined;
+  }
+}
+
+export async function listPersistedPackFiles(): Promise<string[]> {
+  try {
+    const names = await readdir(packsDir);
+    return names.filter((name) => name.endsWith('.json'));
+  } catch {
+    return [];
+  }
+}
+
+export async function loadPersistedPacksForDate(date: string): Promise<ApplicationPack[]> {
+  const files = await listPersistedPackFiles();
+  const packs: ApplicationPack[] = [];
+  for (const file of files) {
+    try {
+      const pack = JSON.parse(await readFile(join(packsDir, file), 'utf8')) as ApplicationPack;
+      if (pack.date === date) packs.push(pack);
+    } catch {
+      continue;
+    }
+  }
+  return packs;
+}
+
+/** Combine packs for one calendar day; newer savedAt wins per job id. */
+export function mergeApplicationPacks(...groups: ApplicationPack[][]): ApplicationPack[] {
+  const byId = new Map<string, ApplicationPack>();
+  for (const pack of groups.flat()) {
+    const existing = byId.get(pack.job.id);
+    if (!existing || pack.savedAt > existing.savedAt) byId.set(pack.job.id, pack);
+  }
+  return [...byId.values()];
+}
+
+async function packsFromExistingReviewPage(date: string, wantIds: string[]): Promise<ApplicationPack[]> {
+  if (wantIds.length === 0) return [];
+  try {
+    const html = await readFile(join(reviewDir, `${date}.html`), 'utf8');
+    const cvMarkdown = await defaultCvMarkdown();
+    const imported = parseReviewPageToApplicationPacks(html, date, cvMarkdown);
+    const want = new Set(wantIds);
+    return imported.filter((pack) => want.has(pack.job.id));
+  } catch {
+    return [];
+  }
 }
 
 export async function wasDelivered(
@@ -114,6 +183,15 @@ export async function writeReviewPage(date: string, html: string): Promise<strin
 
 export async function loadPacks(kv: HostKvApi, date: string): Promise<ApplicationPack[]> {
   const ids = await dayJobIds(kv, date);
-  const packs = await Promise.all(ids.map((id) => kv.get(keys.pack(id))));
-  return packs.filter(Boolean) as ApplicationPack[];
+  const fromKv = (await Promise.all(ids.map((id) => kv.get(keys.pack(id))))).filter(Boolean) as ApplicationPack[];
+  const fromDiskById = (await Promise.all(ids.map((id) => readPersistedPack(id)))).filter(Boolean) as ApplicationPack[];
+  const fromDiskForDate = await loadPersistedPacksForDate(date);
+  let merged = mergeApplicationPacks(fromDiskForDate, fromDiskById, fromKv).filter((pack) => pack.date === date);
+  const have = new Set(merged.map((pack) => pack.job.id));
+  const missingIds = ids.filter((id) => !have.has(id));
+  if (missingIds.length > 0) {
+    const fromReview = await packsFromExistingReviewPage(date, missingIds);
+    merged = mergeApplicationPacks(merged, fromReview);
+  }
+  return merged.sort((a, b) => b.fitScore - a.fitScore);
 }

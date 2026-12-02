@@ -5,12 +5,16 @@ export type DigestJob = {
   location?: string;
   source?: string;
   score?: string;
+  canvaUrl?: string;
+  applyUrl?: string;
 };
 
 export type DeliveredJob = {
   date?: string;
   jobId?: string;
   fingerprint?: string;
+  /** Delivered without a digest email, by choice. Never emailed later, on any date. */
+  skipEmail?: boolean;
 };
 
 export type PriorDigest = {
@@ -38,15 +42,21 @@ function cell(value: string): string {
   return value.replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
 }
 
+function link(label: string, url?: string): string {
+  return url && /^https:\/\/[^\s()|]+$/.test(url) ? `[${label}](${url})` : 'missing';
+}
+
+const LINK = /^\[[^\]]*\]\((https:\/\/[^\s()]+)\)$/;
+
 export function renderIssueTable(jobs: DigestJob[]): string {
   const lines = [
-    '| # | Fit | Role | Company | Location | Source |',
-    '| - | --- | ---- | ------- | -------- | ------ |',
+    '| # | Fit | Role | Company | Location | Source | CV | Apply |',
+    '| - | --- | ---- | ------- | -------- | ------ | -- | ----- |',
   ];
   jobs.forEach((job, index) => {
     const score = String(job.score ?? '').replace(/%$/, '') || '0';
     lines.push(
-      `| ${index + 1} | ${score}% | ${cell(job.title)} | ${cell(job.company)} | ${cell(job.location ?? '')} | ${cell(job.source ?? '')} |`,
+      `| ${index + 1} | ${score}% | ${cell(job.title)} | ${cell(job.company)} | ${cell(job.location ?? '')} | ${cell(job.source ?? '')} | ${link('Canva CV', job.canvaUrl)} | ${link('Apply', job.applyUrl)} |`,
     );
   });
   return lines.join('\n');
@@ -85,12 +95,16 @@ export function parseEmailedJobs(body: string): DigestJob[] {
     const title = fields[2] ?? '';
     const company = fields[3] ?? '';
     if (title === '' || company === '') continue;
+    const canvaUrl = LINK.exec(fields[6] ?? '')?.[1];
+    const applyUrl = LINK.exec(fields[7] ?? '')?.[1];
     jobs.push({
       title,
       company,
       score: (fields[1] ?? '').replace(/%$/, ''),
       location: fields[4] ?? '',
       source: fields[5] ?? '',
+      ...(canvaUrl ? { canvaUrl } : {}),
+      ...(applyUrl ? { applyUrl } : {}),
     });
   }
   return jobs;
@@ -103,11 +117,16 @@ function fingerprintRole(fingerprint: string): string {
   return roleKey(company, title);
 }
 
+function sameRecord(job: DigestJob, role: string, record: DeliveredJob): boolean {
+  if (job.id !== undefined && job.id !== '' && record.jobId === job.id) return true;
+  return record.fingerprint !== undefined && record.fingerprint !== '' && fingerprintRole(record.fingerprint) === role;
+}
+
 function blockedByEarlierDelivery(job: DigestJob, role: string, delivered: DeliveredJob[], date: string): boolean {
   return delivered.some((record) => {
+    if (record.skipEmail === true) return sameRecord(job, role, record);
     if (record.date !== undefined && record.date >= date) return false;
-    if (job.id !== undefined && job.id !== '' && record.jobId === job.id) return true;
-    return record.fingerprint !== undefined && record.fingerprint !== '' && fingerprintRole(record.fingerprint) === role;
+    return sameRecord(job, role, record);
   });
 }
 
@@ -119,7 +138,8 @@ export function digestIssueDate(title: string): string | undefined {
 /**
  * Roles on this page that are not already listed in a digest issue and were
  * not saved in the delivered ledger before this date. Today's ledger entries
- * stay eligible: those packs are saved before the first send.
+ * stay eligible: those packs are saved before the first send. A ledger entry
+ * marked skipEmail is never eligible.
  */
 export function selectJobsToEmail(input: {
   jobs: DigestJob[];
@@ -215,4 +235,69 @@ export function renderDigestIssueBody(input: {
     input.mention ?? '',
   ];
   return lines.filter((line, index, all) => line !== '' || all[index - 1] !== '').join('\n');
+}
+
+function decodeHtml(value: string): string {
+  return value
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, '&');
+}
+
+type PagePack = { id?: unknown; applyUrl?: unknown; listingUrl?: unknown; canvaUrl?: unknown };
+
+function pagePacks(html: string): Map<string, PagePack> {
+  const raw = /<script type="application\/json" id="packs">([\s\S]*?)<\/script>/.exec(html)?.[1];
+  const byId = new Map<string, PagePack>();
+  if (!raw) return byId;
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return byId;
+    for (const item of parsed as PagePack[]) {
+      if (typeof item?.id === 'string') byId.set(item.id, item);
+    }
+  } catch {
+    return byId;
+  }
+  return byId;
+}
+
+const text = (value: unknown): string | undefined => (typeof value === 'string' && value !== '' ? value : undefined);
+
+/** Date and roles on a review page, with each role's Canva CV and the job's own apply URL. */
+export function parseReviewPage(html: string): { date?: string; jobs: DigestJob[] } {
+  const date = /<h1>.*?·\s*(\d{4}-\d{2}-\d{2})<\/h1>/.exec(html)?.[1];
+  const packs = pagePacks(html);
+  const seenIds = new Set<string>();
+  const seenRoles = new Set<string>();
+  const jobs: DigestJob[] = [];
+  for (const block of html.split('<article').slice(1)) {
+    const id = decodeHtml(/data-job="([^"]+)"/.exec(block)?.[1] ?? '');
+    const title = decodeHtml(/<h2>(.*?)<\/h2>/.exec(block)?.[1] ?? '');
+    const meta = decodeHtml(/<div class="meta">(.*?)<\/div>/.exec(block)?.[1] ?? '');
+    const [company = '', location = ''] = meta.split(' · ').map((part) => part.trim());
+    const source = decodeHtml(/<span class="badge">(.*?)<\/span>/.exec(block)?.[1] ?? '');
+    const score = /<div class="score">(\d+)%/.exec(block)?.[1] ?? '';
+    if (!title) continue;
+    const role = roleKey(company, title);
+    if ((id && seenIds.has(id)) || seenRoles.has(role)) continue;
+    if (id) seenIds.add(id);
+    seenRoles.add(role);
+    const pack = packs.get(id);
+    const canvaUrl = text(pack?.canvaUrl);
+    const applyUrl = text(pack?.applyUrl) ?? text(pack?.listingUrl);
+    jobs.push({
+      id,
+      title,
+      company,
+      location,
+      source,
+      score,
+      ...(canvaUrl ? { canvaUrl } : {}),
+      ...(applyUrl ? { applyUrl } : {}),
+    });
+  }
+  return { date, jobs };
 }
