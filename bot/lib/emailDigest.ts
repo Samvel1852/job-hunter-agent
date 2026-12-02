@@ -146,19 +146,23 @@ export function selectJobsToEmail(input: {
   date: string;
   delivered?: DeliveredJob[];
   priorIssues?: PriorDigest[];
+  /** When true, resend all roles on the page (still respects skipEmail). Ignores prior digest issues. */
+  ignorePriorDigest?: boolean;
 }): DigestJob[] {
   const delivered = input.delivered ?? [];
   const emailed = new Set<string>();
   let sameDateOpaque = false;
-  for (const issue of input.priorIssues ?? []) {
-    const when = DIGEST_TITLE.exec(issue.title ?? '')?.[2];
-    if (when === undefined) continue;
-    const parsed = parseEmailedJobs(issue.body ?? '');
-    if (parsed.length === 0) {
-      if (when === input.date) sameDateOpaque = true;
-      continue;
+  if (!input.ignorePriorDigest) {
+    for (const issue of input.priorIssues ?? []) {
+      const when = DIGEST_TITLE.exec(issue.title ?? '')?.[2];
+      if (when === undefined) continue;
+      const parsed = parseEmailedJobs(issue.body ?? '');
+      if (parsed.length === 0) {
+        if (when === input.date) sameDateOpaque = true;
+        continue;
+      }
+      for (const job of parsed) emailed.add(roleKey(job.company, job.title));
     }
-    for (const job of parsed) emailed.add(roleKey(job.company, job.title));
   }
 
   const selected: DigestJob[] = [];
@@ -193,7 +197,16 @@ export function planDailyEmail(input: {
   date: string;
   delivered?: DeliveredJob[];
   priorIssues?: PriorDigest[];
+  /** Explicit resend: deliver every eligible role on the page again (e.g. corrected Canva links). */
+  resend?: boolean;
 }): DailyEmailPlan {
+  if (input.resend) {
+    const jobs = selectJobsToEmail({ ...input, ignorePriorDigest: true });
+    if (jobs.length === 0) {
+      return { action: 'skip', reason: 'already-sent', additions: [] };
+    }
+    return { action: 'send', jobs };
+  }
   const fresh = selectJobsToEmail(input);
   const alreadySent = (input.priorIssues ?? []).some((issue) => digestIssueDate(issue.title ?? '') === input.date);
   if (alreadySent || fresh.length === 0) {

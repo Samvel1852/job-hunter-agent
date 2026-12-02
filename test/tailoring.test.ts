@@ -8,6 +8,8 @@ import {
   MAX_SUMMARY_CHARS,
   MAX_SUMMARY_WORDS,
   summaryWithinCap,
+  validateTailoredPack,
+  type TailoredPackFields,
 } from '../bot/lib/tailoring.js';
 
 describe('tailoring rules', () => {
@@ -44,5 +46,34 @@ describe('tailoring rules', () => {
     assert.match(cv, /Wind Forecast/);
     assert.match(cv, /Aviation Weather/);
     assert.doesNotMatch(cv, /## Soft Skills/);
+  });
+
+  it('accepts a full tailored pack object that follows headline and summary rules', async () => {
+    const cv = await readFile(new URL('../cv/base-cv.md', import.meta.url), 'utf8');
+    const pack: TailoredPackFields = {
+      headline: 'Product Manager',
+      summary:
+        'Product Manager with a software engineering background, strong in product strategy, roadmaps, user research, PRDs, analytics, and cross-functional delivery. Customer-focused and analytical, with experience improving onboarding, adoption, and monetization on technical products.',
+      cvMarkdown: cv.replace(
+        'Technical Product Manager',
+        'Product Manager',
+      ).replace(MASTER_SUMMARY, 'Product Manager with a software engineering background, strong in product strategy, roadmaps, user research, PRDs, analytics, and cross-functional delivery. Customer-focused and analytical, with experience improving onboarding, adoption, and monetization on technical products.'),
+      canvaUrl: 'https://www.canva.com/design/DAHctest1234/edit',
+    };
+  assert.equal(validateTailoredPack(pack).ok, true);
+    assert.equal(isAllowedHeadline(pack.headline), true);
+    assert.equal(summaryWithinCap(pack.summary), true);
+  });
+
+  it('rejects tailored packs with invalid headline or summary', () => {
+    const base: TailoredPackFields = {
+      headline: 'Product Manager',
+      summary: MASTER_SUMMARY,
+      cvMarkdown: 'x'.repeat(400),
+    };
+    assert.equal(validateTailoredPack(base).ok, true);
+    assert.equal(validateTailoredPack({ ...base, headline: 'Senior Product Manager' }).ok, false);
+    assert.equal(validateTailoredPack({ ...base, summary: `${MASTER_SUMMARY}!` }).ok, false);
+    assert.equal(validateTailoredPack({ ...base, cvMarkdown: 'short' }).ok, false);
   });
 });

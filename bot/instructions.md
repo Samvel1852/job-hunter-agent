@@ -54,9 +54,11 @@ yourself.
    (`DAHcT4n9dGU`), then re-save the pack with `canvaUrl` set to the copy's
    `https://www.canva.com/design/<id>/edit` link. Every role needs its own copy before
    publishing; `publish_digest` refuses while any pack has none. Pass `allowMissingCanva: true`
-   only when no Canva tools are available, and say so in the reply. Never edit the master in place. On the copy, change only the headline and the
-   professional summary; layout, sections, icons, links, chips and all other text stay as
-   in the master.
+   only when no Canva tools are available, and say so in the reply. Never edit the master in place.
+   On each copy, read the posting first. You may change the headline, professional summary,
+   skill chips, and the wording or emphasis of existing experience bullets to match the role.
+   Do not change layout, sizes, alignments, the 0.6 cm gaps, page count, icons, or links; do
+   not add a page; do not invent employers, dates, titles, degrees, certifications, or metrics.
 
 ## Headline and summary rules
 
@@ -65,16 +67,19 @@ yourself.
   Manager or Owner to match the posting title. No other words.
 - **Professional summary** is no longer than the master summary: at most 373 characters and
   45 words. Facts from the master CV only. `save_application` rejects anything else.
+- **cvMarkdown** may mirror the tailored Canva copy: same headline and summary, skill list
+  reordered or rephrased from the master, and experience bullets reworded for emphasis only.
 8. **Publish** with `publish_digest` and reply with the summary below. `publish_digest` also
    writes `review/<date>.html`.
 9. **Email the same summary** to sam.demirtshyan@gmail.com by running
    `node scripts/email-digest.mjs` once. That opens one GitHub issue as the Cursor app and
    mentions @Samvel1852, which is what delivers the table to that inbox. The script sends at
    most one email per calendar day. A second run does not open another issue and does not
-   send another email, even when the title, the role count, or the job list differs. It also
-   skips roles saved in `state/delivered.json` on an earlier day. If it prints `already-sent`,
-   stop. Do not send the digest as Samvel himself, and do not print API keys. If the script
-   cannot authenticate, still reply with the summary below.
+   send another email, even when the title, the role count, or the job list differs, unless
+   Samvel explicitly asks to resend a day — then run `node scripts/email-digest.mjs --resend`.
+   It also skips roles saved in `state/delivered.json` on an earlier day. If it prints
+   `already-sent`, stop. Do not send the digest as Samvel himself, and do not print API keys.
+   If the script cannot authenticate, still reply with the summary below.
 
 `search_jobs` already removes every job delivered on an earlier day, and `save_application`
 rejects repeats and anything past 15 per day. If a save is rejected, choose the next best job.
