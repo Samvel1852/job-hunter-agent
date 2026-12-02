@@ -5,9 +5,9 @@ import { fileURLToPath } from 'node:url';
 import {
   mergeDigestJobs,
   parseEmailedJobs,
+  parseReviewPage,
   planDailyEmail,
   renderDigestIssueBody,
-  roleKey,
 } from '../bot/lib/emailDigest.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,37 +28,6 @@ function githubRepo() {
   // then shows a blank page.
   const reviewPrefix = relative(gitRoot, reviewDir).split('\\').join('/');
   return { owner: match[1], repo: match[2], branch: 'main', reviewPrefix };
-}
-
-function decode(value) {
-  return value
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'");
-}
-
-function parseDigest(html) {
-  const date = /<h1>.*?·\s*(\d{4}-\d{2}-\d{2})<\/h1>/.exec(html)?.[1];
-  const seenIds = new Set();
-  const seenRoles = new Set();
-  const jobs = [];
-  for (const block of html.split('<article').slice(1)) {
-    const id = /data-job="([^"]+)"/.exec(block)?.[1] ?? '';
-    const title = decode(/<h2>(.*?)<\/h2>/.exec(block)?.[1] ?? '');
-    const meta = decode(/<div class="meta">(.*?)<\/div>/.exec(block)?.[1] ?? '');
-    const [company, location] = meta.split(' · ').map((part) => part.trim());
-    const source = /<span class="badge">(.*?)<\/span>/.exec(block)?.[1] ?? '';
-    const score = /<div class="score">(\d+)%/.exec(block)?.[1] ?? '';
-    if (!title) continue;
-    const role = roleKey(company ?? '', title);
-    if ((id && seenIds.has(id)) || seenRoles.has(role)) continue;
-    if (id) seenIds.add(id);
-    seenRoles.add(role);
-    jobs.push({ id, title, company: company ?? '', location: location ?? '', source, score });
-  }
-  return { date, jobs };
 }
 
 function redact(text) {
@@ -93,7 +62,7 @@ async function latestReview() {
   if (names.length === 0) throw new Error('No review page to email.');
   const name = names[names.length - 1];
   const html = await readFile(join(reviewDir, name), 'utf8');
-  const parsed = parseDigest(html);
+  const parsed = parseReviewPage(html);
   parsed.date ??= name.slice(0, 10);
   return parsed;
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "savedAt": "2026-12-01T00:31:06.000Z",
+  "job": {
+    "id": "linkedin:4463378788",
+    "source": "linkedin",
+    "title": "Senior Product Manager - Audiobooks Format Foundations",
+    "company": "Spotify",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4463378788",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4463378788"
+  },
+  "fitScore": 48,
+  "fitReasons": [
+    "Managed consumer mobile apps (Aviation Weather, Wind Forecast) across Mobile, Backend and Design teams.",
+    "Uses user research, product analytics and A/B testing to make product decisions, as the posting asks.",
+    "Engineering background helps balance technical considerations with user needs and business impact."
+  ],
+  "gaps": [
+    "Asks for 5+ years of product management; the CV shows product management since Sep 2024.",
+    "No audiobook, ebook or digital reading experience.",
+    "Based in Armenia; Stockholm or London needs relocation."
+  ],
+  "headline": "Product Manager",
+  "summary": "Product Manager with a software engineering background and experience building mobile consumer products from discovery to launch, including user research, product analytics, A/B testing, and cross-functional delivery. Analytical and customer-focused, with technical thinking used to improve user journeys, engagement, and product performance.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nTechnical Product Manager\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background and experience building digital products from discovery to launch. Skilled in product strategy, roadmaps, user research, requirements definition, analytics, and cross-functional delivery. Customer-focused and analytical, with a strong interest in improving user journeys, conversion, and product performance.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- Delivered 15+ production features with end-to-end ownership.\n- Contributed to micro-frontend architecture across 4 independent frontend modules.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Strategy\n- Product Discovery\n- Roadmapping\n- User Research\n- Market Research\n- Competitor Analysis\n- Prioritization\n- Backlog Management\n- PRDs\n- User Story Writing\n- Requirements Gathering\n- Acceptance Criteria Definition\n- Stakeholder Management\n- Agile/Scrum\n- Product Analytics\n- KPI Definition\n- A/B Testing\n- Data-Driven Decision Making\n- Hypothesis Validation\n- SQL\n- REST APIs\n- Node.js\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Senior Product Manager, Audiobooks Format Foundations role. My background combines hands-on product management and software engineering, with experience in user research, product analytics, A/B testing, and delivery with mobile, backend, and design teams.\n\nI've used customer insights and product data to identify opportunities and deliver improvements in consumer mobile apps. I'm particularly interested in this role because it covers the whole listener journey, from discovery and evaluation through playback and the library.\n\nI'm based in Armenia and open to relocating to Stockholm or London for a hybrid role. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHcbBxiSn0/edit"
+}
