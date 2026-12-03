@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "kept": [
+    "linkedin:4482436557",
+    "linkedin:4495459265",
+    "linkedin:4495718016",
+    "linkedin:4496367153",
+    "linkedin:4496911363"
+  ],
+  "dropped": {
+    "linkedin:4497875611": "Lincoln Financial Fort Wayne — US hybrid, relocation not available",
+    "linkedin:4452392882": "Qualcomm San Diego onsite — US + similar Staff PM Data Center AI delivered 2026-11-06",
+    "linkedin:4495470390": "FDE Times recruiter listing of AWS Forward Deployed Engineering TPM — same role delivered 2026-12-01 as AWS Berlin FDE"
+  },
+  "sourceErrors": [
+    "linkedin: some Product Manager / Product Owner queries returned 429"
+  ]
+}
