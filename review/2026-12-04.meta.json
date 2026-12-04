@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "kept": [
+    "linkedin:4498518556",
+    "linkedin:4497199935",
+    "linkedin:4497512733",
+    "google-careers:124525448498422470"
+  ],
+  "dropped": {
+    "linkedin:4497522333": "Viterbit Senior PM — posting in Spanish, no Spanish on CV, Spain remote work-eligibility unclear",
+    "linkedin:4498551477": "Byron Group Product Owner Senior — French-speaking environment, no French on CV",
+    "linkedin:4498595374": "AL Sydbank Product Owner til Risiko — Danish required, not on CV",
+    "google-careers:102758004486480582": "Google PM Hiring and Onboarding — San Jose/Austin onsite, no US work authorization",
+    "google-careers:126465399326679750": "Google Senior PM AI Developer Platform Search — Mountain View, US work authorization not on CV",
+    "google-careers:81872339808985798": "Google Senior PM Play Store Search — Mountain View onsite, no US visa",
+    "google-careers:134112296539431622": "Google Regional Product Lead Measurement CEE — language requirement + similar GCS EMEA Measurement lead delivered 2026-12-02",
+    "google-careers:136369319033348806": "Google Regional Product Lead Measurement French — French fluency required + similar GCS EMEA Measurement lead delivered 2026-12-02",
+    "google-careers:140380337451475654": "Google Regional Product Lead Measurement German — German fluency required + similar GCS EMEA Measurement lead delivered 2026-12-02",
+    "google-careers:126486083889177286": "Google Regional Product Lead Measurement Italian — Italian fluency required + similar GCS EMEA Measurement lead delivered 2026-12-02",
+    "remoteok:1138424": "6sense VP Product Management — Remote US Only and VP seniority"
+  },
+  "sourceErrors": [
+    "linkedin: Technical Product Manager @ eu 429",
+    "linkedin: Technical Product Manager @ us 429",
+    "linkedin: Product Owner @ uae 429"
+  ]
+}
