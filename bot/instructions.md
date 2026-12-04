@@ -57,8 +57,10 @@ yourself.
    only when no Canva tools are available, and say so in the reply. Never edit the master in place.
    On each copy, read the posting first. You may change the headline, professional summary,
    skill chips, and the wording or emphasis of existing experience bullets to match the role.
-   Do not change layout, sizes, alignments, the 0.6 cm gaps, page count, icons, or links; do
-   not add a page; do not invent employers, dates, titles, degrees, certifications, or metrics.
+   After you change chip labels, resize each skill chip to fit its text (even padding, label
+   centered, one line). Do not change layout, sizes (except those chip widths), alignments, the
+   0.6 cm gaps, page count, icons, or links; do not add a page; do not invent employers, dates,
+   titles, degrees, certifications, or metrics.
 
 ## Headline and summary rules
 
