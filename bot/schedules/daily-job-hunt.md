@@ -18,9 +18,15 @@ On each Canva copy, read the posting first, then start from the current master d
 or emphasis of existing experience bullets. The headline is exactly "Technical Product Manager"
 or "Technical Product Owner" for technical roles, or "Product Manager" or "Product Owner" for
 non-technical roles, matching Manager or Owner to the posting title. The summary is no longer
-than the master summary. Do not change layout, sizes, gaps, or page count; never edit the master
-design. Every role gets its own Canva copy, saved
-on the pack as `canvaUrl` (`https://www.canva.com/design/<id>/edit`), before `publish_digest`.
+than the master summary. Never edit the master design in place. Every role gets its own Canva copy.
+
+Skill chips on each copy: text box width matches ink width; pill is label plus 16 px horizontal
+padding, 20 px height, one line; pack left to right with 8 px gaps across the content width;
+last row left-aligned; shrink the skills section to the last row plus 0.6 cm. Do not change
+other layout, page count, or invent CV facts.
+
+Save each copy on the pack as `canvaUrl` (`https://www.canva.com/design/<id>/edit`) before
+`publish_digest`.
 
 After the digest is published, email that same table to sam.demirtshyan@gmail.com by running
 `node scripts/email-digest.mjs` once from this project. It sends at most one email per

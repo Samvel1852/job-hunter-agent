@@ -55,12 +55,15 @@ async function github(token, method, path, body) {
   return { ok: response.ok, status: response.status, body: parsed };
 }
 
-async function latestReview() {
+async function loadReview(dateArg) {
   const names = (await readdir(reviewDir))
     .filter((name) => /^\d{4}-\d{2}-\d{2}\.html$/.test(name))
     .sort();
   if (names.length === 0) throw new Error('No review page to email.');
-  const name = names[names.length - 1];
+  const name = dateArg ? `${dateArg}.html` : names[names.length - 1];
+  if (dateArg && !names.includes(name)) {
+    throw new Error(`No review page for ${dateArg}.`);
+  }
   const html = await readFile(join(reviewDir, name), 'utf8');
   const parsed = parseReviewPage(html);
   parsed.date ??= name.slice(0, 10);
@@ -85,9 +88,15 @@ async function readDelivered() {
   }
 }
 
+// Usage: node scripts/email-digest.mjs [--date YYYY-MM-DD] [--resend] [--dry-run]
 const resend = process.argv.includes('--resend');
+const dateFlag = process.argv.find((arg, index) => process.argv[index - 1] === '--date');
+if (dateFlag && !/^\d{4}-\d{2}-\d{2}$/.test(dateFlag)) {
+  console.error('--date must be YYYY-MM-DD');
+  process.exit(2);
+}
 
-const { date, jobs: pageJobs } = await latestReview();
+const { date, jobs: pageJobs } = await loadReview(dateFlag);
 if (pageJobs.length === 0) {
   console.error(`Review page for ${date} has no roles, so nothing was emailed.`);
   process.exit(1);
