@@ -31,7 +31,8 @@ Never edit the master design in place.
    the headline (line under the name), the professional summary paragraph, the skill chips,
    and the wording or emphasis of existing experience bullets (same employers, titles, dates,
    and metrics as the master — reword only). Do not change layout, section order, icons, links,
-   fonts, sizes, alignments, the 0.6 cm gaps, page count, or add a page. Never edit employers,
+   fonts, alignments, the 0.6 cm gaps, or page count; chip width may change only to fit the
+   label as below. Never add a page. Never edit employers,
    dates, job titles, degrees, certifications, or invent metrics.
    - Headline: exactly `Technical Product Manager` or `Technical Product Owner` for technical
      roles, or `Product Manager` or `Product Owner` for non-technical roles. Pick Manager or
@@ -40,7 +41,9 @@ Never edit the master design in place.
      45 words). Reword toward the role using only master-CV facts. If the new text would
      grow the box or push the `PRODUCTS I MANAGED` section, shorten it or cancel.
    - Skill chips: reorder or rephrase chip labels using skills already on the master CV; do
-     not add chips that are not on the master.
+     not add chips that are not on the master. After each label change, resize the chip to fit
+     its text with even padding on all sides, the label centered, and the label on one line (do
+     not leave chips at the master width when the label is shorter or longer).
    - Experience bullets: emphasize responsibilities that match the posting; keep every fact
      truthful and do not add new bullets.
    Commit the edit transaction only when the preview matches the master layout apart from
