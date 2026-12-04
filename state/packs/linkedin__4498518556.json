@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "savedAt": "2026-12-04T21:05:06.507Z",
+  "job": {
+    "id": "linkedin:4498518556",
+    "source": "linkedin",
+    "title": "Senior Product Manager B2B platform",
+    "company": "ScholarshipOwl",
+    "location": "Armenia",
+    "region": "armenia",
+    "url": "https://www.linkedin.com/jobs/view/4498518556",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4498518556"
+  },
+  "fitScore": 78,
+  "fitReasons": [
+    "Discovery-before-build and B2B roadmap ownership align with NextStack research-led prioritization and monetization work.",
+    "Hands-on product analytics, SQL, and agile delivery with engineering and design.",
+    "Fully remote role listed for Armenia matches candidate location.",
+    "Technical background supports clear requirements and cross-functional execution.",
+    "English working language fits upper-intermediate level for async remote team."
+  ],
+  "gaps": [
+    "Posting asks 5+ years PM with senior B2B SaaS tenure; formal PM title is newer.",
+    "No demonstrated B2B SaaS or Mixpanel-specific tooling on CV.",
+    "Consumer mobile portfolio rather than two-sided marketplace experience."
+  ],
+  "headline": "Product Manager",
+  "summary": "Product Manager with a software engineering background. Experienced in product discovery, roadmapping, user research, prioritization, analytics, and agile delivery with engineering and design teams. Analytical and technical in approach, customer-focused, with a strong interest in improving product performance.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Manager\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background and experience building digital products from discovery to launch. Skilled in product strategy, roadmaps, user research, requirements definition, analytics, and cross-functional delivery. Customer-focused and analytical, with a strong interest in improving user journeys, conversion, and product performance.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- Delivered 15+ production features with end-to-end ownership.\n- Contributed to micro-frontend architecture across 4 independent frontend modules.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Discovery\n- Roadmapping\n- User Research\n- Prioritization\n- Product Analytics\n- Agile/Scrum\n- Stakeholder Management\n- PRDs\n- A/B Testing\n- Requirements Gathering\n- Product Strategy\n- Market Research\n- Competitor Analysis\n- Backlog Management\n- User Story Writing\n- Acceptance Criteria Definition\n- KPI Definition\n- Data-Driven Decision Making\n- Hypothesis Validation\n- SQL\n- REST APIs\n- Node.js\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Senior Product Manager B2B platform role. My background combines hands-on product management and software engineering, with experience in product discovery, roadmapping, user research, prioritization, product analytics, and agile delivery with engineering and design teams.\n\nI've used customer research and product data to find opportunities, prioritize them, and ship improvements tied to monetization. I'm particularly interested in this role because it centers on owning a B2B roadmap and doing discovery before anything gets built.\n\nI'm based in Armenia, and the fully remote setup suits me well. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHczHvna48/edit"
+}
