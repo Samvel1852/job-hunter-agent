@@ -41,9 +41,11 @@ Never edit the master design in place.
      45 words). Reword toward the role using only master-CV facts. If the new text would
      grow the box or push the `PRODUCTS I MANAGED` section, shorten it or cancel.
    - Skill chips: reorder or rephrase chip labels using skills already on the master CV; do
-     not add chips that are not on the master. After each label change, resize the chip to fit
-     its text with even padding on all sides, the label centered, and the label on one line (do
-     not leave chips at the master width when the label is shorter or longer).
+     not add chips that are not on the master. After label changes, apply the skill chip layout:
+     text box width equals ink width (no right slack inside the box); pill is label plus 16 px
+     padding left and right, 20 px height, one line; pack pills left to right across the skills
+     content width with 8 px gaps; last row stays left-aligned; shrink the skills section height
+     to the last row plus 0.6 cm below it.
    - Experience bullets: emphasize responsibilities that match the posting; keep every fact
      truthful and do not add new bullets.
    Commit the edit transaction only when the preview matches the master layout apart from

@@ -57,10 +57,28 @@ yourself.
    only when no Canva tools are available, and say so in the reply. Never edit the master in place.
    On each copy, read the posting first. You may change the headline, professional summary,
    skill chips, and the wording or emphasis of existing experience bullets to match the role.
-   After you change chip labels, resize each skill chip to fit its text (even padding, label
-   centered, one line). Do not change layout, sizes (except those chip widths), alignments, the
-   0.6 cm gaps, page count, icons, or links; do not add a page; do not invent employers, dates,
-   titles, degrees, certifications, or metrics.
+   After you change chip labels, lay out skill chips with the **Skill chip layout** rules below.
+   Do not change layout outside the skills block, sizes except chip widths/positions and skills
+   section height, alignments elsewhere, the 0.6 cm gaps between major sections, page count, icons,
+   or links; do not add a page; do not invent employers, dates, titles, degrees, certifications,
+   or metrics.
+
+## Skill chip layout
+
+When tailoring skill chips on a Canva copy (never on master `DAHcT4n9dGU`):
+
+- Each label sits in a text box that matches the ink width of the text; do not leave empty width
+  to the right of the label inside the box.
+- The visible pill is the label plus **16 px** horizontal padding on each side, **20 px** total
+  height, and **one line** of text (no wrapping).
+- Pack pills **left to right** across the skills content width with **8 px** gaps between pills;
+  start each new row at the left edge; do **not** justify or stretch the last row.
+- After packing, shrink the **Product & Technical Skills** section frame height to the bottom of
+  the last chip row plus **0.6 cm** margin below it.
+- Reorder or rephrase chip labels only from skills already on the master; do not add chips.
+
+Headline, professional summary, skill chips, and experience emphasis may match the job posting.
+Use only facts from the master CV; never edit master `DAHcT4n9dGU` in place.
 
 ## Headline and summary rules
 
