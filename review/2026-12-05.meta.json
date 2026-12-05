@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "kept": [
+    "linkedin:4497537246",
+    "linkedin:4495168119",
+    "linkedin:4497706725"
+  ],
+  "dropped": {
+    "google-careers:142759680613982918": "Google PM Physical Security Engineering Threat Response — Kirkland onsite, no US work authorization",
+    "linkedin:4497523630": "Google Senior PM Google Cloud Databases — Sunnyvale onsite, no US visa, Canva copy missing",
+    "linkedin:4498893554": "SAIC Product Owner — Secret clearance and US citizenship required",
+    "linkedin:4495722463": "Jungle Gaming Senior PM Sportsbook — posting in Portuguese, no Portuguese on CV",
+    "google-careers:103168109170303686": "Google Senior PM Databases & Analytics — Sunnyvale onsite, no US work authorization",
+    "linkedin:4495792282": "Tandem Interim PO Integration Platform — recruiter listing, 10-15 years banking, 12-month Abu Dhabi onsite contract",
+    "google-careers:118837998044226246": "Google PM Lead Co-Scientist HLS — Mountain View / US apply path, 10 years PM, no US authorization"
+  },
+  "sourceErrors": [
+    "linkedin: Product Owner @ eu 429",
+    "linkedin: Product Manager @ uae 429"
+  ]
+}

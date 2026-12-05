@@ -1,6 +1,3163 @@
 {
   "jobs": [
     {
+      "date": "2026-10-17",
+      "jobId": "staffam:166149",
+      "fingerprint": "optimum partners armenia|technical product owner"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4480344476",
+      "fingerprint": "tabby|senior product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4477388698",
+      "fingerprint": "softana|product owner"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4450222349",
+      "fingerprint": "between group|technical product manager plataforma api"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "remoteok:1135792",
+      "fingerprint": "blend|product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4477718290",
+      "fingerprint": "burjx|product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "remoteok:1133455",
+      "fingerprint": "distru|senior product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4465621284",
+      "fingerprint": "basis technologies|product owner klario"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "staffam:166045",
+      "fingerprint": "amio bank|product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "remoteok:1137421",
+      "fingerprint": "bjak|technical product manager ai stockbroking app"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "google-careers:88210291245884102",
+      "fingerprint": "google|product manager i chrome web store"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4451399520",
+      "fingerprint": "rib software|agile product owner analytics platform"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4479100712",
+      "fingerprint": "perficient|product owner"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4468018297",
+      "fingerprint": "cognizant|consulting manager data product owner aviation"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:3811296961",
+      "fingerprint": "revolut|product owner ux"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4476008316",
+      "fingerprint": "discovered mena|senior product manager relocation to dubai"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4471119201",
+      "fingerprint": "kunai part of the pwc network|technical product manager payments reporting"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4478385573",
+      "fingerprint": "ansen technology|product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4477300192",
+      "fingerprint": "neogov croatia|platform product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "remoteok:1133665",
+      "fingerprint": "ripjar|product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "remoteok:1135112",
+      "fingerprint": "360dialog|product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4336821317",
+      "fingerprint": "scale ai|product manager of ai applications global public sector"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "remoteok:1133393",
+      "fingerprint": "padsplit|product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4479338041",
+      "fingerprint": "vaporvm|technical product manager information security"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "remoteok:1133737",
+      "fingerprint": "cambridge spark|product manager"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "remoteok:1134961",
+      "fingerprint": "delinea|senior product manager platform"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4461227490",
+      "fingerprint": "alan|product lead armenia"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4479369131",
+      "fingerprint": "jobgether|product manager payments infrastructure"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "linkedin:4465767418",
+      "fingerprint": "cfi financial group|product owner ib"
+    },
+    {
+      "date": "2026-10-18",
+      "jobId": "staffam:165459",
+      "fingerprint": "vtb bank armenia|passive and commission product manager"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4470020914",
+      "fingerprint": "kraken|senior product manager pro onboarding"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4479972332",
+      "fingerprint": "neptune software|product manager"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4469318702",
+      "fingerprint": "spotify|senior product manager user platform"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4478433431",
+      "fingerprint": "next ventures|product manager trading platform rules risk"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4478792592",
+      "fingerprint": "amazon|senior product manager technical intelligent cloud hosting icon"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "google-careers:96333526101566150",
+      "fingerprint": "google|product manager ii cloud billing"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4478286247",
+      "fingerprint": "smartbet|product owner"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "google-careers:129175929833300678",
+      "fingerprint": "google|technical product manager google ads"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4479974653",
+      "fingerprint": "paysafe|senior technical product manager risk compliance"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4470890164",
+      "fingerprint": "veriff|senior technical product manager biometric authentication"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4467278136",
+      "fingerprint": "stripe|product manager connect growth monetization"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4454074669",
+      "fingerprint": "mongodb|senior product manager"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4471127438",
+      "fingerprint": "amazon|sr product manager technical tax engine tax engine"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4480128161",
+      "fingerprint": "revun|senior technical product manager"
+    },
+    {
+      "date": "2026-10-19",
+      "jobId": "linkedin:4480186785",
+      "fingerprint": "tether io|product manager on ramp swap 100 remote"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "google-careers:110008704119513798",
+      "fingerprint": "google|product manager pixel connectivity experiences"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "remoteok:1137414",
+      "fingerprint": "magic eden|senior growth product manager ai native"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4478672794",
+      "fingerprint": "emirates|technical product owner airline engineer mro digital aircraft"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4481562115",
+      "fingerprint": "padide shimi|product manager"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4480246539",
+      "fingerprint": "dedalus|product owner"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4417144347",
+      "fingerprint": "spidersilk|product manager ai products"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4480463245",
+      "fingerprint": "jobgether|product owner matchmaking"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4463252103",
+      "fingerprint": "cint|senior product manager exchange"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4477585956",
+      "fingerprint": "iqvia|senior product manager agentic ai"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4481734534",
+      "fingerprint": "htc global services|product owner data airline domain"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4463332634",
+      "fingerprint": "mashreq|product owner injaz rbg remittances squad retail banking group"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4462770662",
+      "fingerprint": "voodoo|senior product manager paper io 2"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4480217861",
+      "fingerprint": "q tech|senior product manager core platform"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "google-careers:129561448245273286",
+      "fingerprint": "google|product manager core metrics and surfaces"
+    },
+    {
+      "date": "2026-10-20",
+      "jobId": "linkedin:4455281198",
+      "fingerprint": "orifarm|supply chain product owner"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4481106872",
+      "fingerprint": "salmon group ltd|technical product manager"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4482076500",
+      "fingerprint": "between group|technical product manager api product manager api as a product remoto"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4478615825",
+      "fingerprint": "codeforge|growth product manager"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "himalayas:https://himalayas.app/companies/product-people/jobs/associate-product-management-consultant-f-m-x-8425116562",
+      "fingerprint": "product people|associate product management consultant f m x"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4482084020",
+      "fingerprint": "splitmetrics|senior product manager core"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4480705384",
+      "fingerprint": "fundraise up|product manager campaign pages"
+    },
+    {
+      "date": "2026-10-17",
+      "jobId": "linkedin:4480990986",
+      "fingerprint": "tabby|senior product manager card billing statements"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4480499866",
+      "fingerprint": "fundraise up|senior product manager lab"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4455710494",
+      "fingerprint": "shift4|senior technical product manager"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4481114070",
+      "fingerprint": "bybit|p2p product manager"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4480268327",
+      "fingerprint": "capital com|senior product owner fraud and transaction monitoring"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/product-manager",
+      "fingerprint": "productive playhouse|product manager"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4482050602",
+      "fingerprint": "wrike|senior product manager ai platform ecosystem"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4462961654",
+      "fingerprint": "nordnet bank ab|product owner securities brokerage"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4465820630",
+      "fingerprint": "forcepoint|principal product manager"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4473507468",
+      "fingerprint": "sinclair inc|product owner"
+    },
+    {
+      "date": "2026-10-21",
+      "jobId": "linkedin:4453701414",
+      "fingerprint": "fenergo|senior product owner"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4481317546",
+      "fingerprint": "ampstek|product owner air cargo domain experience must"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4480049949",
+      "fingerprint": "emirates|associate technical product owner web mobile"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4482475470",
+      "fingerprint": "hostaway|senior product manager core platform 100 remote emea"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "google-careers:98591892920246982",
+      "fingerprint": "google|product manager i ads sellside apps"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4455790819",
+      "fingerprint": "amazon web services aws|senior product manager technical amazon elastic block store ebs"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4471122631",
+      "fingerprint": "audible|senior product manager tech creator products"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4455796538",
+      "fingerprint": "amazon web services aws|senior product manager tech aws distributed sql"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4482476368",
+      "fingerprint": "edison smart|senior technical product owner ai machine learning"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4479433438",
+      "fingerprint": "emirates|technical product manager"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4462956829",
+      "fingerprint": "ambu|global upstream product manager endointelligence"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4478253376",
+      "fingerprint": "salt|senior product manager otc trading"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4481208798",
+      "fingerprint": "ameren|senior product owner"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4474589968",
+      "fingerprint": "charles river laboratories|product owner and scrum master"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "linkedin:4472342903",
+      "fingerprint": "echostar corporation|it product owner"
+    },
+    {
+      "date": "2026-10-22",
+      "jobId": "google-careers:79858471788257990",
+      "fingerprint": "google|product manager ii chrome open media team"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "staffam:166522",
+      "fingerprint": "fast bank cjsc|loans product owner retail banking"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4463468825",
+      "fingerprint": "intermedia intelligent communications|senior product manager integration builder"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "staffam:166521",
+      "fingerprint": "fast bank cjsc|deposits product owner retail banking"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4474729609",
+      "fingerprint": "rightangled|product manager"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4480625170",
+      "fingerprint": "ehealth armenia|product manager"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4482870250",
+      "fingerprint": "theron solutions|product owner"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4481768168",
+      "fingerprint": "fervo energy|senior technical product manager internal software"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4361502691",
+      "fingerprint": "dalux|product manager shape the future of construction tech with dalux"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4480093043",
+      "fingerprint": "world courier|product owner cold chain monitoring"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4482890468",
+      "fingerprint": "tabby|senior product manager p2p and local transfers"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4430620788",
+      "fingerprint": "nextera energy inc|sr product manager i nea"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "google-careers:77732306646639302",
+      "fingerprint": "google|product manager ii ads"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "google-careers:132523062271582918",
+      "fingerprint": "google|product manager ii geo guidance experience"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4480233385",
+      "fingerprint": "pantherx rare pharmacy|senior product owner it"
+    },
+    {
+      "date": "2026-10-23",
+      "jobId": "linkedin:4480262698",
+      "fingerprint": "capital com|senior product owner financial investigation unit"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4481301246",
+      "fingerprint": "myzoi financial inclusion technologies|product manager"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4473785630",
+      "fingerprint": "datavant ireland|senior technical product manager data connectivity"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4482761194",
+      "fingerprint": "baxter planning|technical product manager hybrid"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "google-careers:96267989195596486",
+      "fingerprint": "google|product manager ii android adaptive apps"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "google-careers:125907275037450950",
+      "fingerprint": "youtube|product manager i youtube youth"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "google-careers:87658886164554438",
+      "fingerprint": "google|product manager ii watch software consumer and developer communications experiences"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "google-careers:88895029291950790",
+      "fingerprint": "google|product manager media effectiveness"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4432707491",
+      "fingerprint": "biorce|product owner"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4454860113",
+      "fingerprint": "atlassian|senior product manager data cloud and connectors"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4456019639",
+      "fingerprint": "siemens energy|product owner for substation automation software f m d"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "staffam:166386",
+      "fingerprint": "amio bank|head of product implementation growth unit"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4479410912",
+      "fingerprint": "cr dito agr cola|product owner canais digitais"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4471966284",
+      "fingerprint": "netdocuments|lead product manager"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4455780876",
+      "fingerprint": "amazon|principal product manager technical amazon fulfillment technologies external fulfillment"
+    },
+    {
+      "date": "2026-10-24",
+      "jobId": "linkedin:4480461180",
+      "fingerprint": "mphasis|technical product manager"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "staffam:166156",
+      "fingerprint": "softconstruct|product owner chinese english speaker"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4465353856",
+      "fingerprint": "amazon|sr product manager tech selling partner trust"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4471438649",
+      "fingerprint": "solas it recruitment|product owner"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4482848980",
+      "fingerprint": "truesec|senior product owner"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "google-careers:143083158491800262",
+      "fingerprint": "google|product manager search intelligence"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4474544830",
+      "fingerprint": "prime video amazon mgm studios|senior product manager tech pv commerce international product"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4408330891",
+      "fingerprint": "jeppesen foreflight|product owner crew tracking"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "google-careers:87555834866737862",
+      "fingerprint": "google|product manager ii security privacy google cloud"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4482461837",
+      "fingerprint": "amazon|sr product manager technical amazon fulfillment technology"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4455909937",
+      "fingerprint": "amazon web services aws|senior product manager tech aws application protection"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4297752027",
+      "fingerprint": "databricks|sr product manager databricks ai"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4481918388",
+      "fingerprint": "morgan stanley|product owner crypto assistant vice president"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "google-careers:120855912461017798",
+      "fingerprint": "youtube|product manager ii youtube search"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4472986847",
+      "fingerprint": "ibm|confluent senior product manager cloud networking"
+    },
+    {
+      "date": "2026-10-25",
+      "jobId": "linkedin:4481114010",
+      "fingerprint": "deltaconx ag|technical product manager owner uae"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4460462855",
+      "fingerprint": "bytedance|senior product manager corporate information systems ai vertical team"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4480704523",
+      "fingerprint": "fundraise up|group product manager"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4457021390",
+      "fingerprint": "supermicro|sr solution product manager"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4481648600",
+      "fingerprint": "comera pay|product manager cards prepaid debit and credit"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4397571145",
+      "fingerprint": "apollo coding life|product owner"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4483580112",
+      "fingerprint": "loom consulting|product owner"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4483581601",
+      "fingerprint": "bhs corrugated spain sl|product manager digital solutions m f x"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4483704902",
+      "fingerprint": "oliver wyman|oliver wyman digital ai product owner dubai abu dhabi"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4483535825",
+      "fingerprint": "sbs|senior product owner"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4483510882",
+      "fingerprint": "kast|product manager onboarding kyc"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "google-careers:89286065394721478",
+      "fingerprint": "google|product manager i google display ads gvp and walled gardens"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4479409048",
+      "fingerprint": "salt|global technical product owner ai ml banking"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "google-careers:120774939442586310",
+      "fingerprint": "google|product manager ai foundations data engineering"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4480454932",
+      "fingerprint": "lunar|senior product manager"
+    },
+    {
+      "date": "2026-10-26",
+      "jobId": "linkedin:4472306673",
+      "fingerprint": "kraken|product manager ii financial crime operations"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4474285637",
+      "fingerprint": "kraken|senior product manager payments platform"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4484042467",
+      "fingerprint": "windsor ai|technical product manager data saas"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4481875046",
+      "fingerprint": "confidential|product owner manager"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4484205188",
+      "fingerprint": "infuse|senior product manager remote contract"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:140671157203280582",
+      "fingerprint": "google|product manager i"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:127813468228068038",
+      "fingerprint": "google|product manager agent ai gup"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4465811675",
+      "fingerprint": "forcepoint|senior product manager ai data security"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4483629354",
+      "fingerprint": "fox talent|product manager"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:91277374636597958",
+      "fingerprint": "google|global product lead product gtm sellside apps platforms"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:105325757395280582",
+      "fingerprint": "google|product manager google health guardian"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4481782537",
+      "fingerprint": "amazon|principal product manager tech ww sustainability technology"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:90019524744487622",
+      "fingerprint": "google|product manager multimodal data pipelines ai foundations"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:95467879738024646",
+      "fingerprint": "youtube|product manager ii youtube adversarial abuse"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "google-careers:112812211809723078",
+      "fingerprint": "google|product manager ii app connect adoption"
+    },
+    {
+      "date": "2026-10-27",
+      "jobId": "linkedin:4481771240",
+      "fingerprint": "voodoo|senior product manager real time bidding"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4484463246",
+      "fingerprint": "flight centre travel group|product owner disruption"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4464243511",
+      "fingerprint": "intermedia intelligent communications|sr product manager ai builder"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "himalayas:https://himalayas.app/companies/munich-ventures/jobs/product-owner",
+      "fingerprint": "munich ventures|product owner"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "google-careers:132436158708622022",
+      "fingerprint": "google|product manager web builder tooling experience"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4456218177",
+      "fingerprint": "veeva systems|product manager vault crm suite"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4470286939",
+      "fingerprint": "idnow|senior product manager trust platform core f m d"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4482520070",
+      "fingerprint": "emirates|technical product owner airline operations service delivery"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4482269103",
+      "fingerprint": "bloomberg|product manager data license dl"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4479414628",
+      "fingerprint": "etihad|technical product manager guest experience"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4484442159",
+      "fingerprint": "network international|micro sme product manager"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4433128673",
+      "fingerprint": "bloomberg|technical product manager real time data technology"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4474052877",
+      "fingerprint": "cloudflare|senior product manager threat intel"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4482280927",
+      "fingerprint": "umatr|senior product manager"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4297751040",
+      "fingerprint": "databricks|staff product manager"
+    },
+    {
+      "date": "2026-10-28",
+      "jobId": "linkedin:4482504038",
+      "fingerprint": "the mill adventure|product manager igaming compliance"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4482531915",
+      "fingerprint": "mastercard|lead technical product manager"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "staffam:166740",
+      "fingerprint": "telcell|head of product management department"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4475773983",
+      "fingerprint": "air arabia|product manager"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4484047064",
+      "fingerprint": "whitecrow research|product manager"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4484987047",
+      "fingerprint": "sephora|digital product owner"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4484998622",
+      "fingerprint": "yougov|senior technical product manager data integrations"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "himalayas:https://himalayas.app/companies/sphera/jobs/product-owner-9354372973",
+      "fingerprint": "sphera|product owner"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4457611535",
+      "fingerprint": "siemens energy|data product manager digital solutions"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4458210113",
+      "fingerprint": "dalux|product manager ai shape the future of construction tech with dalux"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4484014600",
+      "fingerprint": "edari|product owner"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4464251705",
+      "fingerprint": "cloudflare|senior product manager email security"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4458385092",
+      "fingerprint": "veeva systems|senior product manager campaign manager"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "linkedin:4484218442",
+      "fingerprint": "fichorga|product owner h f"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "himalayas:https://himalayas.app/companies/upstart-co/jobs/product-owner-m-w-d-626955114",
+      "fingerprint": "upstart|product owner m w d"
+    },
+    {
+      "date": "2026-10-29",
+      "jobId": "himalayas:https://himalayas.app/companies/processunity/jobs/senior-product-owner",
+      "fingerprint": "processunity|senior product owner"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4484871663",
+      "fingerprint": "aquablu|product manager digital platforms"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4484898068",
+      "fingerprint": "fundraise up|senior product manager in person giving"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "staffam:166879",
+      "fingerprint": "telcell|product owner"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4483029565",
+      "fingerprint": "comfi ai|product owner partnerships integrations fintech dubai on site"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4485324930",
+      "fingerprint": "fundraise up|senior product manager api billing"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4483455074",
+      "fingerprint": "auxo talent|ai product manager"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4483065676",
+      "fingerprint": "wipro|technical product manager"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4470298283",
+      "fingerprint": "idnow|senior product manager trust platform modules f m d"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4485232256",
+      "fingerprint": "mongodb|senior product manager developer and agentic experience"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4484471558",
+      "fingerprint": "arbo|product owner gas infrastructure project intelligence houston"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4467923109",
+      "fingerprint": "amazon web services aws|senior product manager technical aws certificate manager"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4484881122",
+      "fingerprint": "fundraise up|senior product manager peer to peer events"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4483016560",
+      "fingerprint": "fc technology|senior product owner"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4483034864",
+      "fingerprint": "wipro|technical product owner"
+    },
+    {
+      "date": "2026-10-30",
+      "jobId": "linkedin:4484847117",
+      "fingerprint": "next ventures|senior product manager"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4478059126",
+      "fingerprint": "amazon|product manager iii technical"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4475995389",
+      "fingerprint": "affirm|senior product manager consumer payments"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4483533554",
+      "fingerprint": "bank millennium|product owner zesp rozwoju aplikacji"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "google-careers:82045204994892486",
+      "fingerprint": "youtube|product manager ii youtube generative ai security"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4485134000",
+      "fingerprint": "station f|product manager juno"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4448921807",
+      "fingerprint": "pulumi|senior principal product manager iac cloud"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "staffam:166759",
+      "fingerprint": "gortsup academy|assistant product manager"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4485237026",
+      "fingerprint": "kong|staff product manager ai management"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "himalayas:https://himalayas.app/companies/apex-it/jobs/ai-product-owner",
+      "fingerprint": "apex it|ai product owner"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4424216204",
+      "fingerprint": "feedzai|advanced product manager digital trust"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "google-careers:79499053892543174",
+      "fingerprint": "google|product manager agentic data serving and quality"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "google-careers:101795269313471174",
+      "fingerprint": "google|product manager location and age"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "google-careers:100862281352389318",
+      "fingerprint": "google|senior product manager shopping graph"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4483437564",
+      "fingerprint": "discovered mena|senior product owner payments"
+    },
+    {
+      "date": "2026-10-31",
+      "jobId": "linkedin:4432405407",
+      "fingerprint": "clarivate|senior technical product manager"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4483987259",
+      "fingerprint": "projecx|technical product manager enterprise platforms"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "himalayas:https://himalayas.app/companies/shortpoint-inc/jobs/technical-product-manager-ai-native-remote",
+      "fingerprint": "shortpoint|technical product manager ai native remote"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "tabby:senior-pm-core-platform",
+      "fingerprint": "tabby|senior product manager core platform"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "staffam:data-product-owner-14",
+      "fingerprint": "digitain|data product owner"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "himalayas:https://himalayas.app/companies/yellow-card/jobs/product-manager-payments-infrastructure",
+      "fingerprint": "yellow card|product manager payments infrastructure"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4485418522",
+      "fingerprint": "iqvia|product manager"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4484466248",
+      "fingerprint": "amazon web services aws|senior product manager technical external services advanced scientific computing"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4309203901",
+      "fingerprint": "databricks|sr product manager compute platform"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "himalayas:https://himalayas.app/companies/airslate/jobs/principal-ai-product-manager",
+      "fingerprint": "airslate|principal ai product manager"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "google-careers:81313308207915718",
+      "fingerprint": "google|group product manager search content platform"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "himalayas:https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-investing-3226802938",
+      "fingerprint": "bjak|product owner technical ai investing"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "google-careers:98070888422744774",
+      "fingerprint": "youtube|senior product manager youtube creator earnings"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4440268280",
+      "fingerprint": "google|senior product manager databases analytics google cloud"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "linkedin:4467740609",
+      "fingerprint": "microsoft|senior technical product manager"
+    },
+    {
+      "date": "2026-11-01",
+      "jobId": "himalayas:https://himalayas.app/companies/jerry/jobs/senior-product-manager-emerging-products-0-1-4136729688",
+      "fingerprint": "jerry|senior product manager emerging products 0 1"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "google-careers:79012847220073158",
+      "fingerprint": "google|product manager ai data and systems platform"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4484336989",
+      "fingerprint": "etihad|mobile product manager airlines"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4484354356",
+      "fingerprint": "cloudlinux|product owner innovation team remote work"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4484204968",
+      "fingerprint": "archer recruitment|product owner shape the future of pharmacy technology"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4485742482",
+      "fingerprint": "astra tech|product manager card products"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "staffam:166523",
+      "fingerprint": "fast bank cjsc|retail banking product owner"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4483455870",
+      "fingerprint": "meritis|product owner ia h f"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4486181759",
+      "fingerprint": "infuse|senior project product manager business transformation contract remote"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4475134692",
+      "fingerprint": "sidley austin llp|technical product owner"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4469813091",
+      "fingerprint": "fanatics momentum|lead product manager platform"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "google-careers:75237798600155846",
+      "fingerprint": "youtube|product manager youtube ads"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4485450986",
+      "fingerprint": "nielseniq|senior product manager store intelligence"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4485463856",
+      "fingerprint": "ambu|product owner for ai development"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4486149405",
+      "fingerprint": "kayali|ecommerce product owner"
+    },
+    {
+      "date": "2026-11-02",
+      "jobId": "linkedin:4485771323",
+      "fingerprint": "cla cliftonlarsonallen|senior product owner"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4485430257",
+      "fingerprint": "station f|product manager ai platform"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486858738",
+      "fingerprint": "amazon web services aws|senior product manager technical aws identity and access management"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4487025771",
+      "fingerprint": "1inch|senior product manager"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486883206",
+      "fingerprint": "popcorn|technical product owner business analyst"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "google-careers:84801672861098694",
+      "fingerprint": "google|product manager ii ml fleet training"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4484662906",
+      "fingerprint": "emirates|technical product owner ai tooling"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4473647271",
+      "fingerprint": "commerzbank digital technology centre bulgaria|product owner catalogue application"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486063565",
+      "fingerprint": "affinidi|senior product manager technical m f d"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "google-careers:141535940278395590",
+      "fingerprint": "google|product manager advertiser platform partnerships"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4485468830",
+      "fingerprint": "jobgether|product manager spark"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486899180",
+      "fingerprint": "merck life science|senior product owner all genders"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486861532",
+      "fingerprint": "sovos latinoam rica|platform product manager"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486484693",
+      "fingerprint": "xylem|senior ai product manager"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4460526997",
+      "fingerprint": "amazon|senior product manager tech fba ai science analytics"
+    },
+    {
+      "date": "2026-11-03",
+      "jobId": "linkedin:4486126319",
+      "fingerprint": "mubadala|senior associate vp product owner"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4476630332",
+      "fingerprint": "humana|senior technical product manager insurance products benefits"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4481555465",
+      "fingerprint": "oodrive|senior technical product manager"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4485063290",
+      "fingerprint": "etihad|product owner web apps"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4485086997",
+      "fingerprint": "cloudflare|senior product manager zero day protection"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4486153531",
+      "fingerprint": "leaseweb|principal product manager ai gpu"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4486365146",
+      "fingerprint": "haystack|senior technical product manager"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4486507579",
+      "fingerprint": "standard chartered|product manager fx"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4486521347",
+      "fingerprint": "schneider electric|software product owner digital solutions f h"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4487238735",
+      "fingerprint": "cs group|product owner confirm e industrie toulouse"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4487295952",
+      "fingerprint": "huxley|senior technical product manager"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4487531163",
+      "fingerprint": "acqu rant|product owner project manager working in us est hours"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "remoteok:1131531",
+      "fingerprint": "livekit|staff product manager enterprise"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "remoteok:1132039",
+      "fingerprint": "ryder system inc|website product owner"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4487274021",
+      "fingerprint": "toast|principal technical product manager"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4487095268",
+      "fingerprint": "amazon web services aws|senior product manager technical database services"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "linkedin:4478539294",
+      "fingerprint": "sovos|platform product manager"
+    },
+    {
+      "date": "2026-11-04",
+      "jobId": "staffam:166603",
+      "fingerprint": "softconstruct|product owner mandarin english speaker"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4487759243",
+      "fingerprint": "noon|senior product manager"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4487731345",
+      "fingerprint": "hiberus|product owner con base t cnica"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "google-careers:140219605011309254",
+      "fingerprint": "google|product manager media effectiveness measurement and partnerships"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4487749655",
+      "fingerprint": "kairos digital solutions|product owner"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "himalayas:https://himalayas.app/companies/xp-power/jobs/low-voltage-high-power-product-manager",
+      "fingerprint": "xp power|low voltage high power product manager"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4485817650",
+      "fingerprint": "emirates|technical product owner dnata cargo"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4487749982",
+      "fingerprint": "binghatti|product owner"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4486374173",
+      "fingerprint": "ascendis pharma|it product owner for scientific solutions"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4478810615",
+      "fingerprint": "nextpower|senior technical product manager solar plant iot systems"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4470279164",
+      "fingerprint": "crypto com|senior principal product manager trading crypto com app"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "linkedin:4443838599",
+      "fingerprint": "siemens energy|senior product manager data analytics ai"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "himalayas:https://himalayas.app/companies/granicus/jobs/manager-product-management-content-management-systems",
+      "fingerprint": "granicus|manager product management content management systems"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "himalayas:https://himalayas.app/companies/centurylink/jobs/sr-lead-product-manager-product-insights-enablement-remote-us",
+      "fingerprint": "centurylink|sr lead product manager product insights enablement remote us"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "himalayas:https://himalayas.app/companies/openlane/jobs/group-product-manager",
+      "fingerprint": "openlane|group product manager"
+    },
+    {
+      "date": "2026-11-05",
+      "jobId": "himalayas:https://himalayas.app/companies/highmark-health/jobs/manager-product-management-member-interaction-engagement-data-9798430664",
+      "fingerprint": "highmark health|manager product management member interaction engagement data"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4488170198",
+      "fingerprint": "bme bolsas y mercados espa oles|senior product manager custody digital domain"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4468211950",
+      "fingerprint": "seegrid|product manager amr platforms"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4488186205",
+      "fingerprint": "1872 consulting|technical product owner"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4486124526",
+      "fingerprint": "masdar abu dhabi future energy company|servicenow product owner"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "google-careers:129187054603903686",
+      "fingerprint": "deepmind|senior product manager ai ecosystems frontier ai deepmind"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4478429842",
+      "fingerprint": "rsted|experienced servicenow grc product owner"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4441732229",
+      "fingerprint": "qualcomm|staff product manager data center ai software"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4488127680",
+      "fingerprint": "noon|product manager 3"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4479163621",
+      "fingerprint": "h p|product owner senior"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4486250195",
+      "fingerprint": "bokio|senior product manager"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4479106679",
+      "fingerprint": "salmon group ltd|product manager client data operations"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4486252287",
+      "fingerprint": "comfi ai|product owner origination platform lending financing fintech dubai on site"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4488088116",
+      "fingerprint": "hp|product manager customer support api platform"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "linkedin:4486209328",
+      "fingerprint": "abu dhabi commercial bank|product owner wealth management brokerage custody"
+    },
+    {
+      "date": "2026-11-06",
+      "jobId": "google-careers:125634472405017286",
+      "fingerprint": "youtube|product manager ii trust and safety detection youtube"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4476082366",
+      "fingerprint": "scan|product owner ii clinical"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4462054682",
+      "fingerprint": "premera blue cross|agile product owner iii"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "himalayas:https://himalayas.app/companies/amgen/jobs/sr-digital-product-manager-product-operations-playbook-training",
+      "fingerprint": "amgen|sr digital product manager product operations playbook training"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "google-careers:104795952509788870",
+      "fingerprint": "youtube|senior product manager youtube shorts creator discovery and content exploration"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "google-careers:111309304773911238",
+      "fingerprint": "google|senior product manager gemini enterprise"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4479148946",
+      "fingerprint": "google|senior product manager ai models and agentic platform google distributed cloud"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "google-careers:131837478922265286",
+      "fingerprint": "google|senior product manager pixel new product introduction"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4488499544",
+      "fingerprint": "the greater change|product manager multi modal experience perception"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4479871965",
+      "fingerprint": "cisco|technical product manager"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4470084937",
+      "fingerprint": "veeva systems|senior product manager veeva labs"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4488487238",
+      "fingerprint": "lunar|senior product manager data platform"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4484664859",
+      "fingerprint": "green eagle solutions|senior product manager"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4406585628",
+      "fingerprint": "hopper|principal product manager hts api marketplace"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "google-careers:107817324563571398",
+      "fingerprint": "google|senior product manager incident management in the agentic era"
+    },
+    {
+      "date": "2026-11-07",
+      "jobId": "linkedin:4479735162",
+      "fingerprint": "amazon web services aws|principal product manager technical external services amazon aurora"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "himalayas:https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-4709578160",
+      "fingerprint": "bjak|product owner technical ai finance"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "himalayas:https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-neobank-4346764313",
+      "fingerprint": "bjak|product owner technical ai neobank"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "himalayas:https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-investing-app",
+      "fingerprint": "bjak|product owner technical ai investing app"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4488703945",
+      "fingerprint": "0to9 bank of entrepreneurship|technical product owner"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4479064301",
+      "fingerprint": "burtch works|technical product owner"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "himalayas:https://himalayas.app/companies/grow-financial/jobs/agile-product-owner",
+      "fingerprint": "grow financial|agile product owner"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4487754725",
+      "fingerprint": "bee engineering ict|product owner french speaker"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "himalayas:https://himalayas.app/companies/aquiva-labs/jobs/salesforce-product-owner",
+      "fingerprint": "aquiva labs|salesforce product owner"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4486971906",
+      "fingerprint": "skandia|product owner med inriktning lumera hos skandia"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4488189988",
+      "fingerprint": "bloomberg industry group|senior technical product manager ai platform"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4486623614",
+      "fingerprint": "herdia|product owner agile pilotage backlog livraison"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4486519094",
+      "fingerprint": "umc utrecht|product owner cluster it zorg umc utrecht"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "linkedin:4486827085",
+      "fingerprint": "sherwin williams|product owner oracle recruiting cloud"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "google-careers:121698014619148998",
+      "fingerprint": "deepmind|product manager discovery gemini app deepmind"
+    },
+    {
+      "date": "2026-11-08",
+      "jobId": "google-careers:100820754118910662",
+      "fingerprint": "google|senior product manager search content regulations"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488889540",
+      "fingerprint": "sii group romania|technical product owner"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488856001",
+      "fingerprint": "cargox|product manager coreconnect"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4487160955",
+      "fingerprint": "cloudflare|senior product manager agentic search"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488864860",
+      "fingerprint": "the greater change|product manager multi modal experience and perception"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488869643",
+      "fingerprint": "quickex|product owner technical product manager crypto custody wallet infrastructure"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488866090",
+      "fingerprint": "soar|product manager"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488849186",
+      "fingerprint": "welltech|senior product manager"
+    },
+    {
+      "date": "2026-11-09",
+      "jobId": "linkedin:4488810074",
+      "fingerprint": "fuse energy|ai product owner"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489619048",
+      "fingerprint": "msd czech republic|senior technical product manager scientific scope"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489465543",
+      "fingerprint": "amazon web services aws|sr product manager tech bess power generation solutions"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4487459616",
+      "fingerprint": "userwise|product manager mobile games portfolio"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489465540",
+      "fingerprint": "information systems agency of armenia isaa|product owner"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4487993842",
+      "fingerprint": "clickhouse|senior product manager cloud"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4487985976",
+      "fingerprint": "clickhouse|product manager core engineering security features"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "google-careers:118078995718644422",
+      "fingerprint": "google|product manager payments platform billing"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489134959",
+      "fingerprint": "ink foundation|senior product manager payments platform"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4485800163",
+      "fingerprint": "robert walters|digital product owner"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489444850",
+      "fingerprint": "sopharma|product manager"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4489447915",
+      "fingerprint": "jex recruitment connecting top talent with leading companies|product owner lead ba"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4486998340",
+      "fingerprint": "google|senior product manager compute"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "linkedin:4487084134",
+      "fingerprint": "rakbank|associate vice president digital product owner"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "google-careers:114861977167110854",
+      "fingerprint": "google|group product manager google cloud"
+    },
+    {
+      "date": "2026-11-10",
+      "jobId": "google-careers:111076426546848454",
+      "fingerprint": "google|senior product manager child safety"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4490002156",
+      "fingerprint": "adapty io|growth product manager customer success"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489933534",
+      "fingerprint": "certified konsult sweden ab|product owner"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489955362",
+      "fingerprint": "multibank group|product manager"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4488640163",
+      "fingerprint": "clickhouse|senior product manager ai ml"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489664993",
+      "fingerprint": "game companies|senior product manager"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489641358",
+      "fingerprint": "amazon|sr product manager eccf central field"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4488220325",
+      "fingerprint": "emirates|technical product manager ai computer vision and robotics"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489459717",
+      "fingerprint": "amazon|product manager mena cross border"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4489193798",
+      "fingerprint": "lunar|senior product manager fraud and risk detection"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "staffam:167484",
+      "fingerprint": "nextchallenge|senior product manager core pam"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4459587635",
+      "fingerprint": "priority power|sr product owner commercial applications"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "google-careers:140966550021513926",
+      "fingerprint": "google|product manager ii ads attribution"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4488628154",
+      "fingerprint": "honeywell technologies|s4 product owner innovation to order"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "linkedin:4471962635",
+      "fingerprint": "tata consultancy services|product owner"
+    },
+    {
+      "date": "2026-11-11",
+      "jobId": "google-careers:79578135783187142",
+      "fingerprint": "google|senior product manager google design platform"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4490324809",
+      "fingerprint": "nicoll curtin|senior technical product manager"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4490036861",
+      "fingerprint": "scopely|senior technical product manager"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4489271354",
+      "fingerprint": "gcs|senior product manager"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "google-careers:101851655791616710",
+      "fingerprint": "google|product manager ii search consents"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4488400632",
+      "fingerprint": "a p moller maersk|product owner commercial data products"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "google-careers:74270747253449414",
+      "fingerprint": "google|product manager advertiser policy experience google ads"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4487857782",
+      "fingerprint": "amazon|sr product manager tech opstech solutions ots delivery software engineering dse"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4490319337",
+      "fingerprint": "op pohjola|product owner customer engagement data tribe helsinki oulu"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4488541693",
+      "fingerprint": "bettingjobs|senior product manager"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4488281611",
+      "fingerprint": "salt|senior ai product owner"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4490504366",
+      "fingerprint": "amazon web services aws|senior product manager technical amazon kinesis data streams"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4427112416",
+      "fingerprint": "kforce inc|senior technical product manager ai infrastructure"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4488078769",
+      "fingerprint": "amazon web services aws|principal product manager technical aws assurance"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "himalayas:https://himalayas.app/companies/hong-kong-job-consulting/jobs/product-management-manager-investment-product-banking",
+      "fingerprint": "hong kong job consulting|product management manager investment product banking"
+    },
+    {
+      "date": "2026-11-12",
+      "jobId": "linkedin:4395491125",
+      "fingerprint": "nvidia|senior technical product manager gpu direct storage"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4424460758",
+      "fingerprint": "omron automation|product owner fleet management software cloud"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4457627800",
+      "fingerprint": "jeppesen foreflight|sr product manager ii efb flight deck solutions"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4490704195",
+      "fingerprint": "iliad|product owner"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4482084976",
+      "fingerprint": "easygenerator|product manager"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4487996845",
+      "fingerprint": "clickhouse|langfuse product manager"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4489598664",
+      "fingerprint": "epiroc|product owner machine foundation"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4488943634",
+      "fingerprint": "oryxsearch io|senior data product manager palantir foundry"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4482700939",
+      "fingerprint": "tabby|senior product manager p2p local transfers"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4490588652",
+      "fingerprint": "enable mobility|product manager"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4488937496",
+      "fingerprint": "calamatta cuschieri|product manager payments cards"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4489528116",
+      "fingerprint": "optimum solutions pte ltd|senior product owner business banking onsite dubai"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4364718646",
+      "fingerprint": "circle|principal product manager risk fraud"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "google-careers:83913716289938118",
+      "fingerprint": "google|group product manager gemini for google cloud operations"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "linkedin:4489565828",
+      "fingerprint": "google|product manager google drive next billion agents"
+    },
+    {
+      "date": "2026-11-13",
+      "jobId": "google-careers:125510110821655238",
+      "fingerprint": "google|group product manager agent platform and open source"
+    },
+    {
+      "date": "2026-11-14",
+      "jobId": "linkedin:4489834435",
+      "fingerprint": "fundraise up|product manager integrations exports"
+    },
+    {
+      "date": "2026-11-14",
+      "jobId": "linkedin:4478689182",
+      "fingerprint": "jetbrains|senior product manager jetbrains air agentic development in ides"
+    },
+    {
+      "date": "2026-11-14",
+      "jobId": "linkedin:4490701014",
+      "fingerprint": "norlys|product owner v r med til at forme norlys interne integrationsplatform"
+    },
+    {
+      "date": "2026-11-15",
+      "jobId": "linkedin:4489399164",
+      "fingerprint": "socium teams done differently|product manager b2b digital marketplace"
+    },
+    {
+      "date": "2026-11-15",
+      "jobId": "linkedin:4490781362",
+      "fingerprint": "warrior insurance network|product owner insurance technology"
+    },
+    {
+      "date": "2026-11-15",
+      "jobId": "linkedin:4456253362",
+      "fingerprint": "murex|senior technical product manager"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490293506",
+      "fingerprint": "fiskaly|technical senior product manager all genders"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4489744123",
+      "fingerprint": "team telecom armenia|digital product manager team tv"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490294098",
+      "fingerprint": "jobgether|technical product manager identification js agent"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490606082",
+      "fingerprint": "io associates|product owner healthtech clinical software"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490616727",
+      "fingerprint": "epiroc|product owner surface fleet and automation solutions"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490678574",
+      "fingerprint": "salmon group ltd|senior product manager pos loans team"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490287998",
+      "fingerprint": "fundraise up|lead product manager platform surfaces"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490100826",
+      "fingerprint": "ing hubs romania|product owner pss sepa direct debits"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4489737510",
+      "fingerprint": "mtransform|product manager digital assets wallet exchange tokenisation"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4489747216",
+      "fingerprint": "virtusa|product owner"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4489734782",
+      "fingerprint": "synechron|product owner"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4481564272",
+      "fingerprint": "finance house|senior product manager"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "linkedin:4490259937",
+      "fingerprint": "asus|senior product manager"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "google-careers:80006404152140486",
+      "fingerprint": "google|director product management shopping graph core"
+    },
+    {
+      "date": "2026-11-16",
+      "jobId": "google-careers:78432431782142662",
+      "fingerprint": "google|product manager ii generative ai google cloud"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490462569",
+      "fingerprint": "midcontinent independent system operator miso|product owner ii"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "google-careers:118460461828973254",
+      "fingerprint": "youtube|product manager ii youtube ads agentic buyflows"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490440714",
+      "fingerprint": "emirates|associate technical product owner commercial"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490188497",
+      "fingerprint": "hays|technical product owner"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490164661",
+      "fingerprint": "fluke corporation|sr product manager"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490187962",
+      "fingerprint": "comfi ai|product owner lending credit products"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4488500651",
+      "fingerprint": "cloudflare|senior product manager new database product"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4491148412",
+      "fingerprint": "cntxt ai|senior product manager"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4491735196",
+      "fingerprint": "hipo ro|product owner pss sepa direct debits ing hubs romania"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490306914",
+      "fingerprint": "fastxe|senior product manager"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "4489008608",
+      "fingerprint": "google|senior product manager databases and analytics"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4473101169",
+      "fingerprint": "ibm|staff product manager streaming analytics engine"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4490423622",
+      "fingerprint": "epico tech|product owner microsoft dynamics 365 business central"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "linkedin:4491185215",
+      "fingerprint": "omoda jaecoo uae|automotive product manager"
+    },
+    {
+      "date": "2026-11-17",
+      "jobId": "google-careers:125316947620307654",
+      "fingerprint": "google|senior product manager finance data products"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4490851151",
+      "fingerprint": "jobgether|product manager ai first edtech po technical ba welcome"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4492001315",
+      "fingerprint": "recruited|product manager"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4492083426",
+      "fingerprint": "xylem|product owner intelligent control product experience"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4491838785",
+      "fingerprint": "edenred uae|product manager"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4491747809",
+      "fingerprint": "vectra ai|senior product manager platform"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4490194395",
+      "fingerprint": "jpmorganchase|product manager risk technology"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4490703565",
+      "fingerprint": "cisco|software platforms product manager cloud hybrid california"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "linkedin:4490617068",
+      "fingerprint": "hewlett packard enterprise|principal product manager"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "google-careers:121141249418633926",
+      "fingerprint": "google|group product manager data center software and operations"
+    },
+    {
+      "date": "2026-11-18",
+      "jobId": "google-careers:72444764187697862",
+      "fingerprint": "google|group product manager android and wear health services"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4489725954",
+      "fingerprint": "publitas com|senior product manager data platform saas remote"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4491376527",
+      "fingerprint": "emirates|technical product owner hr technologies"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492181265",
+      "fingerprint": "enfos|product owner"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492470154",
+      "fingerprint": "neighbor|senior product manager"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4491858936",
+      "fingerprint": "kaufland e commerce|senior product manager product knowledge intelligence"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492219971",
+      "fingerprint": "first interstate|product owner iii"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4491389720",
+      "fingerprint": "abu dhabi commercial bank|digital product owner sme onboarding"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492251036",
+      "fingerprint": "the ohio state university wexner medical center|product analyst 4 product owner"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4419982608",
+      "fingerprint": "snowflake|senior product manager streaming platform"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4476948501",
+      "fingerprint": "clarivate|senior product owner"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4490027947",
+      "fingerprint": "caterpillar inc|senior technical product owner"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492225133",
+      "fingerprint": "tsi incorporated|senior product owner"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4492426328",
+      "fingerprint": "cntxt ai|senior technical product manager physical ai deployment"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "google-careers:137105050152379078",
+      "fingerprint": "google|senior product manager discover recommendations"
+    },
+    {
+      "date": "2026-11-19",
+      "jobId": "linkedin:4491863133",
+      "fingerprint": "vif editeur int grateur de solutions logicielles erp supply chain planning mes|product owner erp saas"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4492165847",
+      "fingerprint": "mn program|product owner"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4491920650",
+      "fingerprint": "housecall|product manager"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4492564969",
+      "fingerprint": "wise|product manager connect cloud platform"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4492804828",
+      "fingerprint": "dougs compta|product manager plateforme agr e h f"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4491915537",
+      "fingerprint": "landmark group|product owner buying"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4492912919",
+      "fingerprint": "hostaway|staff product manager money movement 100 remote emea"
+    },
+    {
+      "date": "2026-11-20",
+      "jobId": "linkedin:4491920117",
+      "fingerprint": "the lego group|sr product manager moulding technologi"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4492771076",
+      "fingerprint": "amazon|sr product manager technical devices enterprise platform device software services"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4492201606",
+      "fingerprint": "ge aerospace|sr staff technical product manager"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4493266450",
+      "fingerprint": "hewlett packard enterprise|principal product manager ai inference and agentic platform"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "google-careers:111374500229980870",
+      "fingerprint": "google|group product manager voice experiences on search"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "google-careers:74726768358892230",
+      "fingerprint": "google|group product manager commerce shopping core quality lead"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4493287726",
+      "fingerprint": "sentient labs|technical product manager"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4492973590",
+      "fingerprint": "ewor|ai research lab co founder head of product 100 remote m f d"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "remoteok:1137886",
+      "fingerprint": "6sense|sr product manager"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "himalayas:https://himalayas.app/companies/jerry/jobs/senior-product-manager-new-products-0-1",
+      "fingerprint": "jerry|senior product manager new products 0 1"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4493209688",
+      "fingerprint": "pnc|product owner iii payments"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4493216476",
+      "fingerprint": "stripe|product manager payment methods emea"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "linkedin:4478012879",
+      "fingerprint": "blue cross blue shield of arizona|agile product owner edw hybrid"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "google-careers:89878478018486982",
+      "fingerprint": "google|product manager geo auto data platform"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "google-careers:80297203502850758",
+      "fingerprint": "google|senior product manager ai native procurement"
+    },
+    {
+      "date": "2026-11-21",
+      "jobId": "himalayas:https://himalayas.app/companies/copeland/jobs/manager-product-management-control-electronics",
+      "fingerprint": "copeland|manager product management control electronics"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492353625",
+      "fingerprint": "distribusion technologies|product manager platform all genders"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4449309791",
+      "fingerprint": "nvidia|principal product manager nvidia trust services dgx cloud"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4493213581",
+      "fingerprint": "pnc|product owner sr global payments"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492500041",
+      "fingerprint": "skandia|product owner f r dynamics 365"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492619819",
+      "fingerprint": "voicespin|ai native technical product owner"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492627164",
+      "fingerprint": "xcede|senior lead technical product manager ai trust identity infrastructure"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "google-careers:116074813654475462",
+      "fingerprint": "google|product manager playground"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4469349720",
+      "fingerprint": "idnow|product owner trust services eidas2 eudi wallet trust platform"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492617008",
+      "fingerprint": "synrapay|product manager ecommerce payments"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4491555461",
+      "fingerprint": "xylem|product owner"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4493601441",
+      "fingerprint": "talentmate|digital product owner"
+    },
+    {
+      "date": "2026-11-23",
+      "jobId": "linkedin:4492159137",
+      "fingerprint": "standard chartered|product manager structured products"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4492666362",
+      "fingerprint": "deel|staff product manager fintech"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494127231",
+      "fingerprint": "volvo group|digital product owner"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4492940911",
+      "fingerprint": "ntt data north america|agile product owner"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494181084",
+      "fingerprint": "datasnipper|senior technical product manager agent builder"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4493904018",
+      "fingerprint": "portchain|senior product manager terminal"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494155220",
+      "fingerprint": "bitpanda|senior product manager"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494156456",
+      "fingerprint": "strike it recruitment services|banking sme product owner digital banking"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4492662872",
+      "fingerprint": "usaa|senior data product owner member data products"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4492639248",
+      "fingerprint": "ibm|confluent product manager"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "google-careers:131842970037953222",
+      "fingerprint": "google|product manager ii ads data management"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "google-careers:111035811993920198",
+      "fingerprint": "google|product manager ii discover relevance"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494365969",
+      "fingerprint": "google|senior product manager cloud memorystore"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4491419804",
+      "fingerprint": "revolut|ux product owner personal loans"
+    },
+    {
+      "date": "2026-11-24",
+      "jobId": "linkedin:4494378803",
+      "fingerprint": "infios|senior product owner m w d"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493418688",
+      "fingerprint": "ondato|senior technical product manager data registry integrations"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4494495585",
+      "fingerprint": "crunchr|technical product manager"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493418527",
+      "fingerprint": "epilot gmbh|senior product manager b2b saas m w d"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4494905966",
+      "fingerprint": "seatpick|senior product manager remote"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493428743",
+      "fingerprint": "systech international|product owner"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493412618",
+      "fingerprint": "comfi ai|product owner referrals partnerships integrations fintech dubai on site"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4494067939",
+      "fingerprint": "westinghouse electric company|product owner software solutions"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493427559",
+      "fingerprint": "talent rise recruitment|senior product manager"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "google-careers:100321672476664518",
+      "fingerprint": "google|product manager ii google play monetization"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493402111",
+      "fingerprint": "tmc middle east|senior ai product manager computer vision video analytics"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493079936",
+      "fingerprint": "open innovation ai|lead product manager ai"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4493057330",
+      "fingerprint": "usaa|data product owner"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4494450216",
+      "fingerprint": "cdata software inc|senior product manager"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4478404546",
+      "fingerprint": "morgan stanley|product owner wm data platforms for data warehouse"
+    },
+    {
+      "date": "2026-11-25",
+      "jobId": "linkedin:4494636313",
+      "fingerprint": "michael page|product manager"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4495293576",
+      "fingerprint": "norlys|product owner til forretningskritiske backend services hos norlys"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "himalayas:https://himalayas.app/companies/rapinno-tech/jobs/lead-technical-product-manager",
+      "fingerprint": "rapinno tech|lead technical product manager"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4493497525",
+      "fingerprint": "durlston partners|product manager"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4493485915",
+      "fingerprint": "salt|technical product owner"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4494971389",
+      "fingerprint": "echostar corporation|senior technical product owner"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4495268769",
+      "fingerprint": "logifuture|product manager"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4495282645",
+      "fingerprint": "kite human capital|senior product manager institutional crypto trading systems"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4493465248",
+      "fingerprint": "workday|senior technical product manager core data platform"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4494917505",
+      "fingerprint": "jobgether|staff product manager fintech"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4493470260",
+      "fingerprint": "ebay|sr technical product manager"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "google-careers:75419726972363462",
+      "fingerprint": "youtube|product manager ii youtube ads responsibility"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "google-careers:82771894939329222",
+      "fingerprint": "google|senior product manager watch software"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "himalayas:https://himalayas.app/companies/sartorius/jobs/manager-of-product-management-imaging-solutions",
+      "fingerprint": "sartorius|manager of product management imaging solutions"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4476035473",
+      "fingerprint": "mutualit chr tienne mc|product owner rdr"
+    },
+    {
+      "date": "2026-11-26",
+      "jobId": "linkedin:4493963717",
+      "fingerprint": "amaris consulting part of mantu|product owner broker"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4494651957",
+      "fingerprint": "acumatica|senior product manager apex"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4495332183",
+      "fingerprint": "siemens energy|product manager for ai"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4495833362",
+      "fingerprint": "bnp paribas|it product owner"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4495071830",
+      "fingerprint": "jobgether|sr product manager quantitative growth"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4495076912",
+      "fingerprint": "hirealpha|product owner"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4493831474",
+      "fingerprint": "trading 212|senior product manager"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4495834178",
+      "fingerprint": "network international|product manager prepaid and commercial products"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4493796309",
+      "fingerprint": "exalt|product owner syst me d information assurance collective"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4493881340",
+      "fingerprint": "synechron|digital product owner"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4492646829",
+      "fingerprint": "robinhood|senior product manager brokerage platform"
+    },
+    {
+      "date": "2026-11-27",
+      "jobId": "linkedin:4493099529",
+      "fingerprint": "robert walters|product owner murex treasury platform"
+    },
+    {
+      "date": "2026-11-28",
+      "jobId": "linkedin:4488427935",
+      "fingerprint": "velux|technical product owner manufacturing applications"
+    },
+    {
+      "date": "2026-11-28",
+      "jobId": "linkedin:4494198066",
+      "fingerprint": "schreiber foods|digital product owner"
+    },
+    {
+      "date": "2026-11-28",
+      "jobId": "linkedin:4494041178",
+      "fingerprint": "penn medicine university of pennsylvania health system|product owner mid and senior"
+    },
+    {
+      "date": "2026-11-28",
+      "jobId": "linkedin:4495293455",
+      "fingerprint": "al futtaim|product manager commercial vehicles al futtaim automotive industrial equipment dubai"
+    },
+    {
+      "date": "2026-11-29",
+      "jobId": "linkedin:4469301431",
+      "fingerprint": "horizon quantum|senior product manager"
+    },
+    {
+      "date": "2026-11-29",
+      "jobId": "remoteok:1138235",
+      "fingerprint": "trm labs|lead product manager financial institutions"
+    },
+    {
+      "date": "2026-11-30",
+      "jobId": "linkedin:4494545785",
+      "fingerprint": "infinidat|senior product manager storage services"
+    },
+    {
+      "date": "2026-11-30",
+      "jobId": "linkedin:4496342408",
+      "fingerprint": "ai71|product manager"
+    },
+    {
+      "date": "2026-11-30",
+      "jobId": "linkedin:4494422935",
+      "fingerprint": "stripe|product manager stripe business network"
+    },
+    {
+      "date": "2026-11-30",
+      "jobId": "linkedin:4495982894",
+      "fingerprint": "politi|product owner til ad pam og exchange til rigspolitiets koncern it"
+    },
+    {
+      "date": "2026-11-30",
+      "jobId": "linkedin:4496319467",
+      "fingerprint": "blurec|product owner salesforce h f cdi paris"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496392538",
+      "fingerprint": "flight centre travel group|senior product manager hotel reshopping barcelona",
+      "skipEmail": true
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4463378788",
+      "fingerprint": "spotify|senior product manager audiobooks format foundations",
+      "skipEmail": true
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496754869",
+      "fingerprint": "flightlogger|product owner"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4497041834",
+      "fingerprint": "amazon web services aws|sr product manager technical aws forward deployed engineering"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4474713538",
+      "fingerprint": "orisha|senior product manager"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496245827",
+      "fingerprint": "easyship|senior product manager fraud"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "google-careers:106724183446037190",
+      "fingerprint": "youtube|senior product manager discovery and quality youtube"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4494837822",
+      "fingerprint": "reperio human capital|senior product owner"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4494831755",
+      "fingerprint": "telcell ojsc|product manager"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496567242",
+      "fingerprint": "boston scientific|digital product owner"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496545094",
+      "fingerprint": "stripe|staff product manager infrastructure"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4496556424",
+      "fingerprint": "amazon web services aws|sr product manager technical"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4494974097",
+      "fingerprint": "kraken|sr product manager retention"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4494839935",
+      "fingerprint": "reperio human capital|senior product manager data ai"
+    },
+    {
+      "date": "2026-12-01",
+      "jobId": "linkedin:4494212957",
+      "fingerprint": "oracle|principal product manager"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4455221353",
+      "fingerprint": "elastic|senior product manager self service cloud"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4496739499",
+      "fingerprint": "stealth startup|product manager crypto trading"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4497216375",
+      "fingerprint": "tether io|technical product manager p2p core 100 remote"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4495169750",
+      "fingerprint": "tieto|product owner tieto caretech m f d"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4495297631",
+      "fingerprint": "talentmate|senior product manager trading and onchain"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "google-careers:77247101339083462",
+      "fingerprint": "google|product manager ii ads transparency and consumer experiences"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4472772214",
+      "fingerprint": "rockwell automation|senior product manager enterprise platform plex"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4496920378",
+      "fingerprint": "google|senior product manager bigquery storage"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4497608765",
+      "fingerprint": "payward|product manager ii financial crime operations"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "google-careers:83527786634846918",
+      "fingerprint": "google|senior product manager wearable form factors"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4496633554",
+      "fingerprint": "citi|mea core payments product manager vice president"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4495155861",
+      "fingerprint": "talabat|principal product manager network supply chain"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "linkedin:4469588420",
+      "fingerprint": "fanatics momentum|principal product manager sportsbook"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "google-careers:144008588384182982",
+      "fingerprint": "google|regional product lead measurement video solutions psa emea multiple languages"
+    },
+    {
+      "date": "2026-12-02",
+      "jobId": "google-careers:126606068095558342",
+      "fingerprint": "google|regional product lead measurement product and sales activation gcs emea"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4482436557",
+      "fingerprint": "biorce|senior product manager"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4452392882",
+      "fingerprint": "qualcomm|staff product manager ai product management data center business unit"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4495718016",
+      "fingerprint": "lightspeed commerce|group product manager retail"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4496911363",
+      "fingerprint": "agile actors|senior product owner"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4497875611",
+      "fingerprint": "lincoln financial|sr product owner"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4495470390",
+      "fingerprint": "fde times|senior product manager technical aws forward deployed engineering"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4495459265",
+      "fingerprint": "manpower middle east|senior product manager"
+    },
+    {
+      "date": "2026-12-03",
+      "jobId": "linkedin:4496367153",
+      "fingerprint": "axiom recruit|product lead agentic payments"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4498518556",
+      "fingerprint": "scholarshipowl|senior product manager b2b platform"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4497522333",
+      "fingerprint": "viterbit|senior product manager"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4497199935",
+      "fingerprint": "apata|senior product manager"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4498551477",
+      "fingerprint": "byron group|product owner senior"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4497512733",
+      "fingerprint": "standard chartered|product manager fixed income"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "linkedin:4498595374",
+      "fingerprint": "al sydbank|product owner til risiko"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:102758004486480582",
+      "fingerprint": "google|product manager hiring and onboarding"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:124525448498422470",
+      "fingerprint": "google|product manager i google media in display and video 360"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:126465399326679750",
+      "fingerprint": "google|senior product manager ai developer platform search"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:81872339808985798",
+      "fingerprint": "google|senior product manager play store search"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:134112296539431622",
+      "fingerprint": "google|regional product lead measurement gcs emea cee market multiple languages"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:136369319033348806",
+      "fingerprint": "google|regional product lead measurement psa gcs emea english french"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:140380337451475654",
+      "fingerprint": "google|regional product lead measurement gcs emea english german"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "google-careers:126486083889177286",
+      "fingerprint": "google|regional product lead measurement gcs emea english italian"
+    },
+    {
+      "date": "2026-12-04",
+      "jobId": "remoteok:1138424",
+      "fingerprint": "6sense|vp product management"
+    },
+    {
       "date": "2026-12-05",
       "jobId": "google-careers:118837998044226246",
       "fingerprint": "google|product manager lead co scientist for healthcare and life sciences"
