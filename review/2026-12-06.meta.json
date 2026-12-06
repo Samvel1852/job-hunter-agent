@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-06",
+  "kept": [
+    "linkedin:4497790389",
+    "linkedin:4497793497"
+  ],
+  "dropped": {
+    "linkedin:4498989550": "Crewlia Senior PM Enterprise AI — Jaipur staffing firm; unreplaced {{Remote}} template; listing is not a real enterprise-AI PM seat"
+  },
+  "sourceErrors": [
+    "linkedin: Technical Product Manager @ eu 429",
+    "linkedin: Product Owner @ uae 429"
+  ]
+}
