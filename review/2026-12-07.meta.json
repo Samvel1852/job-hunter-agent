@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "kept": [
+    "linkedin:4499214674",
+    "linkedin:4499276554",
+    "linkedin:4497798212"
+  ],
+  "dropped": {
+    "google-careers:140802129009746630": "Google Product Manager II, Memories — Mountain View US onsite, no visa/relocation support on the CV",
+    "linkedin:4498489256": "DigiCert Senior Product Manager DNS — Herndon VA US onsite",
+    "google-careers:117169226082329286": "Google Senior Product Manager, Android and Ecosystem Trust — Mountain View US onsite",
+    "remoteok:1138657": "WNS Global Services Director Product Management — Remote (US Only)",
+    "himalayas:https://himalayas.app/companies/amerisourcebergen/jobs/instrument-product-manager-animal-health": "AmerisourceBergen Instrument Product Manager Animal Health — Remote United States",
+    "google-careers:77962565581185734": "Google Group Product Manager, Generative AI, Google Cloud — Sunnyvale US onsite",
+    "himalayas:https://himalayas.app/companies/dickssportinggoods/jobs/group-product-manager-bi-and-data-science-merchandising-store-operations": "DICK'S Sporting Goods Group Product Manager BI and Data Science — Remote United States"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Product Owner @ eu 429",
+    "linkedin: Product Owner @ us 429",
+    "linkedin: Product Manager @ uae 429"
+  ]
+}
