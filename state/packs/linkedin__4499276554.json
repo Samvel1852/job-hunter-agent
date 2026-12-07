@@ -1,0 +1,33 @@
+{
+  "job": {
+    "id": "linkedin:4499276554",
+    "source": "linkedin",
+    "title": "Senior Product Manager - Data",
+    "company": "SplitMetrics",
+    "location": "Lisbon, Lisbon, Portugal",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4499276554",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4499276554"
+  },
+  "fitScore": 67,
+  "fitReasons": [
+    "NextStack PM role maps to discovery, PRDs, user research, and cross-functional delivery.",
+    "CV lists product analytics, KPI definition, SQL, and data-driven decision making.",
+    "Engineering background supports partnering with engineers on data and insights.",
+    "Shipped consumer apps on the Apple App Store, adjacent to Apple Ads mobile growth.",
+    "Linked research and analytics to monetization outcomes at NextStack."
+  ],
+  "gaps": [
+    "Roughly 1.5 years as PM versus 3+ years B2B SaaS.",
+    "Consumer mobile apps, not enterprise B2B SaaS.",
+    "No AdTech, Apple Ads, ASO, or MMP domain experience.",
+    "No explicit analytics data-platform ownership on the CV."
+  ],
+  "headline": "Technical Product Manager",
+  "summary": "Technical Product Manager with a software engineering background and experience from discovery to launch. Skilled in PRDs, user research, product analytics, and cross-functional delivery with engineering, design, and QA. Analytical and customer-focused, with interest in metrics, adoption, and data-informed product decisions.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nTechnical Product Manager\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background and experience from discovery to launch. Skilled in PRDs, user research, product analytics, and cross-functional delivery with engineering, design, and QA. Analytical and customer-focused, with interest in metrics, adoption, and data-informed product decisions.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- Delivered 15+ production features with end-to-end ownership.\n- Contributed to micro-frontend architecture across 4 independent frontend modules.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Strategy\n- Product Discovery\n- Roadmapping\n- User Research\n- Market Research\n- Competitor Analysis\n- Prioritization\n- Backlog Management\n- PRDs\n- User Story Writing\n- Requirements Gathering\n- Acceptance Criteria Definition\n- Stakeholder Management\n- Agile/Scrum\n- Product Analytics\n- KPI Definition\n- A/B Testing\n- Data-Driven Decision Making\n- Hypothesis Validation\n- SQL\n- REST APIs\n- Node.js\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm applying for the Senior Product Manager - Data role. My background combines product management and software engineering, with hands-on work in discovery, PRDs, user research, product analytics, and delivery alongside engineering and design.\n\nI've relied on customer research and analytics to set priorities and improve mobile products end to end. Owning the data and insights layer that shapes how customers run campaigns and read performance is the part of this job I want to grow into.\n\nI'm based in Armenia and used to remote collaboration with distributed teams. I'd be glad to discuss how I could contribute to the Data & Insights stream at SplitMetrics.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHdE0WZ4w4/edit",
+  "date": "2026-12-07",
+  "savedAt": "2026-12-07T19:12:14.620Z"
+}
