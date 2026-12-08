@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "kept": [],
+  "dropped": {
+    "linkedin:4498422635": "ČSOB Product owner pre oblasť inovácií — Slovak-language posting, Bratislava",
+    "linkedin:4499465729": "Amazon Technical Product Manager Prime Video Sports — Seattle US onsite, no visa/relocation support on the CV",
+    "linkedin:4496487576": "USAA Digital Product Owner Senior — Charlotte NC, no visa; similar to prior USAA PO roles",
+    "google-careers:118819593035621062": "Google Senior Product Manager Search Growth — Mountain View US onsite",
+    "google-careers:129996941554524870": "Google Product Manager Retail Media Networks DV360+SA360 — Kirkland WA US onsite",
+    "linkedin:4489755959": "NEXTON Product Owner H/F — Paris, French-language listing (mislabeled Armenia)",
+    "linkedin:4497408473": "CNTXT AI Product Manager Marketplace & Supply — same employer and similar Product Manager title as delivered CNTXT AI Senior Product Manager",
+    "linkedin:4499451925": "HP Principal Technical Product Manager Agentic Computing Foundation — Spring TX US, no visa",
+    "linkedin:4498094817": "Sav Senior / Product Manager — Dubai, UAE Nationals or valid UAE visa holders only",
+    "linkedin:4497781736": "Bybit Product Manager Growth Intelligence — mandatory Mandarin fluency",
+    "google-careers:103757254397698758": "Google Regional Product Lead AI Solutions PSA EMEA (English, German) — German required; similar to prior Google Regional Product Lead EMEA roles",
+    "google-careers:74927776049570502": "Google Group Product Manager — Mountain View US onsite"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ eu 429",
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Technical Product Manager @ armenia 429",
+    "linkedin: Product Owner @ uae 429"
+  ]
+}
