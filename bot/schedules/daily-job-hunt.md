@@ -15,10 +15,17 @@ Never use numeric outcomes in cover letters (counts, percentages, time spans, or
 describe impact in general terms only.
 On each Canva copy, read the posting first, then start from the current master design
 `DAHcT4n9dGU`. You may change the headline, professional summary, skill chips, and the wording
-or emphasis of existing experience bullets. The headline is exactly "Technical Product Manager"
-or "Technical Product Owner" for technical roles, or "Product Manager" or "Product Owner" for
-non-technical roles, matching Manager or Owner to the posting title. The summary is no longer
-than the master summary. Never edit the master design in place. Every role gets its own Canva copy.
+or emphasis of existing experience bullets on roles other than Optimax Dev. The Optimax Dev
+block is locked on every Markdown CV and every Canva copy: title Technical Product Manager
+(never Product Manager or Frontend Engineer), dates Feb 2026 – Present, and exactly
+"Increased glasses sales by 3% by improving the filters in the category page layout." and
+"Added similar-frames suggestions, which further increased glasses sales by 1.2%." Do not
+rephrase those bullets or add Optimax bullets. If the Canva master still shows Frontend
+Engineer or Product Manager for Optimax, correct the copy only. The headline is exactly
+"Technical Product Manager" or "Technical Product Owner" for technical roles, or
+"Product Manager" or "Product Owner" for non-technical roles, matching Manager or Owner to
+the posting title. The summary is no longer than the master summary. Never edit the master
+design in place. Every role gets its own Canva copy.
 
 Skill chips on each copy: text box width matches ink width; pill is label plus 16 px horizontal
 padding, 20 px height, one line; pack left to right with 8 px gaps across the content width;
