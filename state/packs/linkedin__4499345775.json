@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "linkedin:4499345775",
+    "source": "linkedin",
+    "title": "Product Manager",
+    "company": "Corsearch",
+    "location": "Helsinki, Uusimaa, Finland",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4499345775"
+  },
+  "fitScore": 74,
+  "fitReasons": [
+    "NextStack PM role maps to full-stack PM: discovery, user research, backlog, mobile/backend/design coordination.",
+    "Technical fluency via Node.js/NestJS, REST APIs, SQL—fits API and architecture discussions.",
+    "PRDs, user stories, acceptance criteria, and stakeholder management match ticket and documentation focus.",
+    "Analytics-driven prioritization and monetization support SaaS shipping narrative.",
+    "Agile, product analytics, KPIs, and A/B testing align with data-informed delivery."
+  ],
+  "gaps": [
+    "Posting prefers Python; CV lists SQL only.",
+    "Jira and Confluence not named on CV.",
+    "No CV evidence of human-in-the-loop AI, agentic workflows, or MCP work.",
+    "No trademark or IP domain experience."
+  ],
+  "headline": "Technical Product Manager",
+  "summary": "Technical Product Manager with a software engineering background and experience in discovery, user research, backlog prioritization, acceptance criteria, and API-backed delivery. Analytical and customer-focused, with technical thinking used to turn research into clear requirements and measurable product improvement alongside engineering and design.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nTechnical Product Manager\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background and experience in discovery, user research, backlog prioritization, acceptance criteria, and API-backed delivery. Analytical and customer-focused, with technical thinking used to turn research into clear requirements and measurable product improvement alongside engineering and design.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- Delivered 15+ production features with end-to-end ownership.\n- Contributed to micro-frontend architecture across 4 independent frontend modules.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Discovery\n- User Research\n- Acceptance Criteria Definition\n- Stakeholder Management\n- PRDs\n- User Story Writing\n- Backlog Management\n- Requirements Gathering\n- SQL\n- REST APIs\n- System Architecture\n- Product Analytics\n- Prioritization\n- Roadmapping\n- Agile/Scrum\n- Product Strategy\n- Market Research\n- Competitor Analysis\n- KPI Definition\n- A/B Testing\n- Data-Driven Decision Making\n- Hypothesis Validation\n- Node.js\n- React\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Product Manager role on TrademarkNow. My background combines product management and software engineering, with hands-on work in discovery, user research, acceptance criteria, stakeholder management, SQL, and API-backed delivery.\n\nI've leaned on customer insights and product data to shape the backlog and ship improvements with mobile, backend, and design teams. Corsearch interests me because you're building an AI-native trademark platform where discovery, user testing, and precise documentation seem central to how the product evolves.\n\nI'm based in Armenia and used to remote collaboration across time zones. I'd be glad to talk about how I could help your team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHdQ6_pSd4/edit",
+  "date": "2026-12-09",
+  "savedAt": "2026-12-09T19:19:12.849Z"
+}

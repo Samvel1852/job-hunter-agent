@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "kept": [
+    "linkedin:4499345775",
+    "linkedin:4497944199"
+  ],
+  "dropped": {
+    "linkedin:4499470111": "LHH IT Product Manager Platform & Messaging \u2014 Italian-language recruiter listing, Verona; English C1\u2013C2 required",
+    "linkedin:4473551635": "KeHE Distributors Product Owner Supplier/Retailer \u2014 Naperville IL US onsite, no visa/relocation support on the CV",
+    "google-careers:119706417882899142": "Google Product Manager I Education AI Platform and Classroom Integrations \u2014 New York / Mountain View / San Francisco US onsite",
+    "linkedin:4496869587": "Jobgether Product Manager [IC5] \u2014 staff-level, 8 years PM, US Eastern overlap; aggregator listing on behalf of a partner company"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Product Owner @ armenia 429",
+    "linkedin: Product Owner @ eu 429",
+    "linkedin: Product Manager @ us 429",
+    "linkedin: Product Manager @ uae 429",
+    "linkedin: Technical Product Manager @ uae 429"
+  ]
+}
