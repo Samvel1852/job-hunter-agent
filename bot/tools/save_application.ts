@@ -4,7 +4,13 @@ import { canvaEditUrl } from '../lib/apply.js';
 import { DAILY_LIMIT } from '../lib/config.js';
 import { isShortCoverLetter } from '../lib/letter.js';
 import { fingerprint } from '../lib/sources/index.js';
-import { ALLOWED_HEADLINES, MAX_SUMMARY_CHARS, MAX_SUMMARY_WORDS, summaryWithinCap } from '../lib/tailoring.js';
+import {
+  ALLOWED_HEADLINES,
+  hasLockedOptimaxExperience,
+  MAX_SUMMARY_CHARS,
+  MAX_SUMMARY_WORDS,
+  summaryWithinCap,
+} from '../lib/tailoring.js';
 import {
   dayJobIds,
   keys,
@@ -17,7 +23,7 @@ import {
 
 export default defineTool({
   description:
-    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV markdown and cover letter) into today's shortlist. cvMarkdown may reorder skills and reword experience bullets for emphasis using only master-CV facts. Enforces headline whitelist, summary cap, daily limit, and never accepts a job delivered before.",
+    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV markdown and cover letter) into today's shortlist. cvMarkdown may reorder skills and reword other roles for emphasis using only master-CV facts; the Optimax Dev block must stay Technical Product Manager, Feb 2026 – Present, with the two glasses-sales bullets unchanged. Enforces headline whitelist, summary cap, locked Optimax experience, daily limit, and never accepts a job delivered before.",
   inputSchema: z.object({
     job: z.object({
       id: z.string(),
@@ -41,7 +47,13 @@ export default defineTool({
         summaryWithinCap,
         `Summary must be at most ${MAX_SUMMARY_CHARS} characters and ${MAX_SUMMARY_WORDS} words (the master summary length).`,
       ),
-    cvMarkdown: z.string().min(400),
+    cvMarkdown: z
+      .string()
+      .min(400)
+      .refine(
+        hasLockedOptimaxExperience,
+        'cvMarkdown must keep the locked Optimax Dev experience: Technical Product Manager, Feb 2026 – Present, and the two glasses-sales bullets.',
+      ),
     coverLetter: z
       .string()
       .refine(isShortCoverLetter, 'Cover letter must be the short note: Dear Hiring Team, three paragraphs, Best regards, Samvel Demirtshyan.'),

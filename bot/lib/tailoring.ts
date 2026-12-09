@@ -28,6 +28,41 @@ export function summaryWithinCap(text: string): boolean {
   return trimmed.length > 0 && trimmed.length <= MAX_SUMMARY_CHARS && wordCount(trimmed) <= MAX_SUMMARY_WORDS;
 }
 
+/**
+ * Frozen Optimax Dev experience. Title, dates, and these two bullets are required on
+ * every CV. Never "Product Manager" or "Frontend Engineer" for this employer.
+ */
+export const OPTIMAX_LOCKED_MARKDOWN = `### Optimax Dev — Technical Product Manager — Feb 2026 – Present
+
+- Increased glasses sales by 3% by improving the filters in the category page layout.
+- Added similar-frames suggestions, which further increased glasses sales by 1.2%.`;
+
+const OPTIMAX_EXPERIENCE_BLOCK = /###[^\n]*Optimax[^\n]*\n(?:\n)?(?:[ \t]*- [^\n]*\n)*/;
+
+const FORBIDDEN_OPTIMAX_TITLE =
+  /###[^\n]*Optimax[^\n]*(Frontend Engineer|(?<!Technical )Product Manager)/;
+
+/** Replace any Optimax experience block with the locked title, dates, and two bullets. */
+export function applyLockedOptimaxExperience(markdown: string): string {
+  const text = markdown.replace(/\r\n/g, '\n');
+  if (OPTIMAX_EXPERIENCE_BLOCK.test(text)) {
+    return text.replace(OPTIMAX_EXPERIENCE_BLOCK, `${OPTIMAX_LOCKED_MARKDOWN}\n`);
+  }
+  if (/## Experience\n/.test(text)) {
+    return text.replace(/## Experience\n\n?/, `## Experience\n\n${OPTIMAX_LOCKED_MARKDOWN}\n\n`);
+  }
+  return text;
+}
+
+export function hasLockedOptimaxExperience(markdown: string): boolean {
+  const text = markdown.replace(/\r\n/g, '\n');
+  if (FORBIDDEN_OPTIMAX_TITLE.test(text)) return false;
+  const idx = text.indexOf(OPTIMAX_LOCKED_MARKDOWN);
+  if (idx === -1) return false;
+  const after = text.slice(idx + OPTIMAX_LOCKED_MARKDOWN.length);
+  return /^\n*($|### |## )/.test(after);
+}
+
 export type TailoredPackFields = {
   headline: string;
   summary: string;
@@ -35,7 +70,7 @@ export type TailoredPackFields = {
   canvaUrl?: string;
 };
 
-/** Validates fields that save_application enforces for headline and summary. */
+/** Validates fields that save_application enforces for headline, summary, and Optimax. */
 export function validateTailoredPack(fields: TailoredPackFields): { ok: true } | { ok: false; reason: string } {
   if (!isAllowedHeadline(fields.headline)) {
     return { ok: false, reason: `Headline must be one of: ${ALLOWED_HEADLINES.join(', ')}` };
@@ -48,6 +83,13 @@ export function validateTailoredPack(fields: TailoredPackFields): { ok: true } |
   }
   if (fields.cvMarkdown.trim().length < 400) {
     return { ok: false, reason: 'cvMarkdown is too short' };
+  }
+  if (!hasLockedOptimaxExperience(fields.cvMarkdown)) {
+    return {
+      ok: false,
+      reason:
+        'cvMarkdown must keep the locked Optimax Dev experience: Technical Product Manager, Feb 2026 – Present, and the two glasses-sales bullets',
+    };
   }
   return { ok: true };
 }

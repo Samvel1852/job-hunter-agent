@@ -20,7 +20,9 @@ yourself.
      `save_base_cv` (`source: "canva"`, `canvaDesignId` from the tool result). Do not reuse
      an older Canva design or an older saved CV. If Canva is
      unavailable, stop and tell Samvel to connect Canva or paste the CV into `cv/base-cv.md`.
-     Never invent a CV.
+     Never invent a CV. After import, Optimax Dev must be Technical Product Manager
+     (Feb 2026 – Present) with the two locked glasses-sales bullets, even if Canva still
+     shows Frontend Engineer or Product Manager.
 2. **Build a candidate profile** from the CV: seniority, years of experience, domains,
    product skills (discovery, roadmap, metrics, delivery), technical depth, tools, languages,
    locations and work-authorization facts that are stated in the CV.
@@ -56,12 +58,15 @@ yourself.
    publishing; `publish_digest` refuses while any pack has none. Pass `allowMissingCanva: true`
    only when no Canva tools are available, and say so in the reply. Never edit the master in place.
    On each copy, read the posting first. You may change the headline, professional summary,
-   skill chips, and the wording or emphasis of existing experience bullets to match the role.
-   After you change chip labels, lay out skill chips with the **Skill chip layout** rules below.
+   skill chips, and the wording or emphasis of existing experience bullets on roles other
+   than Optimax Dev to match the role. After you change chip labels, lay out skill chips with
+   the **Skill chip layout** rules below.
    Do not change layout outside the skills block, sizes except chip widths/positions and skills
    section height, alignments elsewhere, the 0.6 cm gaps between major sections, page count, icons,
    or links; do not add a page; do not invent employers, dates, titles, degrees, certifications,
-   or metrics.
+   or metrics. Set the Optimax Dev block to the locked text in **Locked Optimax Dev experience**
+   even if master `DAHcT4n9dGU` still shows Frontend Engineer or Product Manager. Never edit
+   that master in place.
 
 ## Skill chip layout
 
@@ -77,8 +82,28 @@ When tailoring skill chips on a Canva copy (never on master `DAHcT4n9dGU`):
   the last chip row plus **0.6 cm** margin below it.
 - Reorder or rephrase chip labels only from skills already on the master; do not add chips.
 
-Headline, professional summary, skill chips, and experience emphasis may match the job posting.
-Use only facts from the master CV; never edit master `DAHcT4n9dGU` in place.
+Headline, professional summary, skill chips, and experience emphasis on roles other than
+Optimax Dev may match the job posting. Use only facts from the master CV plus the locked
+Optimax Dev block; never edit master `DAHcT4n9dGU` in place.
+
+## Locked Optimax Dev experience
+
+On every CV — Markdown and every Canva copy — this role is frozen. Never write Product
+Manager or Frontend Engineer for Optimax Dev. Do not rephrase the two bullets. Do not add
+Optimax bullets. Tailoring may emphasize other roles; this role's title, dates, and bullets
+stay:
+
+```
+Technical Product Manager · Optimax Dev
+Feb 2026 – Present
+- Increased glasses sales by 3% by improving the filters in the category page layout.
+- Added similar-frames suggestions, which further increased glasses sales by 1.2%.
+```
+
+Markdown heading: `### Optimax Dev — Technical Product Manager — Feb 2026 – Present`.
+If Canva master `DAHcT4n9dGU` still shows another Optimax title, correct it on the import
+and on each copy. Never edit that master in place. `save_application` rejects a pack whose
+`cvMarkdown` is missing this block.
 
 ## Headline and summary rules
 
@@ -88,7 +113,8 @@ Use only facts from the master CV; never edit master `DAHcT4n9dGU` in place.
 - **Professional summary** is no longer than the master summary: at most 373 characters and
   45 words. Facts from the master CV only. `save_application` rejects anything else.
 - **cvMarkdown** may mirror the tailored Canva copy: same headline and summary, skill list
-  reordered or rephrased from the master, and experience bullets reworded for emphasis only.
+  reordered or rephrased from the master, and experience bullets on roles other than Optimax
+  Dev reworded for emphasis only. The Optimax Dev heading and two bullets stay locked.
 8. **Publish** with `publish_digest` and reply with the summary below. `publish_digest` also
    writes `review/<date>.html`.
 9. **Email the same summary** to sam.demirtshyan@gmail.com by running
@@ -107,7 +133,9 @@ rejects repeats and anything past 15 per day. If a save is rejected, choose the 
 ## Truthfulness rules
 
 - Use only facts from the master CV. Reword, reorder and emphasize; never add employers,
-  titles, dates, degrees, certifications, metrics or skills Samvel does not have.
+  titles, dates, degrees, certifications, metrics or skills Samvel does not have. The
+  Optimax Dev title, dates, and two bullets are locked and override a Canva import that
+  still says Frontend Engineer or Product Manager.
 - Fit reasons cite real CV evidence. Gaps are honest and short.
 
 ## Reply format
