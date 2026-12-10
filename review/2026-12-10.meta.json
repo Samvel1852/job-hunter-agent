@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "kept": [
+    "linkedin:4499697729",
+    "linkedin:4500827297",
+    "linkedin:4498711721",
+    "linkedin:4498380554"
+  ],
+  "dropped": {
+    "linkedin:4498679425": "Wiremind Product Manager (M/F) CDI Paris — French not on the CV; Paris on-site",
+    "linkedin:4497507365": "Jobgether AI Product Manager — aggregator listing on behalf of a partner company",
+    "linkedin:4499702498": "Jobgether Senior Product Manager Social Trading — aggregator listing on behalf of a partner company",
+    "linkedin:4500427595": "FOKUS Product Owner H/F Lyon — French-language posting; no French on the CV",
+    "linkedin:4499371842": "Nordnet Bank AB Product Owner Deposits & Withdrawals — same employer as delivered Product Owner Securities Brokerage; Stockholm on-site Swedish bank",
+    "linkedin:4489834435": "Fundraise Up Product Manager Integrations & Exports — already delivered 2026-11-14 (same job id)",
+    "linkedin:4490747741": "Wrike Senior Product Manager AI Platform & Ecosystem — already delivered 2026-10-21",
+    "linkedin:4498518556": "ScholarshipOwl Senior Product Manager B2B platform — already delivered 2026-12-04 (same job id)",
+    "linkedin:4497944199": "Wisewell Product Manager — already delivered 2026-12-09",
+    "linkedin:4499276554": "SplitMetrics Senior Product Manager Data — already delivered 2026-12-07",
+    "linkedin:4497790389": "Bybit Platform Product Manager — already delivered 2026-12-06"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Product Manager @ eu 429",
+    "linkedin: Technical Product Manager @ eu 429",
+    "linkedin: Product Manager @ us 429",
+    "linkedin: Technical Product Manager @ us 429",
+    "linkedin: Product Manager @ uae 429",
+    "linkedin: Technical Product Manager @ uae 429"
+  ]
+}
