@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "kept": [
+    "linkedin:4499134524"
+  ],
+  "dropped": {
+    "linkedin:4498464288": "Jobgether Product Manager — aggregator listing on behalf of a partner company",
+    "linkedin:4501367385": "Playrix Junior Product Manager — internship/junior seniority, below the CV",
+    "linkedin:4501369301": "T-Mobile Polska Product Owner/-ka Contact Center Systems — Polish-language Warsaw role",
+    "linkedin:4499701877": "Northwestern Memorial Hospital Product Lead ML/AI Platforms — Chicago on-site, no visa support",
+    "linkedin:4499701880": "Northwestern Memorial Hospital Product Lead Power Platform — Chicago on-site, no visa support",
+    "linkedin:4497901387": "United Launch Alliance Technical Product Owner 4 Cloud — ITAR U.S. Person requirement",
+    "google-careers:81593960429953734": "Google Senior Product Manager Search Serving Infrastructure — Mountain View on-site US",
+    "linkedin:4499108960": "Kayzin Recruitment Product Manager eCommerce Payments — recruiter listing",
+    "google-careers:88871791102960326": "Google Regional Product Lead AI Solutions PSA EMEA CEE — same employer and similar title as delivered 2026-12-08 PSA EMEA English/German",
+    "linkedin:4499397883": "MUK Product Manager for Huawei — channel sales, not a digital product role",
+    "google-careers:109934284952740550": "YouTube Group Product Manager AI/ML Recommendations — San Bruno on-site US, Group PM scope",
+    "linkedin:4498724233": "Premium Machinery Armenia Product Manager Trucks & Buses — vehicle sales, not software PM"
+  },
+  "sourceErrors": [
+    "linkedin: get_job_details 429 on several listings",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 109,
+    "newCandidates": 13
+  }
+}
