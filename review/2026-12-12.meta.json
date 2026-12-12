@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "kept": [
+    "linkedin:4499135559",
+    "linkedin:4501523885",
+    "linkedin:4499113561",
+    "linkedin:4499128209"
+  ],
+  "dropped": {
+    "linkedin:4498320619": "Northwestern Medicine Product Lead Power Platform — same employer and title as delivered 2026-12-11 Northwestern Memorial Hospital Product Lead Power Platform; Chicago on-site, no visa",
+    "linkedin:4501565643": "Philips Dictation Technical Product Manager Platform & Integrations — fluent German mandatory; German is not on the CV",
+    "linkedin:4501578507": "Trulioo Senior Product Manager Business Verification KYB — requires 8+ years PM, well above the CV"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Technical Product Manager @ armenia 429",
+    "linkedin: Product Owner @ armenia 429",
+    "linkedin: Product Owner @ eu 429",
+    "linkedin: Product Manager @ us 429",
+    "linkedin: Technical Product Manager @ us 429",
+    "linkedin: Product Owner @ us 429",
+    "linkedin: Product Manager @ uae 429",
+    "linkedin: Technical Product Manager @ uae 429",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 119,
+    "newCandidates": 7
+  }
+}
