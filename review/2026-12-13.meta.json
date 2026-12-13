@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "kept": [
+    "linkedin:4501396976"
+  ],
+  "dropped": {
+    "linkedin:4499177823": "Bloomberg Product Manager Unstructured Data Platform MCP — New York on-site; similar Bloomberg PM already delivered (data license, real-time data TPM)",
+    "linkedin:4498462786": "Noveum AI AI Product Manager Real-Estate Development & Development Finance — 34 fit, no real-estate or development-finance experience on the CV",
+    "linkedin:4498462787": "Noveum AI AI Product Manager BIM Construction & Project Controls — 31 fit, construction/BIM domain not on the CV"
+  },
+  "sourceErrors": [
+    "linkedin: Product Manager @ armenia 429",
+    "linkedin: Technical Product Manager @ armenia 429",
+    "linkedin: Product Owner @ eu 429",
+    "linkedin: Product Owner @ us 429",
+    "linkedin: Product Manager @ uae 429",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 107,
+    "newCandidates": 4
+  }
+}
