@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "linkedin:4499052754",
+    "source": "linkedin",
+    "title": "Digital Banking Product Owner (Hybrid/Miami Lakes)",
+    "company": "BankUnited",
+    "location": "Miami Lakes, FL",
+    "region": "us",
+    "url": "https://www.linkedin.com/jobs/view/4499052754"
+  },
+  "fitScore": 68,
+  "fitReasons": [
+    "CV lists backlog management, user stories, acceptance criteria, Agile/Scrum, and PRDs—core PO duties.",
+    "Managed mobile digital products and cross-functional delivery at NextStack.",
+    "Engineering background supports partnership with engineers and QA.",
+    "Analytics-driven prioritization aligns with backlog refinement and validation.",
+    "Web and mobile delivery maps to web and iOS/Android banking backlogs."
+  ],
+  "gaps": [
+    "No banking or regulated-environment experience.",
+    "Posting asks for 4–6 years PO; formal PM tenure is shorter.",
+    "Jira/Confluence not named on CV.",
+    "Hybrid Miami Lakes; local footprint preference may apply."
+  ],
+  "headline": "Product Owner",
+  "summary": "Product Owner with a software engineering background and experience delivering digital products on web and mobile. Skilled in Agile and Scrum, backlog management, user stories, acceptance criteria, requirements, and cross-functional delivery. Analytical and customer-focused, using research and analytics to refine priorities and improve user journeys.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Owner\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nProduct Owner with a software engineering background and experience delivering digital products on web and mobile. Skilled in Agile and Scrum, backlog management, user stories, acceptance criteria, requirements, and cross-functional delivery. Analytical and customer-focused, using research and analytics to refine priorities and improve user journeys.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Strategy\n- Product Discovery\n- Roadmapping\n- User Research\n- Market Research\n- Competitor Analysis\n- Prioritization\n- Backlog Management\n- PRDs\n- User Story Writing\n- Requirements Gathering\n- Acceptance Criteria Definition\n- Stakeholder Management\n- Agile/Scrum\n- Product Analytics\n- KPI Definition\n- A/B Testing\n- Data-Driven Decision Making\n- Hypothesis Validation\n- SQL\n- REST APIs\n- Node.js\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Digital Banking Product Owner role. My background combines hands-on product management and software engineering, with experience in backlog prioritization, user stories, acceptance criteria, Agile delivery, and digital products on web and mobile.\n\nI've used customer insights and product data to shape requirements and ship improvements with design and engineering teams. I'm particularly interested in this role because it sits at the center of web and mobile banking delivery, with clear ownership of the backlog and close work across technology, operations, and control partners.\n\nI'm based in Armenia and open to relocating to Miami for an on-site hybrid role. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHdu5ybNTY/edit",
+  "date": "2026-12-14",
+  "savedAt": "2026-12-14T19:14:46.637Z"
+}

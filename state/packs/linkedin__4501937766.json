@@ -1,0 +1,33 @@
+{
+  "job": {
+    "id": "linkedin:4501937766",
+    "source": "linkedin",
+    "title": "Product Owner til GF Forsikring – København eller Odense",
+    "company": "GF Forsikring",
+    "location": "Copenhagen, Capital Region of Denmark, Denmark",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4501937766",
+    "employerEmail": "pema@gfforsikring.dk"
+  },
+  "fitScore": 58,
+  "fitReasons": [
+    "Backlog, user stories, Agile/Scrum align with Developer Enablement PO.",
+    "NextStack prioritization and developer coordination match team needs.",
+    "Engineering background supports platform/internal tools work.",
+    "Feedback-driven backlog changes on CV.",
+    "English meets external partner communication requirement."
+  ],
+  "gaps": [
+    "Fluent Danish required; not on CV.",
+    "No insurance domain experience.",
+    "Product Owner title not primary on CV.",
+    "Hybrid Copenhagen/Odense on-site."
+  ],
+  "headline": "Product Owner",
+  "summary": "Product Owner with a software engineering background and experience shaping digital products from discovery through delivery. Skilled in backlog prioritization, requirements, stakeholder alignment, user research, and cross-functional Agile delivery. Technical and analytical, focused on clear priorities and product outcomes.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Owner\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nProduct Owner with a software engineering background and experience shaping digital products from discovery through delivery. Skilled in backlog prioritization, requirements, stakeholder alignment, user research, and cross-functional Agile delivery. Technical and analytical, focused on clear priorities and product outcomes.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Product Strategy\n- Product Discovery\n- Roadmapping\n- User Research\n- Market Research\n- Competitor Analysis\n- Prioritization\n- Backlog Management\n- PRDs\n- User Story Writing\n- Requirements Gathering\n- Acceptance Criteria Definition\n- Stakeholder Management\n- Agile/Scrum\n- Product Analytics\n- KPI Definition\n- A/B Testing\n- Data-Driven Decision Making\n- Hypothesis Validation\n- SQL\n- REST APIs\n- Node.js\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Product Owner role on the Developer Enablement team. My background combines hands-on product management and software engineering, with experience in backlog prioritization, requirements definition, stakeholder coordination, and Agile delivery alongside technical teams.\n\nI've used customer insights and product data to clarify priorities and ship improvements teams can plan against. I'm particularly interested in this role because it focuses on developer experience—translating what development teams need into a clear backlog and delivery that supports how IT Development ships work.\n\nI'm based in Armenia and open to relocating to Copenhagen for an on-site role. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHduwYi2kw/edit",
+  "date": "2026-12-14",
+  "savedAt": "2026-12-14T19:14:50.547Z"
+}

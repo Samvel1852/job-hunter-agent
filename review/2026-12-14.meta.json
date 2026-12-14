@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "kept": [
+    "linkedin:4427557758"
+  ],
+  "dropped": {
+    "linkedin:4499052754": "BankUnited Digital Banking Product Owner \u2014 Miami Lakes hybrid US on-site; no visa/sponsorship on CV",
+    "linkedin:4490687475": "Northern Trust Senior Product Manager Private Passport \u2014 Phoenix US on-site",
+    "linkedin:4501991258": "WOLSOME Product Owner \u2014 French-language posting in \u00cele-de-France; French not on CV",
+    "linkedin:4501937766": "GF Forsikring Product Owner \u2014 Danish-language posting in Copenhagen",
+    "linkedin:4501258220": "Inception42 Product Director Catalyst AI \u2014 director seniority, 50 fit",
+    "linkedin:4471643260": "Amazon Principal Product Manager Technical Circular Economy \u2014 principal seniority, 48 fit",
+    "google-careers:98547227139416774": "Google Senior Product Manager Capacity Allocation \u2014 Mountain View US on-site",
+    "linkedin:4499159195": "Dubai Holding Senior Manager Product Management \u2014 senior-manager seniority, 44 fit",
+    "google-careers:110376872742658758": "Google Lead Group Product Manager Search Local Flagships \u2014 New York US on-site, group-lead seniority",
+    "google-careers:111483247728173766": "Google Regional Product Lead AI Solutions rPSA EMEA \u2014 similar Google Regional Product Lead AI Solutions already delivered 2026-12-08/11/12",
+    "google-careers:78652320149054150": "Google Senior Product Manager Cloud Learning Services \u2014 Boulder US on-site, 38 fit"
+  },
+  "sourceErrors": [
+    "linkedin: get_job_details 429 on several listings",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 130,
+    "newCandidates": 12
+  }
+}
