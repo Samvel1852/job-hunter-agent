@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "kept": [
+    "linkedin:4502692532",
+    "linkedin:4501476619",
+    "linkedin:4500713803"
+  ],
+  "dropped": {
+    "google-careers:82527136564290246": "Google Product Manager Field Enablement Google Cloud Agentic Applications — Sunnyvale/Kirkland US on-site; 8 years PM not on CV; similar Google Cloud agentic PM already delivered",
+    "google-careers:104658106608165574": "Google Product Manager Customer Success Agentic Operations — Sunnyvale/Kirkland US on-site; 8 years PM not on CV; similar Google Cloud agentic PM already delivered",
+    "google-careers:142453818812965574": "Google Senior Product Manager Gemini Cloud Operations — San Francisco US on-site; similar Google Gemini Senior Product Manager already delivered 2026-11-07",
+    "linkedin:4500730921": "Panel Sistemas Informaticos Product Manager producto digital — Spanish required and Spain residency; Spanish not on CV; 32 fit",
+    "linkedin:4502674169": "du Cloud Bundles Product Manager — 7–10 years telco/cloud PM required; 30 fit"
+  },
+  "sourceErrors": [
+    "linkedin: 429 on several regional queries / get_job_details",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 102,
+    "newCandidates": 8
+  }
+}

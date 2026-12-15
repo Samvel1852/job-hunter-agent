@@ -1,0 +1,31 @@
+{
+  "job": {
+    "id": "linkedin:4500713803",
+    "source": "linkedin",
+    "title": "Technical Product Manager",
+    "company": "iOL",
+    "location": "Dubai, United Arab Emirates",
+    "region": "uae",
+    "url": "https://www.linkedin.com/jobs/view/4500713803"
+  },
+  "fitScore": 56,
+  "fitReasons": [
+    "Technical PM with software engineering path matches reading specs and logs.",
+    "NextStack APIs with Node.js/NestJS.",
+    "SQL and REST APIs on CV.",
+    "Requirements practice for engineering handoffs.",
+    "Travel-tech adjacent experience at NextStack."
+  ],
+  "gaps": [
+    "5+ years hotel connectivity not on CV.",
+    "SOAP, ARI, and certification not shown.",
+    "No hotel partner portfolio."
+  ],
+  "headline": "Technical Product Manager",
+  "summary": "Technical Product Manager with a software engineering background, experienced in REST APIs, SQL, requirements definition, and cross-functional delivery from discovery to launch. Analytical and customer-focused, with hands-on API integration work and a track record of improving product performance through research and data.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nTechnical Product Manager\n\n+374 95 172 551 \u00b7 sam.demirtshyan@gmail.com \u00b7 [Telegram](https://t.me/SDemth) \u00b7 [GitHub](https://github.com/samvel1852) \u00b7 [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background, experienced in REST APIs, SQL, requirements definition, and cross-functional delivery from discovery to launch. Analytical and customer-focused, with hands-on API integration work and a track record of improving product performance through research and data.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev \u2014 Technical Product Manager \u2014 Feb 2026 \u2013 Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC \u2014 Product Manager / Full-Stack Engineer \u2014 Sep 2024 \u2013 Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Full-Stack Engineer \u2014 Jan 2024 \u2013 Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Frontend Engineer \u2014 Aug 2022 \u2013 Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies \u2014 Frontend Engineer \u2014 Mar 2022 \u2013 Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 \u2013 Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 \u2013 Aug 2021\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 \u2013 Jun 2016\n\n## Product & Technical Skills\n\nSQL, REST APIs, Node.js, React, PRDs, Requirements Gathering, Product Analytics\n\n## Languages\n\nArmenian (Native), English (Upper Intermediate), Russian (Advanced)",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Technical Product Manager role at iOL. My background combines product management and software engineering, with hands-on work on REST APIs, SQL, backend integration, and clear requirements for engineering teams.\n\nI've leaned on research and product analytics to shape priorities and ship improvements users actually feel. This role stands out because I'd own hotel connectivity end to end\u2014from reading partner specs through testing and go-live\u2014and that's the kind of clear ownership I like.\n\nI'm based in Armenia and open to relocating to Dubai for an on-site role. I'd be glad to talk through how I could support your connectivity roadmap and partner delivery.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHd0xIHgtQ/edit",
+  "date": "2026-12-15",
+  "savedAt": "2026-12-15T19:11:15.331Z"
+}
