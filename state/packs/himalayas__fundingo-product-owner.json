@@ -1,0 +1,31 @@
+{
+  "job": {
+    "id": "himalayas:https://himalayas.app/companies/fundingo/jobs/product-owner",
+    "source": "himalayas",
+    "title": "Product Owner",
+    "company": "FUNDINGO",
+    "location": "Remote (United States)",
+    "region": "us",
+    "url": "https://himalayas.app/companies/fundingo/jobs/product-owner"
+  },
+  "fitScore": 36,
+  "fitReasons": [
+    "PO craft: backlog, user stories, acceptance criteria, and Agile delivery.",
+    "Discovery and analytics habits match validate-before-build expectations.",
+    "Engineering background supports AI feature work with engineering and vendors.",
+    "Startup-style ownership at NextStack fits limited-direction environment."
+  ],
+  "gaps": [
+    "US work authorization and location requirement.",
+    "No lending lifecycle or fintech loan software experience.",
+    "Limited explicit AI/ML product launch on CV.",
+    "Below typical 3+ years PO tenure bar for B2B AI initiative."
+  ],
+  "headline": "Product Owner",
+  "summary": "Product Owner with a software engineering background and experience shipping B2B software from discovery through launch. Skilled in backlog prioritization, user stories, acceptance criteria, customer validation, and Agile delivery with engineering. Analytical and hands-on, using prototyping and product analytics to test ideas before committing build effort.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Owner\n\n+374 95 172 551 \u00b7 sam.demirtshyan@gmail.com \u00b7 [Telegram](https://t.me/SDemth) \u00b7 [GitHub](https://github.com/samvel1852) \u00b7 [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nProduct Owner with a software engineering background and experience shipping B2B software from discovery through launch. Skilled in backlog prioritization, user stories, acceptance criteria, customer validation, and Agile delivery with engineering. Analytical and hands-on, using prototyping and product analytics to test ideas before committing build effort.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev \u2014 Technical Product Manager \u2014 Feb 2026 \u2013 Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC \u2014 Product Manager / Full-Stack Engineer \u2014 Sep 2024 \u2013 Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Full-Stack Engineer \u2014 Jan 2024 \u2013 Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Frontend Engineer \u2014 Aug 2022 \u2013 Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies \u2014 Frontend Engineer \u2014 Mar 2022 \u2013 Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 \u2013 Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 \u2013 Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 \u2013 Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 \u2013 Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 \u2013 Jun 2014\n\n## Product & Technical Skills\n\n- Backlog Management\n- User Story Writing\n- Acceptance Criteria Definition\n- Requirements Gathering\n- Prioritization\n- Product Discovery\n- User Research\n- Agile/Scrum\n- Stakeholder Management\n- Product Analytics\n- Data-Driven Decision Making\n- Hypothesis Validation\n- PRDs\n- REST APIs\n- SQL\n- Node.js\n- Product Strategy\n- Roadmapping\n- KPI Definition\n- A/B Testing\n- React\n- System Architecture\n- Miro\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Product Owner role at FUNDINGO. My background combines hands-on product ownership and software engineering, with experience in backlog prioritization, user stories, acceptance criteria, customer research, and Agile delivery alongside engineering teams.\n\nI've used product analytics and lightweight prototyping to validate features before full build, which matches how I like to work on ambiguous, high-impact initiatives. I'm particularly interested in this role because it owns FUNDINGO's AI roadmap end to end in a mission-critical lending platform.\n\nI'm based in Armenia; I'm open to discussing US remote eligibility and how I could contribute to your AI initiative.\n\nBest regards,\nSamvel Demirtshyan",
+  "date": "2026-12-17",
+  "savedAt": "2026-12-17T19:12:48.197164Z",
+  "canvaUrl": "https://www.canva.com/design/DAHeA_jqiiI/edit"
+}

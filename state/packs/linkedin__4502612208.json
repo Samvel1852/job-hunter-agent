@@ -1,0 +1,30 @@
+{
+  "job": {
+    "id": "linkedin:4502612208",
+    "source": "linkedin",
+    "title": "Product Manager, Integrated Gateways",
+    "company": "Global Payments Inc.",
+    "location": "Louisville Metropolitan Area",
+    "region": "us",
+    "url": "https://www.linkedin.com/jobs/view/4502612208"
+  },
+  "fitScore": 48,
+  "fitReasons": [
+    "Roadmap and backlog ownership at NextStack and Optimax.",
+    "REST API integration experience from full-stack work.",
+    "Business cases via monetization and analytics prioritization.",
+    "Agile cross-functional delivery with engineering."
+  ],
+  "gaps": [
+    "No payment gateway or merchant acquiring experience.",
+    "No PCI or card-brand compliance background.",
+    "US onsite and work authorization unclear."
+  ],
+  "headline": "Product Manager",
+  "summary": "Product Manager with a software engineering background and experience owning roadmaps, backlogs, and delivery from discovery through launch. Skilled in product strategy, requirements definition, REST APIs, stakeholder collaboration, and Agile cross-functional teams. Analytical and customer-focused, turning needs into clear requirements and platform improvements.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Manager\n\n+374 95 172 551 \u00b7 sam.demirtshyan@gmail.com\n\n## Professional Summary\n\nProduct Manager with a software engineering background and experience owning roadmaps, backlogs, and delivery from discovery through launch. Skilled in product strategy, requirements definition, REST APIs, stakeholder collaboration, and Agile cross-functional teams. Analytical and customer-focused, turning needs into clear requirements and platform improvements.\n\n## Experience\n\n### Optimax Dev \u2014 Technical Product Manager \u2014 Feb 2026 \u2013 Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC \u2014 Product Manager / Full-Stack Engineer \u2014 Sep 2024 \u2013 Feb 2026\n\n- Developed backend features and APIs using Node.js/NestJS.\n- Prioritized premium features based on research, analytics, and monetization potential.\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Product Manager \u2013 Integrated Gateways role. My background combines product management and software engineering, with experience in roadmaps, backlog ownership, REST APIs, requirements definition, and working with engineering and design in Agile delivery.\n\nI've used research and product analytics to prioritize work and ship platform improvements end to end. I'm particularly interested in this role because it sits at the intersection of customer integrations, platform strategy, and long-term gateway evolution.\n\nI'm based in Armenia and open to relocating to Louisville for an on-site role. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "date": "2026-12-17",
+  "savedAt": "2026-12-17T19:12:48.197164Z",
+  "canvaUrl": "https://www.canva.com/design/DAHeAycfD9o/edit"
+}

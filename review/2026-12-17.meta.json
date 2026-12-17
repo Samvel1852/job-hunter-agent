@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "kept": [
+    "linkedin:4502431688",
+    "linkedin:4502436671"
+  ],
+  "dropped": {
+    "linkedin:4503751446": "Amazon Web Services Sr Product Manager Tech AWS Resilience \u2014 Seattle US; similar AWS Sr PM Technical already delivered",
+    "linkedin:4469362619": "Bloomberg Technical Product Manager Security Data CTO Office \u2014 New York US on-site; similar Bloomberg TPM already delivered",
+    "linkedin:4502612208": "Global Payments Inc. Product Manager Integrated Gateways \u2014 Louisville US on-site, work authorization unclear",
+    "linkedin:4493097021": "Circle Principal Product Manager Platform \u2014 Boise US; Principal seniority; similar Circle Principal PM already delivered",
+    "google-careers:79655637394301638": "Google Senior Product Manager Kids and Families \u2014 San Jose US; similar Google Senior Product Manager already delivered",
+    "linkedin:4501674711": "Calamatta Cuschieri Product Manager Fraud and Platform Security \u2014 similar Calamatta Cuschieri Product Manager already delivered 2026-11-13",
+    "himalayas:https://himalayas.app/companies/fundingo/jobs/product-owner": "FUNDINGO Product Owner \u2014 Remote (United States) only"
+  },
+  "sourceErrors": [
+    "linkedin: 429 on Product Manager @ armenia, Technical Product Manager @ armenia, Product Owner @ eu/us, Product Manager @ uae",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 110,
+    "newCandidates": 9
+  }
+}

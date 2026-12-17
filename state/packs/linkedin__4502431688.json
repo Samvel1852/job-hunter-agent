@@ -1,0 +1,33 @@
+{
+  "job": {
+    "id": "linkedin:4502431688",
+    "source": "linkedin",
+    "title": "API Product Manager",
+    "company": "If Insurance",
+    "location": "Turku, Southwest Finland, Finland",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4502431688",
+    "employerEmail": "cati.petriu@if.no"
+  },
+  "fitScore": 71,
+  "fitReasons": [
+    "NextStack PM plus Node.js/NestJS API delivery matches business\u2013IT bridge.",
+    "REST APIs, SQL, PRDs, backlog, and Agile align with API product lifecycle.",
+    "Stakeholder and requirements work fits guiding API consumers and exposers.",
+    "Technical PM title supports tradeoffs with engineering on API design.",
+    "English meets posting; Turku is a listed hybrid location."
+  ],
+  "gaps": [
+    "No enterprise API security or IAM program ownership on CV.",
+    "AI agents and MCP integration not evidenced.",
+    "No insurance or Nordic market background.",
+    "Shorter tenure than typical multinational API portfolio lead."
+  ],
+  "headline": "Technical Product Manager",
+  "summary": "Technical Product Manager with a software engineering background shaping digital products from discovery through launch. Skilled in REST APIs, requirements, agile delivery, roadmaps, and stakeholder work across business and engineering. Analytical and customer-focused, bridging technical and product decisions to improve digital services.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nTechnical Product Manager\n\n+374 95 172 551 \u00b7 sam.demirtshyan@gmail.com \u00b7 [Telegram](https://t.me/SDemth) \u00b7 [GitHub](https://github.com/samvel1852) \u00b7 [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nTechnical Product Manager with a software engineering background shaping digital products from discovery through launch. Skilled in REST APIs, requirements, agile delivery, roadmaps, and stakeholder work across business and engineering. Analytical and customer-focused, bridging technical and product decisions to improve digital services.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev \u2014 Technical Product Manager \u2014 Feb 2026 \u2013 Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC \u2014 Product Manager / Full-Stack Engineer \u2014 Sep 2024 \u2013 Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Full-Stack Engineer \u2014 Jan 2024 \u2013 Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC \u2014 Frontend Engineer \u2014 Aug 2022 \u2013 Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 \u2013 Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 \u2013 Aug 2021\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 \u2013 Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 \u2013 Jun 2014\n\n## Product & Technical Skills\n\n- REST APIs\n- System Architecture\n- SQL\n- Node.js\n- Product Strategy\n- Backlog Management\n- PRDs\n- Requirements Gathering\n- Stakeholder Management\n- Agile/Scrum\n- Product Analytics\n- Data-Driven Decision Making\n- React\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the API Product Manager role at If. My background combines product management and software engineering, with hands-on work on REST APIs, backend delivery with Node.js, and coordinating roadmaps and requirements across mobile, backend, and design teams.\n\nI've used customer insights and product analytics to prioritize features and ship improvements that matter for users. I'm particularly interested in this role because it sits at the center of digital transformation\u2014making APIs, security, and emerging AI capabilities usable for business and customer experiences at scale.\n\nI'm based in Armenia and open to relocating to Turku for an on-site role. I'd be glad to discuss how I could contribute to your API and digital products team.\n\nBest regards,\nSamvel Demirtshyan",
+  "date": "2026-12-17",
+  "savedAt": "2026-12-17T19:12:48.197164Z",
+  "canvaUrl": "https://www.canva.com/design/DAHeAxmXKHM/edit"
+}
