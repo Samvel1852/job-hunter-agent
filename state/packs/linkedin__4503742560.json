@@ -1,0 +1,31 @@
+{
+  "job": {
+    "id": "linkedin:4503742560",
+    "source": "linkedin",
+    "title": "(Senior) Software Product Manager",
+    "company": "Roche",
+    "location": "Sant Cugat del Vallès, Catalonia, Spain",
+    "region": "eu",
+    "url": "https://www.linkedin.com/jobs/view/4503742560"
+  },
+  "fitScore": 58,
+  "fitReasons": [
+    "PO backlog, user stories, and stakeholder work match posting responsibilities.",
+    "Engineering background fits cloud and development team partnership.",
+    "Agile delivery across mobile, backend, and design aligns with SAFe iteration.",
+    "Roadmapping and requirements skills match release planning."
+  ],
+  "gaps": [
+    "10+ years lifecycle experience requested vs shorter tech PM track on CV.",
+    "No healthcare or medical device experience listed.",
+    "IT degree preferred; geology background.",
+    "SAFe certification not documented."
+  ],
+  "headline": "Product Owner",
+  "summary": "Product Owner with software engineering background delivering digital products from discovery to launch. Skilled in backlog management, user stories, requirements, roadmaps, research, analytics, and Agile cross-functional delivery. Customer-focused, with technical depth to partner with engineering on trade-offs and improvement.",
+  "cvMarkdown": "# Samvel Demirtshyan\n\nProduct Owner\n\n+374 95 172 551 · sam.demirtshyan@gmail.com · [Telegram](https://t.me/SDemth) · [GitHub](https://github.com/samvel1852) · [LinkedIn](https://www.linkedin.com/in/samvel-demirtshyan-092b981a5/)\n\n## Professional Summary\n\nProduct Owner with software engineering background delivering digital products from discovery to launch. Skilled in backlog management, user stories, requirements, roadmaps, research, analytics, and Agile cross-functional delivery. Customer-focused, with technical depth to partner with engineering on trade-offs and improvement.\n\n## Products I Managed\n\n- [Aviation Weather](https://apps.apple.com/us/app/aviation-weather-metar-taf/id1445138836?l=en)\n- [Wind Forecast](https://apps.apple.com/us/app/wind-forecast-app/id6747728524)\n\n## Experience\n\n### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n\n- Increased glasses sales by 3% by improving the filters in the category page layout.\n- Added similar-frames suggestions, which further increased glasses sales by 1.2%.\n\n### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026\n\n- Increased monthly subscriptions by 5% by identifying NOTAMs as a paid feature.\n- Increased conversions by 4% by introducing parsed ATIS information.\n- Prioritized premium features based on research, analytics, and monetization potential.\n- Managed product development across Mobile, Backend, and Design teams.\n- Led user research and feature flows with Design.\n- Developed backend features and APIs using Node.js/NestJS.\n\n### NextStack LLC — Full-Stack Engineer — Jan 2024 – Sep 2024\n\n- Delivered full-stack features from UI through API integration to production across 4 web applications.\n- Designed and integrated backend APIs using Node.js/NestJS.\n\n### NextStack LLC — Frontend Engineer — Aug 2022 – Jan 2024\n\n- Delivered 50+ production features with end-to-end ownership.\n- Established scalable frontend architecture and shared components across 6 production applications.\n\n### FLUX Technologies — Frontend Engineer — Mar 2022 – Aug 2022\n\n- Developed features and improvements using React and Redux Saga.\n\n### Ecoatom LLC — Researcher — Nov 2018 – Sep 2023\n\n### National Survey for Seismic Protection, MES, RA — Jul 2012 – Sep 2015\n\n- Served as first guild master and operator on duty.\n\n## Education\n\n- **Introduction to Product Management**, ACA, Jun 2026 – Dec 2026\n- **Frontend Bootcamp**, ACA, Apr 2021 – Aug 2021\n- **PhD Researcher**, Geophysics Chair, Yerevan State University, Sep 2016 – Jun 2019\n- **MSc in Geology (with honors)**, Yerevan State University, Sep 2014 – Jun 2016\n- **BSc in Geology (with honors)**, Yerevan State University, Sep 2010 – Jun 2014\n\n## Product & Technical Skills\n\n- Backlog Management\n- User Story Writing\n- Acceptance Criteria Definition\n- Requirements Gathering\n- Agile/Scrum\n- Roadmapping\n- Stakeholder Management\n- Product Discovery\n- Product Analytics\n- Miro\n- REST APIs\n- Node.js\n- React\n- System Architecture\n\n## Languages\n\n- Armenian (Native)\n- English (Upper Intermediate)\n- Russian (Advanced)\n",
+  "coverLetter": "Dear Hiring Team,\n\nI'm excited to apply for the Product Owner role. My background combines hands-on product management and software engineering, with experience in backlog prioritization, user stories, requirements definition, and cross-functional delivery alongside development and design teams.\n\nI've used customer insights and product data to shape roadmaps and ship improvements that balance user needs with business goals. Roche's work on chronic disease products and acting as the bridge between stakeholders and development teams in SAFe is what caught my attention.\n\nI'm based in Armenia and open to relocating to the Sant Cugat or Barcelona area for an on-site role. I'd be glad to discuss how I could contribute to your product team.\n\nBest regards,\nSamvel Demirtshyan",
+  "canvaUrl": "https://www.canva.com/design/DAHeM9aIVKA/edit",
+  "date": "2026-12-19",
+  "savedAt": "2026-12-19T19:05:33.388Z"
+}

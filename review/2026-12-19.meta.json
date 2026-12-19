@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "kept": [
+    "linkedin:4503446960",
+    "linkedin:4503744296"
+  ],
+  "dropped": {
+    "linkedin:4502991960": "Wilmington Trust Product Owner II Institutional Services \u2014 Wilmington DE; US hybrid/remote in M&T footprint, no visa path",
+    "linkedin:4503742560": "Roche (Senior) Software Product Manager \u2014 Sant Cugat; 10+ years product lifecycle vs shorter PM track"
+  },
+  "skippedSearch": {
+    "linkedin:4504304078": "EWOR Fintech Co-Founder / Head of Product \u2014 founder program, not a PM/PO role",
+    "linkedin:4501229998": "Telos Corporation Agile Product Owner \u2014 Ashburn VA; US citizenship/clearance",
+    "linkedin:4504186545": "HP Senior Product Manager AI Compute & Boost AI \u2014 Spring TX; no sponsorship",
+    "google-careers:140744572153012934": "Google Senior Product Manager Legal Engineering Global Affairs \u2014 US on-site; similar Google Senior Product Manager already delivered"
+  },
+  "sourceErrors": [
+    "linkedin: 429 on Product Owner @ armenia, Product Manager @ us, Technical Product Manager @ uae",
+    "No SERPAPI so Google Jobs unused"
+  ],
+  "search": {
+    "queries": 34,
+    "fetched": 124,
+    "newCandidates": 8
+  }
+}
