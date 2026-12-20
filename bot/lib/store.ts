@@ -2,6 +2,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { HostKvApi } from '@cursor/bdk';
+import { parseReviewPage } from './emailDigest.js';
 import { defaultCvMarkdown, parseReviewPageToApplicationPacks } from './packImport.js';
 import { CANDIDATE } from './config.js';
 import { sameOpening } from './sources/index.js';
@@ -174,24 +175,57 @@ export async function dayJobIds(kv: HostKvApi, date: string, file = deliveredFil
   return [...new Set([...fromKv, ...fromFile])];
 }
 
-export async function writeReviewPage(date: string, html: string): Promise<string> {
-  const path = join(reviewDir, `${date}.html`);
-  await mkdir(reviewDir, { recursive: true });
+export async function readReviewPage(date: string, dir = reviewDir): Promise<string> {
+  try {
+    return await readFile(join(dir, `${date}.html`), 'utf8');
+  } catch {
+    return '';
+  }
+}
+
+function reviewJobKeys(html: string): string[] {
+  return parseReviewPage(html)
+    .jobs.map((job) => job.id || `${job.company}|${job.title}`)
+    .filter((key) => key !== '|');
+}
+
+/** True when `nextHtml` would remove roles already published on this date. */
+export function wouldDropPublishedJobs(existingHtml: string, nextHtml: string): boolean {
+  const existing = reviewJobKeys(existingHtml);
+  if (existing.length === 0) return false;
+  const next = new Set(reviewJobKeys(nextHtml));
+  if (next.size === 0) return true;
+  return existing.some((key) => !next.has(key));
+}
+
+export async function writeReviewPage(date: string, html: string, dir = reviewDir): Promise<string> {
+  const path = join(dir, `${date}.html`);
+  await mkdir(dir, { recursive: true });
+  const existing = await readReviewPage(date, dir);
+  if (wouldDropPublishedJobs(existing, html)) {
+    return path;
+  }
   await writeFile(path, html);
   return path;
 }
 
-export async function loadPacks(kv: HostKvApi, date: string): Promise<ApplicationPack[]> {
+export async function loadPacks(
+  kv: HostKvApi,
+  date: string,
+  options: { reviewPage?: boolean } = {},
+): Promise<ApplicationPack[]> {
   const ids = await dayJobIds(kv, date);
   const fromKv = (await Promise.all(ids.map((id) => kv.get(keys.pack(id))))).filter(Boolean) as ApplicationPack[];
   const fromDiskById = (await Promise.all(ids.map((id) => readPersistedPack(id)))).filter(Boolean) as ApplicationPack[];
   const fromDiskForDate = await loadPersistedPacksForDate(date);
   let merged = mergeApplicationPacks(fromDiskForDate, fromDiskById, fromKv).filter((pack) => pack.date === date);
-  const have = new Set(merged.map((pack) => pack.job.id));
-  const missingIds = ids.filter((id) => !have.has(id));
-  if (missingIds.length > 0) {
-    const fromReview = await packsFromExistingReviewPage(date, missingIds);
-    merged = mergeApplicationPacks(merged, fromReview);
+  if (options.reviewPage !== false) {
+    const have = new Set(merged.map((pack) => pack.job.id));
+    const missingIds = ids.filter((id) => !have.has(id));
+    if (missingIds.length > 0) {
+      const fromReview = await packsFromExistingReviewPage(date, missingIds);
+      merged = mergeApplicationPacks(merged, fromReview);
+    }
   }
   return merged.sort((a, b) => b.fitScore - a.fitScore);
 }

@@ -1,15 +1,15 @@
 {
   "date": "2026-12-20",
-  "kept": [],
-  "dropped": {
-    "himalayas:https://himalayas.app/companies/five-to-nine/jobs/lead-product-manager-at-vc-backed-tech-startup": "Five to Nine Lead Product Manager at VC-Backed Tech Startup — US remote; Lead seniority vs shorter PM track",
-    "linkedin:4504304078": "EWOR Fintech Co-Founder / Head of Product — founder program, not a PM/PO role",
-    "himalayas:https://himalayas.app/companies/aa-inclusion/jobs/agile-product-manager-senior-manager-transformation-remote-1988163220": "AA Inclusion Agile Product Manager Senior Manager Transformation — US remote; 10 years and Senior Manager scale",
-    "linkedin:4453103308": "STACKIT (Senior) Technical Product Manager Data & AI Cloud — negotiation-level German required",
-    "linkedin:4503611755": "HII Product Owner 3 — Newport News VA; US citizenship required",
-    "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager": "Voya Financial Lead AI Product Manager — US remote; 8+ years PM and US work authorization",
-    "linkedin:4504186545": "HP Senior Product Manager AI Compute & Boost AI — Spring TX; no sponsorship"
-  },
+  "kept": [
+    "himalayas:https://himalayas.app/companies/five-to-nine/jobs/lead-product-manager-at-vc-backed-tech-startup",
+    "linkedin:4504304078",
+    "himalayas:https://himalayas.app/companies/aa-inclusion/jobs/agile-product-manager-senior-manager-transformation-remote-1988163220",
+    "linkedin:4453103308",
+    "linkedin:4503611755",
+    "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager",
+    "linkedin:4504186545"
+  ],
+  "dropped": {},
   "skippedSearch": {
     "linkedin:4503391935": "Newport News Shipbuilding PRODUCT OWNER 3 — duplicate of HII Product Owner 3; US citizenship",
     "google-careers:140744572153012934": "Google Senior Product Manager Legal Engineering Global Affairs — US on-site; similar Google Senior Product Manager already delivered"

@@ -2893,12 +2893,14 @@
     {
       "date": "2026-12-01",
       "jobId": "linkedin:4496392538",
-      "fingerprint": "flight centre travel group|senior product manager hotel reshopping barcelona"
+      "fingerprint": "flight centre travel group|senior product manager hotel reshopping barcelona",
+      "skipEmail": true
     },
     {
       "date": "2026-12-01",
       "jobId": "linkedin:4463378788",
-      "fingerprint": "spotify|senior product manager audiobooks format foundations"
+      "fingerprint": "spotify|senior product manager audiobooks format foundations",
+      "skipEmail": true
     },
     {
       "date": "2026-12-01",

@@ -1,28 +1,27 @@
 {
   "date": "2026-12-18",
   "kept": [
+    "linkedin:4502269535",
     "linkedin:4502397794",
+    "linkedin:4502771927",
+    "linkedin:4502926180",
+    "linkedin:4503943707",
+    "linkedin:4502261628",
+    "linkedin:4503997125",
     "linkedin:4504102163",
+    "google-careers:83098139581391558",
+    "google-careers:87691074528518854",
+    "linkedin:4502930393",
+    "linkedin:4502953934",
+    "linkedin:4502960143",
     "linkedin:4502090221",
-    "linkedin:4502097454"
+    "linkedin:4502097454",
+    "linkedin:4502643423",
+    "linkedin:4504145306",
+    "linkedin:4499940758",
+    "linkedin:4502078456"
   ],
-  "dropped": {
-    "linkedin:4502269535": "Kforce Inc Product Owner Web & API Platform \u2014 Phoenix US on-site",
-    "linkedin:4502771927": "Norwegian Cruise Line Product Owner \u2014 Miami US on-site",
-    "linkedin:4502926180": "talabat Sr Product Manager Payments \u2014 similar talabat Product Manager already on this digest",
-    "linkedin:4503943707": "Helin Senior Product Manager Helin Platform \u2014 similar Helin Senior Product Manager already delivered",
-    "linkedin:4502261628": "\u00d6sterreichische Post AG Product Owner \u2014 Vienna; German not on CV",
-    "linkedin:4503997125": "Amazon Web Services Sr Product Manager-Tech AWS IoT \u2014 Seattle US; similar AWS Sr PM Technical already delivered",
-    "google-careers:83098139581391558": "Google Senior Product Manager Chrome on Googlebooks and Android Large Screens \u2014 Mountain View US; similar Google Senior Product Manager already delivered",
-    "google-careers:87691074528518854": "Google Product Manager Shopping on Gemini \u2014 Mountain View US; similar Google Product Manager already delivered",
-    "linkedin:4502930393": "Webb Fontaine Product Manager \u2014 Yerevan; English and French required, French not on CV",
-    "linkedin:4502953934": "Fundraise Up Lead Product Manager Online Donations \u2014 similar Fundraise Up Product Manager already delivered",
-    "linkedin:4502960143": "Wolters Kluwer Principal Technology Product Manager Brightflag \u2014 Dublin; Principal seniority",
-    "linkedin:4502643423": "Kirkland & Ellis IT Senior Product Owner II \u2014 Chicago US on-site",
-    "linkedin:4504145306": "Happiest Minds Technologies Lead Product Analyst \u2014 Product Analyst title, not PM/PO",
-    "linkedin:4499940758": "Abu Dhabi Commercial Bank Senior Trade Product Manager \u2014 similar ADCB product owner/manager already delivered",
-    "linkedin:4502078456": "Q1 Technologies Product Owner Integration Platform \u2014 24% fit, too weak"
-  },
+  "dropped": {},
   "sourceErrors": [
     "linkedin: 429 on Product Manager @ us, Technical Product Manager @ uae",
     "No SERPAPI so Google Jobs unused"
