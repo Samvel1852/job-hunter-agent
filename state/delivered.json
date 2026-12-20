@@ -3884,6 +3884,16 @@
       "date": "2026-12-20",
       "jobId": "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager",
       "fingerprint": "voya financial|lead ai product manager"
+    },
+    {
+      "date": "2026-12-20",
+      "jobId": "google-careers:140744572153012934",
+      "fingerprint": "google|senior product manager legal engineering global affairs"
+    },
+    {
+      "date": "2026-12-20",
+      "jobId": "linkedin:4503391935",
+      "fingerprint": "newport news shipbuilding a division of hii|product owner 3"
     }
   ],
   "delivered": [
@@ -3893,7 +3903,9 @@
     "linkedin:4453103308",
     "linkedin:4503611755",
     "linkedin:4504186545",
-    "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager"
+    "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager",
+    "google-careers:140744572153012934",
+    "linkedin:4503391935"
   ],
   "updatedAt": "2026-12-20T19:07:23.901Z"
 }
