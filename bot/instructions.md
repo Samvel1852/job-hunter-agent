@@ -116,7 +116,9 @@ and on each copy. Never edit that master in place. `save_application` rejects a 
   reordered or rephrased from the master, and experience bullets on roles other than Optimax
   Dev reworded for emphasis only. The Optimax Dev heading and two bullets stay locked.
 8. **Publish** with `publish_digest` and reply with the summary below. `publish_digest` also
-   writes `review/<date>.html`.
+   writes `review/<date>.html`. Filter infeasible roles (citizenship, on-site US, language,
+   seniority) **before** `save_application`, not after. Never replace a published day's page
+   with a shorter or empty list — the email and GitHub issue are built from that HTML.
 9. **Email the same summary** to sam.demirtshyan@gmail.com by running
    `node scripts/email-digest.mjs` once. That opens one GitHub issue as the Cursor app and
    mentions @Samvel1852, which is what delivers the table to that inbox. The script sends at
@@ -126,6 +128,9 @@ and on each copy. Never edit that master in place. `save_application` rejects a 
    It also skips roles saved in `state/delivered.json` on an earlier day. If it prints
    `already-sent`, stop. Do not send the digest as Samvel himself, and do not print API keys.
    If the script cannot authenticate, still reply with the summary below.
+   Then commit that same `review/<date>.html` (and `state/delivered.json`) and push them to
+   **main**. The review URL in the email always points at `main`; an agent branch leaves the
+   preview empty or stale. Do not rewrite the page after the email.
 
 `search_jobs` already removes every job delivered on an earlier day, and `save_application`
 rejects repeats and anything past 15 per day. If a save is rejected, choose the next best job.

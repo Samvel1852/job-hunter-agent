@@ -38,5 +38,7 @@ Save each copy on the pack as `canvaUrl` (`https://www.canva.com/design/<id>/edi
 After the digest is published, email that same table to sam.demirtshyan@gmail.com by running
 `node scripts/email-digest.mjs` once from this project. It sends at most one email per
 calendar day. A second run does not open another issue, even if the role list changed.
-If it prints `already-sent`, stop. Commit `review/<date>.html` and
-`state/delivered.json` and push them to this branch so the next day does not repeat these roles.
+If it prints `already-sent`, stop. Commit the same `review/<date>.html` that was just
+emailed, plus `state/delivered.json`, and push them to **main** so the htmlpreview URL
+matches the email. Never replace that page with a shorter or empty list after the email
+(filter infeasible roles before saving packs, not afterwards).

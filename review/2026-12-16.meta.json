@@ -1,23 +1,22 @@
 {
   "date": "2026-12-16",
   "kept": [
+    "linkedin:4502739224",
     "linkedin:4501172684",
-    "linkedin:4500799346"
+    "remoteok:1138963",
+    "linkedin:4503039977",
+    "linkedin:4466234414",
+    "linkedin:4503065075",
+    "linkedin:4501579873",
+    "linkedin:4500799346",
+    "linkedin:4501466291",
+    "linkedin:4501424883",
+    "linkedin:4503226267",
+    "linkedin:4476382007",
+    "linkedin:4501153181",
+    "linkedin:4503068449"
   ],
-  "dropped": {
-    "linkedin:4502739224": "Amazon Sr. Product Manager Tech CloudTune — Seattle US on-site; similar Amazon Sr PM Technical already delivered",
-    "remoteok:1138963": "agiloft Product Owner Integrations — Remote (US Only)",
-    "linkedin:4503039977": "Crewlia Product Owner Remote — similar Crewlia Product Manager already delivered 2026-12-04",
-    "linkedin:4466234414": "Palo Alto Networks Senior Product Manager Chronosphere — Jacksonville FL US",
-    "linkedin:4501466291": "RSM US LLP Product Owner Digital Solutions — Minneapolis US hybrid",
-    "linkedin:4503065075": "LOOM CONSULTING Product Owner (H/F) — Bordeaux; French not on CV",
-    "linkedin:4501579873": "Polaris Inc. Sr. Digital Product Owner Ride Command — Medina MN; no visa sponsorship",
-    "linkedin:4501424883": "Archer Agile Product Owner — Ashburn VA; US citizenship and Top Secret required",
-    "linkedin:4476382007": "Zscaler Principal Product Manager — Santa Clara; 12+ years PM required; seniority",
-    "linkedin:4503226267": "Alfa Laval Product Manager Pharma Tubular Heat Exchangers — Lund; industrial/GMP domain; 52 fit",
-    "linkedin:4501153181": "Abu Dhabi Commercial Bank Digital Global Product Owner — 14+ years banking; similar ADCB PO already delivered",
-    "linkedin:4503068449": "Strike IT Recruitment Services Banking SME Product Owner — similar Strike IT banking SME PO already delivered"
-  },
+  "dropped": {},
   "sourceErrors": [
     "linkedin: 429 on Product Owner @ armenia, Product Manager @ us/uae, Technical Product Manager @ uae",
     "No SERPAPI so Google Jobs unused"

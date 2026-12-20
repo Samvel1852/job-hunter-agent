@@ -101,6 +101,12 @@ if (pageJobs.length === 0) {
   console.error(`Review page for ${date} has no roles, so nothing was emailed.`);
   process.exit(1);
 }
+const headBranch = git(['rev-parse', '--abbrev-ref', 'HEAD']);
+if (headBranch !== 'main') {
+  console.error(
+    `Review URL points at main/review/${date}.html, but this checkout is ${headBranch}. Commit that file to main so the preview matches this email.`,
+  );
+}
 
 const delivered = await readDelivered();
 const errors = await sourceErrors(date);
