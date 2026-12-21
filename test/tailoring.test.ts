@@ -51,14 +51,15 @@ describe('tailoring rules', () => {
     assert.doesNotMatch(cv, /## Soft Skills/);
   });
 
-  it('locks Optimax Dev as Software Engineer (Product & Growth) with the two production-feature bullets', async () => {
+  it('locks Optimax Dev as Technical Product Manager with the two production-feature bullets', async () => {
     const cv = await readFile(new URL('../cv/base-cv.md', import.meta.url), 'utf8');
     assert.ok(cv.includes(OPTIMAX_LOCKED_MARKDOWN));
     assert.equal(hasLockedOptimaxExperience(cv), true);
     assert.match(cv, /^Technical Product Manager$/m);
+    assert.match(cv, /Optimax Dev — Technical Product Manager/);
     assert.doesNotMatch(cv, /Optimax Dev — Frontend Engineer/);
     assert.doesNotMatch(cv, /Optimax Dev — Product Manager/);
-    assert.doesNotMatch(cv, /Optimax Dev — Technical Product Manager/);
+    assert.doesNotMatch(cv, /Optimax Dev — Software Engineer \(Product & Growth\)/);
     assert.equal(
       applyLockedOptimaxExperience(`## Experience
 
@@ -95,10 +96,10 @@ ${OPTIMAX_LOCKED_MARKDOWN}
     assert.equal(
       applyLockedOptimaxExperience(`## Experience
 
-### Optimax Dev — Technical Product Manager — Feb 2026 – Present
+### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present
 
-- Increased glasses sales by 3% by improving the filters in the category page layout.
-- Added similar-frames suggestions, which further increased glasses sales by 1.2%.
+- Delivered 15+ production features with end-to-end ownership.
+- Contributed to a micro-frontend architecture across 4 independent modules.
 
 ### NextStack LLC
 `),
@@ -110,6 +111,12 @@ ${OPTIMAX_LOCKED_MARKDOWN}
 `,
     );
     assert.equal(hasLockedOptimaxExperience('### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- x'), false);
+    assert.equal(
+      hasLockedOptimaxExperience(
+        '### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present\n\n- x',
+      ),
+      false,
+    );
     assert.equal(
       hasLockedOptimaxExperience('### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n\n- x'),
       false,
@@ -152,6 +159,13 @@ ${OPTIMAX_LOCKED_MARKDOWN}
       validateTailoredPack({
         ...base,
         cvMarkdown: `${'x'.repeat(400)}\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n`,
+      }).ok,
+      false,
+    );
+    assert.equal(
+      validateTailoredPack({
+        ...base,
+        cvMarkdown: `${'x'.repeat(400)}\n\n### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present\n`,
       }).ok,
       false,
     );

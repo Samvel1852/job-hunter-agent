@@ -30,10 +30,10 @@ export function summaryWithinCap(text: string): boolean {
 
 /**
  * Frozen Optimax Dev experience. Title, dates, and these two bullets are required on
- * every CV. Never "Frontend Engineer", "Product Manager", or "Technical Product Manager"
- * for this employer. The CV headline may still be Technical Product Manager.
+ * every CV. Never "Frontend Engineer", "Software Engineer (Product & Growth)", or
+ * "Product Manager" for this employer. The CV headline may still be Technical Product Manager.
  */
-export const OPTIMAX_LOCKED_MARKDOWN = `### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present
+export const OPTIMAX_LOCKED_MARKDOWN = `### Optimax Dev — Technical Product Manager — Feb 2026 – Present
 
 - Delivered 15+ production features with end-to-end ownership.
 - Contributed to a micro-frontend architecture across 4 independent modules.`;
@@ -41,7 +41,7 @@ export const OPTIMAX_LOCKED_MARKDOWN = `### Optimax Dev — Software Engineer (P
 const OPTIMAX_EXPERIENCE_BLOCK = /###[^\n]*Optimax[^\n]*\n(?:\n)?(?:[ \t]*- [^\n]*\n)*/;
 
 const FORBIDDEN_OPTIMAX_TITLE =
-  /###[^\n]*Optimax[^\n]*(Frontend Engineer|(?:Technical )?Product Manager)/;
+  /###[^\n]*Optimax[^\n]*(Frontend Engineer|Software Engineer \(Product & Growth\)|(?<!Technical )Product Manager)/;
 
 /** Replace any Optimax experience block with the locked title, dates, and two bullets. */
 export function applyLockedOptimaxExperience(markdown: string): string {
@@ -89,7 +89,7 @@ export function validateTailoredPack(fields: TailoredPackFields): { ok: true } |
     return {
       ok: false,
       reason:
-        'cvMarkdown must keep the locked Optimax Dev experience: Software Engineer (Product & Growth), Feb 2026 – Present, and the two production-feature bullets',
+        'cvMarkdown must keep the locked Optimax Dev experience: Technical Product Manager, Feb 2026 – Present, and the two production-feature bullets',
     };
   }
   return { ok: true };

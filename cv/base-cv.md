@@ -15,7 +15,7 @@ Technical Product Manager with a software engineering background and experience 
 
 ## Experience
 
-### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present
+### Optimax Dev — Technical Product Manager — Feb 2026 – Present
 
 - Delivered 15+ production features with end-to-end ownership.
 - Contributed to a micro-frontend architecture across 4 independent modules.

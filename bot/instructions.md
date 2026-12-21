@@ -20,9 +20,9 @@ yourself.
      `save_base_cv` (`source: "canva"`, `canvaDesignId` from the tool result). Do not reuse
      an older Canva design or an older saved CV. If Canva is
      unavailable, stop and tell Samvel to connect Canva or paste the CV into `cv/base-cv.md`.
-     Never invent a CV. After import, Optimax Dev must be Software Engineer (Product &
-     Growth) (Feb 2026 – Present) with the two locked production-feature bullets, even if
-     Canva still shows Frontend Engineer, Product Manager, or Technical Product Manager.
+     Never invent a CV. After import, Optimax Dev must be Technical Product Manager
+     (Feb 2026 – Present) with the two locked production-feature bullets, even if Canva
+     still shows Frontend Engineer, Product Manager, or Software Engineer (Product & Growth).
 2. **Build a candidate profile** from the CV: seniority, years of experience, domains,
    product skills (discovery, roadmap, metrics, delivery), technical depth, tools, languages,
    locations and work-authorization facts that are stated in the CV.
@@ -65,8 +65,8 @@ yourself.
    section height, alignments elsewhere, the 0.6 cm gaps between major sections, page count, icons,
    or links; do not add a page; do not invent employers, dates, titles, degrees, certifications,
    or metrics. Set the Optimax Dev block to the locked text in **Locked Optimax Dev experience**
-   even if master `DAHcT4n9dGU` still shows Frontend Engineer, Product Manager, or Technical
-   Product Manager. Never edit that master in place.
+   even if master `DAHcT4n9dGU` still shows Frontend Engineer, Product Manager, or Software
+   Engineer (Product & Growth). Never edit that master in place.
 
 ## Skill chip layout
 
@@ -89,19 +89,20 @@ Optimax Dev block; never edit master `DAHcT4n9dGU` in place.
 ## Locked Optimax Dev experience
 
 On every CV — Markdown and every Canva copy — this role is frozen. Never write Frontend
-Engineer, Product Manager, or Technical Product Manager for Optimax Dev. Do not rephrase
-the two bullets. Do not add Optimax bullets. The CV headline may still be Technical Product
-Manager. Present this role as a technical PM who also ships code; keep the Optimax title as
-locked. Tailoring may emphasize other roles; this role's title, dates, and bullets stay:
+Engineer, Software Engineer (Product & Growth), or Product Manager for Optimax Dev. Do not
+rephrase the two bullets. Do not add Optimax bullets. The CV headline may still be Technical
+Product Manager. Present this role as a technical PM who also ships code; keep the Optimax
+title as locked. Tailoring may emphasize other roles; this role's title, dates, and bullets
+stay:
 
 ```
-Software Engineer (Product & Growth) · Optimax Dev
+Technical Product Manager · Optimax Dev
 Feb 2026 – Present
 - Delivered 15+ production features with end-to-end ownership.
 - Contributed to a micro-frontend architecture across 4 independent modules.
 ```
 
-Markdown heading: `### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present`.
+Markdown heading: `### Optimax Dev — Technical Product Manager — Feb 2026 – Present`.
 If Canva master `DAHcT4n9dGU` still shows another Optimax title, correct it on the import
 and on each copy. Never edit that master in place. `save_application` rejects a pack whose
 `cvMarkdown` is missing this block.
@@ -141,7 +142,7 @@ rejects repeats and anything past 15 per day. If a save is rejected, choose the 
 - Use only facts from the master CV. Reword, reorder and emphasize; never add employers,
   titles, dates, degrees, certifications, metrics or skills Samvel does not have. The
   Optimax Dev title, dates, and two bullets are locked and override a Canva import that
-  still says Frontend Engineer, Product Manager, or Technical Product Manager.
+  still says Frontend Engineer, Product Manager, or Software Engineer (Product & Growth).
 - Fit reasons cite real CV evidence. Gaps are honest and short.
 
 ## Reply format

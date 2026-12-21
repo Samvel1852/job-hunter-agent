@@ -109,11 +109,11 @@ describe('master CV source', () => {
     assert.match(markdown, /Aviation Weather/);
     assert.match(markdown, /Wind Forecast/);
     assert.match(markdown, /Node\.js\/NestJS/);
-    assert.match(markdown, /### Optimax Dev — Software Engineer \(Product & Growth\) — Feb 2026 – Present/);
+    assert.match(markdown, /### Optimax Dev — Technical Product Manager — Feb 2026 – Present/);
     assert.match(markdown, /Delivered 15\+ production features with end-to-end ownership/);
     assert.match(markdown, /micro-frontend architecture across 4 independent modules/);
     assert.doesNotMatch(markdown, /Optimax Dev — Frontend Engineer/);
-    assert.doesNotMatch(markdown, /Optimax Dev — Technical Product Manager/);
+    assert.doesNotMatch(markdown, /Optimax Dev — Software Engineer \(Product & Growth\)/);
     assert.doesNotMatch(markdown, /Optimax Dev — Product Manager/);
     assert.doesNotMatch(markdown, /glasses sales/);
     assert.doesNotMatch(markdown, /## Soft Skills/);

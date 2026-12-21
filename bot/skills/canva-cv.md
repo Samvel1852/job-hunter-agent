@@ -18,8 +18,8 @@ the Cursor account connector and are advertised by name (they usually contain `d
    Products I Managed, Experience, Education, Product & Technical Skills, Languages) with
    `-` bullets. Keep every fact, number and link exactly as written, except Optimax Dev:
    that role is locked (see below) even if this design still shows Frontend Engineer,
-   Product Manager, or Technical Product Manager. Do not add a Soft Skills section or a
-   skill chip that is not on the design. `cv/base-cv.md` is the reference shape.
+   Product Manager, or Software Engineer (Product & Growth). Do not add a Soft Skills
+   section or a skill chip that is not on the design. `cv/base-cv.md` is the reference shape.
 3. Call `save_base_cv` with `source: "canva"` and `canvaDesignId: "DAHcT4n9dGU"`. The
    host replaces the Optimax block with the locked text if the import still has the old
    title.
@@ -35,9 +35,10 @@ Never edit the master design in place.
    the wording or emphasis of existing experience bullets on roles other than Optimax Dev
    (same employers, titles, dates, and metrics as the master — reword only), and the Optimax
    Dev block which you must set to the locked text below if the copied master still shows
-   Frontend Engineer, Product Manager, or Technical Product Manager. Do not change layout,
-   section order, icons, links, fonts, alignments, the 0.6 cm gaps, or page count; chip
-   width may change only to fit the label as below. Never add a page. Never edit employers,
+   Frontend Engineer, Product Manager, or Software Engineer (Product & Growth). Do not
+   change layout, section order, icons, links, fonts, alignments, the 0.6 cm gaps, or
+   page count; chip width may change only to fit the label as below. Never add a page.
+   Never edit employers,
    dates, job titles (except Optimax Dev as locked), degrees, certifications, or invent metrics.
    - Headline: exactly `Technical Product Manager` or `Technical Product Owner` for technical
      roles, or `Product Manager` or `Product Owner` for non-technical roles. Pick Manager or
@@ -54,15 +55,15 @@ Never edit the master design in place.
    - Experience bullets: emphasize responsibilities that match the posting on roles other
      than Optimax Dev; keep every fact truthful and do not add new bullets.
    - **Locked Optimax Dev** (required on every copy, including when the master design still
-     shows Frontend Engineer, Product Manager, or Technical Product Manager). Title, company,
-     dates, and bullets stay exactly:
-     `Software Engineer (Product & Growth) · Optimax Dev`
+     shows Frontend Engineer, Product Manager, or Software Engineer (Product & Growth)).
+     Title, company, dates, and bullets stay exactly:
+     `Technical Product Manager · Optimax Dev`
      `Feb 2026 – Present`
      `- Delivered 15+ production features with end-to-end ownership.`
      `- Contributed to a micro-frontend architecture across 4 independent modules.`
-     Never write Frontend Engineer, Product Manager, or Technical Product Manager for Optimax
-     Dev. Do not rephrase those two bullets. Do not add Optimax bullets. The CV headline may
-     still be Technical Product Manager. Tailoring may emphasize other roles only.
+     Never write Frontend Engineer, Software Engineer (Product & Growth), or Product Manager
+     for Optimax Dev. Do not rephrase those two bullets. Do not add Optimax bullets. The CV
+     headline may still be Technical Product Manager. Tailoring may emphasize other roles only.
      Do not edit master `DAHcT4n9dGU` in place; correct this block on the copy.
    Commit the edit transaction only when the preview matches the master layout apart from
    those tailored texts. Cancel if any step fails, anything moves, or a second page appears.

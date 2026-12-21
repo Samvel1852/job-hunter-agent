@@ -16,13 +16,14 @@ describe impact in general terms only.
 On each Canva copy, read the posting first, then start from the current master design
 `DAHcT4n9dGU`. You may change the headline, professional summary, skill chips, and the wording
 or emphasis of existing experience bullets on roles other than Optimax Dev. The Optimax Dev
-block is locked on every Markdown CV and every Canva copy: title Software Engineer
-(Product & Growth) (never Frontend Engineer, Product Manager, or Technical Product Manager),
+block is locked on every Markdown CV and every Canva copy: title Technical Product Manager
+(never Frontend Engineer, Software Engineer (Product & Growth), or Product Manager),
 dates Feb 2026 – Present, and exactly
 "Delivered 15+ production features with end-to-end ownership." and
 "Contributed to a micro-frontend architecture across 4 independent modules." Do not
 rephrase those bullets or add Optimax bullets. If the Canva master still shows Frontend
-Engineer, Product Manager, or Technical Product Manager for Optimax, correct the copy only.
+Engineer, Product Manager, or Software Engineer (Product & Growth) for Optimax, correct
+the copy only.
 The CV headline is exactly "Technical Product Manager" or "Technical Product Owner" for
 technical roles, or "Product Manager" or "Product Owner" for non-technical roles, matching
 Manager or Owner to the posting title. The summary is no longer than the master summary.

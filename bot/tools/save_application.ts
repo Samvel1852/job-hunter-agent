@@ -23,7 +23,7 @@ import {
 
 export default defineTool({
   description:
-    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV markdown and cover letter) into today's shortlist. cvMarkdown may reorder skills and reword other roles for emphasis using only master-CV facts; the Optimax Dev block must stay Software Engineer (Product & Growth), Feb 2026 – Present, with the two production-feature bullets unchanged. Enforces headline whitelist, summary cap, locked Optimax experience, daily limit, and never accepts a job delivered before.",
+    "Save one reviewed job's application pack (fit analysis, tailored headline, summary, full CV markdown and cover letter) into today's shortlist. cvMarkdown may reorder skills and reword other roles for emphasis using only master-CV facts; the Optimax Dev block must stay Technical Product Manager, Feb 2026 – Present, with the two production-feature bullets unchanged. Enforces headline whitelist, summary cap, locked Optimax experience, daily limit, and never accepts a job delivered before.",
   inputSchema: z.object({
     job: z.object({
       id: z.string(),
@@ -52,7 +52,7 @@ export default defineTool({
       .min(400)
       .refine(
         hasLockedOptimaxExperience,
-        'cvMarkdown must keep the locked Optimax Dev experience: Software Engineer (Product & Growth), Feb 2026 – Present, and the two production-feature bullets.',
+        'cvMarkdown must keep the locked Optimax Dev experience: Technical Product Manager, Feb 2026 – Present, and the two production-feature bullets.',
       ),
     coverLetter: z
       .string()
