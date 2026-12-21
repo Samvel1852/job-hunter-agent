@@ -3896,18 +3896,26 @@
       "date": "2026-12-20",
       "jobId": "linkedin:4503391935",
       "fingerprint": "newport news shipbuilding a division of hii|product owner 3"
+    },
+    {
+      "date": "2026-12-21",
+      "jobId": "linkedin:4504853609",
+      "fingerprint": "solo clash|product manager prop trading"
+    },
+    {
+      "date": "2026-12-21",
+      "jobId": "linkedin:4504806978",
+      "fingerprint": "uppsala monitoring centre|product owner"
+    },
+    {
+      "date": "2026-12-21",
+      "jobId": "google-careers:114916872217862854",
+      "fingerprint": "youtube|product manager ii youtube ads planning"
+    },
+    {
+      "date": "2026-12-21",
+      "jobId": "linkedin:4504807937",
+      "fingerprint": "uppsala monitoring centre|product manager"
     }
-  ],
-  "delivered": [
-    "linkedin:4504304078",
-    "himalayas:https://himalayas.app/companies/five-to-nine/jobs/lead-product-manager-at-vc-backed-tech-startup",
-    "himalayas:https://himalayas.app/companies/aa-inclusion/jobs/agile-product-manager-senior-manager-transformation-remote-1988163220",
-    "linkedin:4453103308",
-    "linkedin:4503611755",
-    "linkedin:4504186545",
-    "himalayas:https://himalayas.app/companies/voya-financial/jobs/lead-ai-product-manager",
-    "google-careers:140744572153012934",
-    "linkedin:4503391935"
-  ],
-  "updatedAt": "2026-12-20T19:07:23.901Z"
+  ]
 }
