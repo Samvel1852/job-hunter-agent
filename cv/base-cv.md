@@ -15,10 +15,10 @@ Technical Product Manager with a software engineering background and experience 
 
 ## Experience
 
-### Optimax Dev — Technical Product Manager — Feb 2026 – Present
+### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present
 
-- Increased glasses sales by 3% by improving the filters in the category page layout.
-- Added similar-frames suggestions, which further increased glasses sales by 1.2%.
+- Delivered 15+ production features with end-to-end ownership.
+- Contributed to a micro-frontend architecture across 4 independent modules.
 
 ### NextStack LLC — Product Manager / Full-Stack Engineer — Sep 2024 – Feb 2026
 
