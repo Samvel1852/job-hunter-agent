@@ -51,12 +51,15 @@ describe('tailoring rules', () => {
     assert.doesNotMatch(cv, /## Soft Skills/);
   });
 
-  it('locks Optimax Dev as Technical Product Manager with the two glasses-sales bullets', async () => {
+  it('locks Optimax Dev as Technical Product Manager with the two production-feature bullets', async () => {
     const cv = await readFile(new URL('../cv/base-cv.md', import.meta.url), 'utf8');
     assert.ok(cv.includes(OPTIMAX_LOCKED_MARKDOWN));
     assert.equal(hasLockedOptimaxExperience(cv), true);
+    assert.match(cv, /^Technical Product Manager$/m);
+    assert.match(cv, /Optimax Dev — Technical Product Manager/);
     assert.doesNotMatch(cv, /Optimax Dev — Frontend Engineer/);
     assert.doesNotMatch(cv, /Optimax Dev — Product Manager/);
+    assert.doesNotMatch(cv, /Optimax Dev — Software Engineer \(Product & Growth\)/);
     assert.equal(
       applyLockedOptimaxExperience(`## Experience
 
@@ -90,7 +93,34 @@ ${OPTIMAX_LOCKED_MARKDOWN}
 ### NextStack LLC
 `,
     );
+    assert.equal(
+      applyLockedOptimaxExperience(`## Experience
+
+### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present
+
+- Delivered 15+ production features with end-to-end ownership.
+- Contributed to a micro-frontend architecture across 4 independent modules.
+
+### NextStack LLC
+`),
+      `## Experience
+
+${OPTIMAX_LOCKED_MARKDOWN}
+
+### NextStack LLC
+`,
+    );
     assert.equal(hasLockedOptimaxExperience('### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n\n- x'), false);
+    assert.equal(
+      hasLockedOptimaxExperience(
+        '### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present\n\n- x',
+      ),
+      false,
+    );
+    assert.equal(
+      hasLockedOptimaxExperience('### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n\n- x'),
+      false,
+    );
     assert.equal(
       hasLockedOptimaxExperience(`${OPTIMAX_LOCKED_MARKDOWN}\n- Extra Optimax bullet.\n\n### NextStack LLC\n`),
       false,
@@ -129,6 +159,20 @@ ${OPTIMAX_LOCKED_MARKDOWN}
       validateTailoredPack({
         ...base,
         cvMarkdown: `${'x'.repeat(400)}\n\n### Optimax Dev — Frontend Engineer — Feb 2026 – Present\n`,
+      }).ok,
+      false,
+    );
+    assert.equal(
+      validateTailoredPack({
+        ...base,
+        cvMarkdown: `${'x'.repeat(400)}\n\n### Optimax Dev — Software Engineer (Product & Growth) — Feb 2026 – Present\n`,
+      }).ok,
+      false,
+    );
+    assert.equal(
+      validateTailoredPack({
+        ...base,
+        cvMarkdown: `${'x'.repeat(400)}\n\n### Optimax Dev — Technical Product Manager — Feb 2026 – Present\n`,
       }).ok,
       false,
     );
